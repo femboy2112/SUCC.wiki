@@ -89,9 +89,7 @@ $$
 Now compare that tail against the plain harmonic term $\tfrac1k$ and sum the gap:
 
 $$
-E_N = \sum_{k=1}^{N}\left[\frac1k - (\log 2) \mu_G(A \ge k)\right]
-= \sum_{k=1}^N\left[\frac1k - \log \Big(1+\frac1k\Big)\right]
-= H_N - \log(N+1).
+E_N = \sum_{k=1}^{N}\left[\frac1k - (\log 2) \mu_G(A \ge k)\right] = \sum_{k=1}^N\left[\frac1k - \log \Big(1+\frac1k\Big)\right] = H_N - \log(N+1).
 $$
 
 Because $\gamma = \lim_N (H_N - \log N)$, we get $E_N \to \gamma$. Each summand is positive — it is the exact area

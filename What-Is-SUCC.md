@@ -195,7 +195,13 @@ $$
 \nabla^2 \log Z = \mathrm{Cov}(v,v) \succeq 0.
 $$
 
-Here is the trap, made explicit. **Pointwise positive curvature is not positive-definite correlation.** Take $\Psi(t) = t^4$: nonnegative, convex, yet its two-time Gram at $t = \pm 1$ is $\begin{pmatrix} 2 & -14 \cr -14 & 2 \end{pmatrix}$, with determinant $-192 < 0$ — *not* positive-definite ([FOUNDATIONS §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)).
+Here is the trap, made explicit. **Pointwise positive curvature is not positive-definite correlation.** Take $\Psi(t) = t^4$: nonnegative, convex, yet its two-time Gram at $t = \pm 1$ is
+
+$$
+\begin{pmatrix} 2 & -14 \cr -14 & 2 \end{pmatrix}
+$$
+
+, with determinant $-192 < 0$ — *not* positive-definite ([FOUNDATIONS §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)).
 
 **The precise statement.** **STATUS: the screw-function identity is CLASSICAL; the RH-equivalent positivity is NOT established.** Global positive-definiteness of the completed kernel is RH-equivalent and remains an *independent missing theorem* ([FOUNDATIONS §3, §7](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)). **Boundary, stated as plainly as the repository does: the Riemann Hypothesis is OPEN — RH PROVED: NO.** No carrier equivalence in this repository produces Weil positivity; **fake arithmetic sources reproduce the cheap positive covariance**, so a positive physical/semantic/Gram covariance is *never silently identified* with the signed completed Weil form; and **no nontrivial zero positions of ζ are used as construction inputs** ([README, Status](https://github.com/femboy2112/SUCC/blob/main/README.md)). See [[The Riemann Connection|The-Riemann-Connection]].
 
