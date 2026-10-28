@@ -173,7 +173,7 @@ What happens "at the end" of an unending sequence of observations? SUCC is very 
 Lay the three operations side by side:
 
 $$
-O_0 \to O_1 \to \cdots, \qquad O_\omega = \mathrm{colim}_{n < \omega} O_n, \qquad R_{\omega+1} = \mathsf{Report}(O_\omega).
+O_0 \to O_1 \to \cdots, \qquad O_\omega = \mathrm{colim}_{n \lt  \omega} O_n, \qquad R_{\omega+1} = \mathsf{Report}(O_\omega).
 $$
 
 The first expression is the familiar chain of *successor* steps — each arrow adds one observed finite fact (that is §2 again). The middle expression, $`O_\omega`$ as a **colimit**, glues all the mutually compatible finite records into one ideal object; the symbol $`\omega`$ is the first infinite ordinal, standing in for "all finite stages at once." The third, $`R_{\omega+1}`$, is a *new typed operation* — writing an invariant out of $`O_\omega`$ — and the subscript $`\omega+1`$ marks that it lives one level past the limit.
@@ -183,7 +183,7 @@ The warning lives in the symbols: $`\mathrm{colim}`$ is an **ideal** limit, not 
 There is a hard classical result that keeps the ladder honest. For an increasing chain of first-order theories $`T_n`$:
 
 $$
-\left(\bigcup_{n<\omega} T_n\right) \vdash_{\mathrm{finite}} \varphi \quad\Longleftrightarrow\quad \exists  n < \omega :  T_n \vdash_{\mathrm{finite}} \varphi.
+\left(\bigcup_{n\lt \omega} T_n\right) \vdash_{\mathrm{finite}} \varphi \quad\Longleftrightarrow\quad \exists  n \lt  \omega :  T_n \vdash_{\mathrm{finite}} \varphi.
 $$
 
 Read it plainly: *any finite proof from the whole infinite union already uses finitely many axioms, so it already lived at some single finite stage $`n`$.* The $`\Longleftrightarrow`$ is the punchline — **a formal limit manufactures no new finitary proofs.** Taking $`\omega`$ of your theories buys you nothing a finite stage did not already have.

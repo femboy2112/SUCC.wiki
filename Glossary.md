@@ -67,7 +67,7 @@ each arrow a specific admissible construction (group completion, localization, q
 **The bridge.**
 
 $$
-O_0\to O_1\to\cdots,\qquad O_\omega=\mathrm{colim}_{n<\omega}O_n,\qquad R_{\omega+1}=\mathsf{Report}(O_\omega).
+O_0\to O_1\to\cdots,\qquad O_\omega=\mathrm{colim}_{n\lt \omega}O_n,\qquad R_{\omega+1}=\mathsf{Report}(O_\omega).
 $$
 
 Each arrow adds one realized fact. $`O_\omega`$ glues all compatible records. The subscript $`\omega+1`$ marks that the report is a *new typed operation* sitting past the limit.
@@ -117,7 +117,7 @@ So $`e(x)`$ has modulus $`1`$, and $`e(\text{integer})=1`$: only the fractional 
 **The bridge.**
 
 $$
-\delta(x)=\frac1x-\log \Big(1+\frac1x\Big) > 0.
+\delta(x)=\frac1x-\log \Big(1+\frac1x\Big) \gt  0.
 $$
 
 The $`1/x`$ is the harmonic (plain-ruler) increment; the $`\log(1+1/x)`$ is the log-ruler increment; $`\delta(x)`$ is the source-typed discrepancy between them.
@@ -204,7 +204,7 @@ $$
 one complex number per frequency $`h`$. A proved transport step bounds the distance from the clean version by a constant,
 
 $$
-\Big\lvert \sum_{n\le N} e(h 16^{n-1}\pi)-\sum_{n\le N} e(hU_n)\Big\rvert < \frac{119}{648} \lvert h\rvert,
+\Big\lvert \sum_{n\le N} e(h 16^{n-1}\pi)-\sum_{n\le N} e(hU_n)\Big\rvert \lt  \frac{119}{648} \lvert h\rvert,
 $$
 
 so the carrier is normality-neutral and the orbit $`U_n`$ decides everything.

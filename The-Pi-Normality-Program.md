@@ -120,7 +120,7 @@ where $`T_n`$ is the **future tail** — the part of the spigot not yet unwrappe
 **The bridge.** Compare the two Weyl sums at frequency $`h`$. The reduction bounds their difference by a constant that does *not* grow with $`N`$:
 
 $$
-\left| \sum_{n\le N} e \left(h 16^{ n-1}\pi\right) - \sum_{n\le N} e(h U_n) \right| < \frac{119}{648} |h|, \qquad N\ge 1,\ h\neq 0.
+\left| \sum_{n\le N} e \left(h 16^{ n-1}\pi\right) - \sum_{n\le N} e(h U_n) \right| \lt  \frac{119}{648} |h|, \qquad N\ge 1,\ h\neq 0.
 $$
 
 The right side is a fixed number (it depends on $`h`$ but not on $`N`$). So dividing by $`N`$ and letting $`N\to\infty`$, the two normalized sums have the *same* limiting behavior. Define the spigot's own Weyl sum
@@ -173,7 +173,7 @@ $$
 
 Read the right side: it is $`N`$ minus a term of size $`\log N`$. Divide by $`N`$: the subtracted term divided by $`N`$ goes to $`0`$, so the **normalized bound tends to $`1`$, not to $`0`$.** The constant $`1/14`$ is the best proven as of this writing; it was sharpened in stages $`1/1250 \to 1/29 \to 1/14`$, the $`1/29`$ step via an exact "adjacent-coefficient norm" $`546 = 16^2 + 17^2 + 1`$ (see [`docs/PI_SELECTED_CATEGORICAL_FRONTIER.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md) §1–2 and the "Global Signed" update in [`docs/PI_FRONTIER_CONTRACT.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_FRONTIER_CONTRACT.md)). Each sharpening improves the constant only; none changes the logarithmic order, and none is $`o(N)`$.
 
-**The precise statement.** The displayed inequality is a **modulus upper bound** (PROVED (LOCAL), given the published $`\mu(\pi)<15/2`$; the branch states so explicitly, PSF-14). **It is emphatically not $`\widehat S_N(h)=o(N)`$ and does not close the gate**: normalized, it tends to $`1`$. Saying otherwise would be exactly the overclaim the whole program forbids. Note also that the onset constant $`J`$ (the $`J_0/J_1/J_2`$ of successive versions) is proved to *exist* but has **not** been numerically extracted (`threshold_numerically_certified=False` in [`observational_succ/bbp_diophantine_coherence.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/bbp_diophantine_coherence.py)), so no explicit finite-$`N`$ rate follows from it.
+**The precise statement.** The displayed inequality is a **modulus upper bound** (PROVED (LOCAL), given the published $`\mu(\pi)\lt 15/2`$; the branch states so explicitly, PSF-14). **It is emphatically not $`\widehat S_N(h)=o(N)`$ and does not close the gate**: normalized, it tends to $`1`$. Saying otherwise would be exactly the overclaim the whole program forbids. Note also that the onset constant $`J`$ (the $`J_0/J_1/J_2`$ of successive versions) is proved to *exist* but has **not** been numerically extracted (`threshold_numerically_certified=False` in [`observational_succ/bbp_diophantine_coherence.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/bbp_diophantine_coherence.py)), so no explicit finite-$`N`$ rate follows from it.
 
 ---
 
@@ -187,9 +187,9 @@ $$
 \left|\pi - \frac{p}{q}\right| \ge C q^{-15/2}\qquad\text{for all fractions } p/q.
 $$
 
-Only the *exponent* $`15/2`$ is used. The published irrationality measure of π gives much more room: $`\mu(\pi) \le 7.103205334137`$ (Zeilberger–Zudilin, [arXiv:1912.06345v2](https://arxiv.org/abs/1912.06345v2)), and since $`7.103\ldots < 15/2 = 7.5`$, the exponent we need is comfortably available. The "width-8 blocks" in the proof are essential — a width-4 version fails to clear the $`15/2`$ margin.
+Only the *exponent* $`15/2`$ is used. The published irrationality measure of π gives much more room: $`\mu(\pi) \le 7.103205334137`$ (Zeilberger–Zudilin, [arXiv:1912.06345v2](https://arxiv.org/abs/1912.06345v2)), and since $`7.103\ldots \lt  15/2 = 7.5`$, the exponent we need is comfortably available. The "width-8 blocks" in the proof are essential — a width-4 version fails to clear the $`15/2`$ margin.
 
-**The precise statement.** $`\mu(\pi)<15/2`$ and the existence of such a $`C>0`$ are CLASSICAL (claim PSF-01, [`docs/CLAIM_SUPPLEMENT_PI_SELECTED_PHASE.md`](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_SUPPLEMENT_PI_SELECTED_PHASE.md)). No numerical $`C`$ is extracted, and this is used only inside the modulus moat (§7). A tighter bound attributed to a 2026 preprint in a prep handoff is **not** independently verified here, is **not** needed, and must not silently replace the published input. Two boundaries are worth stating because they are easy to over-read: the Diophantine fact is necessary for the moat, but **it is not sufficient for the gate** — see Control C in §11 — and it is not formalized in Lean (§12).
+**The precise statement.** $`\mu(\pi)\lt 15/2`$ and the existence of such a $`C\gt 0`$ are CLASSICAL (claim PSF-01, [`docs/CLAIM_SUPPLEMENT_PI_SELECTED_PHASE.md`](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_SUPPLEMENT_PI_SELECTED_PHASE.md)). No numerical $`C`$ is extracted, and this is used only inside the modulus moat (§7). A tighter bound attributed to a 2026 preprint in a prep handoff is **not** independently verified here, is **not** needed, and must not silently replace the published input. Two boundaries are worth stating because they are easy to over-read: the Diophantine fact is necessary for the moat, but **it is not sufficient for the gate** — see Control C in §11 — and it is not formalized in Lean (§12).
 
 ---
 
@@ -233,7 +233,7 @@ This program is developed by a steelman–crucible–verdict discipline: every p
 
 2. **The Walsh-energy "obstruction" is generic.** The oft-cited energy lower bound is a Parseval fact about *any* $`N`$-point multiset in $`\mathbb{Z}/M`$ — it uses **no π data at all**. It rules out one naive strategy; it is **not** evidence against the gate, and it supplies no smallness criterion. An analogy that treated it as "π resists cancellation" would be false.
 
-3. **The coordinatewise method has a structural ceiling.** The finite single-step inverse lemma forces its parameter $`a<1/34`$, hence an *absolute* per-block loss below $`2/289`$, independent of block length. **No amount of such additive block bounds can reach $`o(N)`$.** Escape requires a genuinely signed or cumulative estimate across consecutive $`\times 16`$ steps.
+3. **The coordinatewise method has a structural ceiling.** The finite single-step inverse lemma forces its parameter $`a\lt 1/34`$, hence an *absolute* per-block loss below $`2/289`$, independent of block length. **No amount of such additive block bounds can reach $`o(N)`$.** Escape requires a genuinely signed or cumulative estimate across consecutive $`\times 16`$ steps.
 
 4. **Diophantine input alone cannot suffice (Control C).** The number $`\xi=\sum_k 16^{-2^k}`$ has irrationality exponent $`2`$ (very poorly approximable by fractions) yet its Fourier sums are $`N + O_h(\log N)`$ — i.e. it is **not** normal. So "π is hard to approximate by fractions" cannot by itself force cancellation; any proof must use the actual source, the zero anchor $`U_0=0`$, not merely an irrationality bound.
 

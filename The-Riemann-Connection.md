@@ -176,10 +176,10 @@ $$
 
 where $`(x)_+=\max(x,0)`$ is the "ramp," active only once $`\lvert t\rvert`$ exceeds $`\log n`$. For genuine zeta, $`a(n)\equiv 1`$ forces $`b(p^k)=1/k`$ and $`b(n)=0`$ off prime powers, so $`b(n)\log n = \Lambda(n)`$ (the von Mangoldt weight): the interval encloses exactly the **prime part** of Suzuki's source-defined screw function. The module evaluates this in **exact `Fraction` interval arithmetic**: logarithms via a positive $`\mathrm{atanh}`$ series with a *proved* geometric remainder, inverse square roots via exact integer square-root bounds, the ramp enclosed without guessing which side is active.
 
-The firewall discipline shows up as a *working control*, not a slogan. Swap in a counterfeit composite, $`a(6)=2`$ (the real source has $`a(6)=1`$). Then the new connected coefficient is $`b(6)=a(6)-a(2)a(3)=1`$, and on the first exposed window $`\log 6 < t < \log 12`$,
+The firewall discipline shows up as a *working control*, not a slogan. Swap in a counterfeit composite, $`a(6)=2`$ (the real source has $`a(6)=1`$). Then the new connected coefficient is $`b(6)=a(6)-a(2)a(3)=1`$, and on the first exposed window $`\log 6 \lt  t \lt  \log 12`$,
 
 $$
-\delta\Psi_{\mathrm{prime}}(t) = -\frac{\log 6}{\sqrt 6} \big(t-\log 6\big) < 0 ,
+\delta\Psi_{\mathrm{prime}}(t) = -\frac{\log 6}{\sqrt 6} \big(t-\log 6\big) \lt  0 ,
 $$
 
 a strictly negative difference whose sign the implementation certifies with rational upper bounds. The fake source is *detectable* and its effect is *signed* — which is exactly what a source-faithful instrument must be able to do.

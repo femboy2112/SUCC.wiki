@@ -46,7 +46,7 @@ $$
 \zeta(s)  =  \sum_{n=1}^{\infty} \frac{1}{n^{s}},
 $$
 
-a sum that only converges when $`\mathrm{Re}(s) > 1`$. For $`\mathrm{Re}(s) \le 1`$ the series diverges — and yet analytic continuation extends $`\zeta(s)`$ to a single well-defined function on the whole plane, with just one puncture (a simple pole at $`s = 1`$). That is exactly the tension the author felt: the written-down object blows up, but a coherent finite reading exists. The "line others miss" is, literally, $`\mathrm{Re}(s) = \tfrac12`$ — and, figuratively, the argument that would pin the zeros to it.
+a sum that only converges when $`\mathrm{Re}(s) \gt  1`$. For $`\mathrm{Re}(s) \le 1`$ the series diverges — and yet analytic continuation extends $`\zeta(s)`$ to a single well-defined function on the whole plane, with just one puncture (a simple pole at $`s = 1`$). That is exactly the tension the author felt: the written-down object blows up, but a coherent finite reading exists. The "line others miss" is, literally, $`\mathrm{Re}(s) = \tfrac12`$ — and, figuratively, the argument that would pin the zeros to it.
 
 ### The precise statement and its status
 
@@ -79,7 +79,7 @@ The claim is not that solving the bottom rung hands you the top. It is that the 
 Writing the felt difficulties as exponents of one notional "RH unit" of hardness:
 
 $$
-\underbrace{\sqrt{\text{RH}}}_{\text{π-normality}}   <   \underbrace{\text{RH}}_{\text{RH}}   <   \underbrace{\text{RH}^{2}}_{\text{Collatz}}.
+\underbrace{\sqrt{\text{RH}}}_{\text{π-normality}}   \lt    \underbrace{\text{RH}}_{\text{RH}}   \lt    \underbrace{\text{RH}^{2}}_{\text{Collatz}}.
 $$
 
 Read it as a ladder where each rung *squares* the hardness of the one below. The exponents $`\tfrac12, 1, 2`$ are a **feeling about relative difficulty**, not measured quantities — the author is reporting a sense of scale, not a theorem about complexity classes. What the picture buys you is a *priority*: forge at the bottom. And that priority is where the repository's real, active frontier sits — the π program. The felt ordering and the actual research focus agree, which is a consistency check, not a proof.

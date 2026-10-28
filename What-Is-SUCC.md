@@ -58,7 +58,7 @@ which *appends a realized event*. Read the tuple as the notebook: the first slot
 What happens "at the end of time"? The theory is scrupulous here. The *ideal* limit of the growing notebook, and a *report* read off that limit, are two different operations:
 
 $$
-O_\omega = \mathrm{colim}_{n<\omega} O_n, \qquad R_{\omega+1} = \mathsf{Report}(O_\omega).
+O_\omega = \mathrm{colim}_{n\lt \omega} O_n, \qquad R_{\omega+1} = \mathsf{Report}(O_\omega).
 $$
 
 $`O_\omega`$ is a colimit of compatible records; $`R_{\omega+1}`$ is a *new typed operation* that may need its own axioms, topology, or theorem to mean anything.
@@ -66,7 +66,7 @@ $`O_\omega`$ is a colimit of compatible records; $`R_{\omega+1}`$ is a *new type
 **The precise statement.** **STATUS: CLASSICAL (for the limit theorem) / proposed typed structure (for the stages).** A colimit $`O_\omega`$ is an **ideal** limit; it is **NOT** physical infinite elapsed computation, and the word "report" supplies no positive sign and no theorem by itself ([FOUNDATIONS §5](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)). The one sharp theorem in the neighborhood is classical compactness for an increasing chain of first-order theories $`T_n`$:
 
 $$
-\Big(\bigcup_{n<\omega} T_n\Big) \vdash_{\mathrm{finite}} \varphi \iff \exists  n<\omega:\ T_n \vdash_{\mathrm{finite}} \varphi.
+\Big(\bigcup_{n\lt \omega} T_n\Big) \vdash_{\mathrm{finite}} \varphi \iff \exists  n\lt \omega:\ T_n \vdash_{\mathrm{finite}} \varphi.
 $$
 
 **Boundary:** every finite proof uses finitely many axioms, all already present at some finite stage — a *formal limit manufactures no new finitary proofs*. See [[The Finite Observer|The-Finite-Observer]].
@@ -157,13 +157,9 @@ This "the arrows cancel" condition, $`S_N(h) = o(N)`$, is **the gate** ([π sele
 
 **The precise statement.** Three facts, each with its own honest label:
 
-- **The reduction is PROVED.** For all $`N \ge 1`$ and $`h \neq 0`$, the π orbit and the rational BBP orbit stay a bounded distance apart, uniformly: $`\left\lvert \sum_{n\le N} e(h 16^{n-1}\pi) - \sum_{n\le N} e(hU_n) \right\rvert < \tfrac{119}{648}\lvert h\rvert`$ (#293 / SGO-09). This is an elementary $`O_h(1)`$ transport — it *earns the equivalence above*, and supplies **no cancellation** on its own.
+- **The reduction is PROVED.** For all $`N \ge 1`$ and $`h \neq 0`$, the π orbit and the rational BBP orbit stay a bounded distance apart, uniformly: $`\left\lvert \sum_{n\le N} e(h 16^{n-1}\pi) - \sum_{n\le N} e(hU_n) \right\rvert \lt  \tfrac{119}{648}\lvert h\rvert`$ (#293 / SGO-09). This is an elementary $`O_h(1)`$ transport — it *earns the equivalence above*, and supplies **no cancellation** on its own.
 - **An absolute-modulus bound is PROVED (paper, conditional on a published irrationality bound — the proof uses only the Diophantine exponent $`15/2`$, which follows from $`\mu(\pi) \le 7.103`$, Zeilberger–Zudilin), and it is NOT the gate.** On the leading route there is an integer $`J_0`$ with
-
-  $$
-  \left\lvert \sum_{n\le N} e(hU_n) \right\rvert \le N - \frac{1}{1250}\max \Big(0,\ \lfloor \log_8 N \rfloor - \max(J_0,\ \lceil \log_{64}\lvert h\rvert \rceil)\Big).
-  $$
-
+  $`\left\lvert \sum_{n\le N} e(hU_n) \right\rvert \le N - \frac{1}{1250}\max \Big(0,\ \lfloor \log_8 N \rfloor - \max(J_0,\ \lceil \log_{64}\lvert h\rvert \rceil)\Big).`$
   **Read the firewall carefully:** this is a *modulus upper bound*, its normalized value tends to $`1`$, and it is explicitly **NOT** $`S_N(h)=o(N)`$. The onset constant $`J_0`$ is proved to exist but is **not effective** (no number is extracted). A later integer-branch argument improves the coefficient $`1/1250`$ to $`1/29`$ — still a constant improvement only, still not $`o(N)`$.
 - **The gate is OPEN.** $`S_N(h) = o(N)`$ is **UNPROVEN.** It is not proved, not "likely," not "nearly proved." The narrowest sufficient target on record is a *selected-source* collision estimate — whether $`K_p(1) = p^{o(1)}`$ holds on all sufficiently large good primes at scale $`c = 2/5`$ (SCE-07) — and that is itself **OPEN and UNVERIFIED** ([README](https://github.com/femboy2112/SUCC/blob/main/README.md); [frontier](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md)).
 
@@ -203,7 +199,7 @@ $$
 \begin{pmatrix} 2 & -14 \cr -14 & 2 \end{pmatrix}
 $$
 
-, with determinant $`-192 < 0`$ — *not* positive-definite ([FOUNDATIONS §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)).
+, with determinant $`-192 \lt  0`$ — *not* positive-definite ([FOUNDATIONS §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)).
 
 **The precise statement.** **STATUS: the screw-function identity is CLASSICAL; the RH-equivalent positivity is NOT established.** Global positive-definiteness of the completed kernel is RH-equivalent and remains an *independent missing theorem* ([FOUNDATIONS §3, §7](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)). **Boundary, stated as plainly as the repository does: the Riemann Hypothesis is OPEN — RH PROVED: NO.** No carrier equivalence in this repository produces Weil positivity; **fake arithmetic sources reproduce the cheap positive covariance**, so a positive physical/semantic/Gram covariance is *never silently identified* with the signed completed Weil form; and **no nontrivial zero positions of ζ are used as construction inputs** ([README, Status](https://github.com/femboy2112/SUCC/blob/main/README.md)). See [[The Riemann Connection|The-Riemann-Connection]].
 

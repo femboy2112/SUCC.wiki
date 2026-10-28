@@ -20,7 +20,7 @@ The status labels you will see are the project's standard ones: **CLASSICAL** (k
 
 **In plain terms.** Imagine a circle with one point marked on it — think of a clock with a single dot. Now cut the circle at that dot and unroll it into a straight line. The dot becomes the two ends of the line (you cut *through* it, so a copy of the mark sits at each end). Then do something recursive and arithmetic to that line: keep subdividing it into triangles in a way that follows a rule, not a whim. The founding hope was that this recursive triangulation would carry "ideal" global structure — that the simple act of marking, cutting, and subdividing would already encode something deep.
 
-**The bridge.** A circle is the one-dimensional object $`S^1`$. Removing a single point leaves something that can be straightened into the real line: $`S^1 \setminus \lbrace \text{pt}\rbrace  \cong \mathbb{R}`$. Completing the cut carefully gives a closed interval with *two* boundary copies of the mark — a "seam." Writing the recursive subdivision down means choosing a concrete rule. The rule SUCC uses is the **Farey triangulation** of the upper half-plane: start from the ideal triangle whose corners are the boundary points $`0`$, $`1`$, and $`\infty`$, and generate all the others by the group $`\mathrm{PSL}_2(\mathbb{Z})`$ of integer Möbius maps. Two neighbouring reduced fractions $`\tfrac{a}{b} < \tfrac{c}{d}`$ in this picture always satisfy
+**The bridge.** A circle is the one-dimensional object $`S^1`$. Removing a single point leaves something that can be straightened into the real line: $`S^1 \setminus \lbrace \text{pt}\rbrace  \cong \mathbb{R}`$. Completing the cut carefully gives a closed interval with *two* boundary copies of the mark — a "seam." Writing the recursive subdivision down means choosing a concrete rule. The rule SUCC uses is the **Farey triangulation** of the upper half-plane: start from the ideal triangle whose corners are the boundary points $`0`$, $`1`$, and $`\infty`$, and generate all the others by the group $`\mathrm{PSL}_2(\mathbb{Z})`$ of integer Möbius maps. Two neighbouring reduced fractions $`\tfrac{a}{b} \lt  \tfrac{c}{d}`$ in this picture always satisfy
 
 $$
 bc - ad = 1,
@@ -95,18 +95,18 @@ $$
 Because $`\gamma = \lim_N (H_N - \log N)`$, we get $`E_N \to \gamma`$. Each summand is positive — it is the exact area
 
 $$
-\frac1k - \log \Big(1+\frac1k\Big) = \int_0^1 \frac{t}{k(k+t)} dt  > 0,
+\frac1k - \log \Big(1+\frac1k\Big) = \int_0^1 \frac{t}{k(k+t)} dt  \gt  0,
 $$
 
 and the tail of the sum is controlled to the end:
 
 $$
-0 < \gamma - E_N < \frac{1}{2N}.
+0 \lt  \gamma - E_N \lt  \frac{1}{2N}.
 $$
 
 Every symbol here lives in the continued-fraction machine: $`\mu_G`$ is its own invariant law, $`\log(1+1/k)`$ is its own digit statistic, and $`\tfrac1k`$ is the "realized" harmonic tally it is compared against. $`\gamma`$ is the accumulated discrepancy between them.
 
-**The precise statement.** The invariant density and digit-tail law are **`MM-T-005`**, status **CLASSICAL**. That the harmonic-vs-Gauss discrepancy sums to $`\gamma`$ with the explicit remainder $`0 < \gamma - E_N < \tfrac{1}{2N}`$ is **`MM-T-006`**, status **PROVED (LOCAL)** — a checked derivation for this specific benchmark, backed by both the [genesis dossier](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-27/FAREY_GAUSS_GOLDEN_GAMMA_GENESIS.md) (§3) and [FOUNDATIONS.md](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md). Its boundary, from the catalog: *changing the harmonic benchmark shifts the finite part.* So $`\gamma`$ here is not a mystical invariant of the circle; it is the discrepancy between one specific tally ($`1/k`$) and one specific source law ($`\log(1+1/k)`$). Choose a different benchmark and you get a different constant. The achievement is that the benchmark and the law both come from *one* declared machine — which is what makes the next step a fair comparison rather than a coincidence.
+**The precise statement.** The invariant density and digit-tail law are **`MM-T-005`**, status **CLASSICAL**. That the harmonic-vs-Gauss discrepancy sums to $`\gamma`$ with the explicit remainder $`0 \lt  \gamma - E_N \lt  \tfrac{1}{2N}`$ is **`MM-T-006`**, status **PROVED (LOCAL)** — a checked derivation for this specific benchmark, backed by both the [genesis dossier](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-27/FAREY_GAUSS_GOLDEN_GAMMA_GENESIS.md) (§3) and [FOUNDATIONS.md](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md). Its boundary, from the catalog: *changing the harmonic benchmark shifts the finite part.* So $`\gamma`$ here is not a mystical invariant of the circle; it is the discrepancy between one specific tally ($`1/k`$) and one specific source law ($`\log(1+1/k)`$). Choose a different benchmark and you get a different constant. The achievement is that the benchmark and the law both come from *one* declared machine — which is what makes the next step a fair comparison rather than a coincidence.
 
 ---
 
@@ -123,10 +123,10 @@ $$
 where $`x_N = F_N/F_{N+1}`$ is the finite Fibonacci bracket for the golden path (§3) and $`E_N = H_N - \log(N+1)`$ is the finite Gauss discrepancy (§4). Combining the Fibonacci bracketing width with the Euler tail bound gives a fully rigorous error on the approximation:
 
 $$
-\big|\Omega_N - \Omega\big| < \frac{1}{F_{N+1}F_{N+2}} + \frac{1}{2N}.
+\big|\Omega_N - \Omega\big| \lt  \frac{1}{F_{N+1}F_{N+2}} + \frac{1}{2N}.
 $$
 
-Running this with Python's exact `Fraction` arithmetic at $`N=64`$ already certifies $`\Omega > 0`$, with a certified rational enclosure of approximately $`[0.04071785,  0.04853036]`$ (the true value is $`\varphi^{-1}-\gamma \approx 0.0408`$).
+Running this with Python's exact `Fraction` arithmetic at $`N=64`$ already certifies $`\Omega \gt  0`$, with a certified rational enclosure of approximately $`[0.04071785,  0.04853036]`$ (the true value is $`\varphi^{-1}-\gamma \approx 0.0408`$).
 
 **The precise statement.** This is **`MM-D-007`**, the *Oily $`\Omega`$ as a declared same-carrier comparison*, status **PROVED (LOCAL)**. The word "declared" is doing all the work and is kept in the title on purpose. The catalog limitation reads: *declared difference, not intrinsic topology / physical metric.* The dossier's own "type firewall" spells it out: $`\lambda`$ is **one periodic continued-fraction orbit**, while the Gauss measure is **the invariant distribution over all digit histories** — comparing them is only legitimate *after* you declare the common arithmetic carrier and clock, and changing the selected itinerary, the harmonic benchmark, or the normalization changes the contrast. So the N=64 certificate is an honest finite proof of one thing (the number $`\Omega`$ is positive and roughly $`0.041`$) and silent on another (whether $`\Omega`$ is a canonical observable of anything). **Finite numerical agreement is never a proof certificate for the interpretation** — it certifies the arithmetic, not the story. The interpretation stays **`MM-I-008`, UNVERIFIED**. See §4 of the [genesis dossier](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-27/FAREY_GAUSS_GOLDEN_GAMMA_GENESIS.md).
 
@@ -166,10 +166,10 @@ Why dwell on this? Because "the same constant appeared" is precisely the kind of
 
 **In plain terms.** Underneath the golden-ratio story is a quieter, sturdier observation that the whole SUCC program leans on: **adding one is not the same operation on a ruler as it is on a slide rule.** On an ordinary ruler, stepping from $`x`$ to $`x+1`$ always moves you exactly one unit. On a logarithmic scale, the *same* step moves you by less and less as you go out. The difference between "what the step costs additively" and "what it costs logarithmically" is a small, exactly-defined correction — and when you add up all those corrections starting from one, you get Euler's $`\gamma`$ again, but now from a completely different and very clean direction. Even better, the same bookkeeping reaches out and touches $`\pi^2/6`$.
 
-**The bridge.** For any real $`x>0`$, the additive successor costs $`(x+1)-x = 1`$, while in the natural-log chart the same successor costs $`\log(x+1)-\log(x) = \log(1+\tfrac1x)`$, which is *not* $`1`$. Define the **finite chart defect**
+**The bridge.** For any real $`x\gt 0`$, the additive successor costs $`(x+1)-x = 1`$, while in the natural-log chart the same successor costs $`\log(x+1)-\log(x) = \log(1+\tfrac1x)`$, which is *not* $`1`$. Define the **finite chart defect**
 
 $$
-\delta(x) = \frac1x - \log \Big(1 + \frac1x\Big) > 0,
+\delta(x) = \frac1x - \log \Big(1 + \frac1x\Big) \gt  0,
 $$
 
 the gap between the linearized additive unit $`\tfrac1x`$ and the exact logarithmic increment. Accumulate it over all integer successors to build the **translated Euler field**

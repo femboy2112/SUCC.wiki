@@ -340,7 +340,7 @@ Here is the whole method in one real case, and it is the cleanest illustration o
 Steelman the guess as: pointwise $`\Psi(t)\ge 0`$ and $`\Psi''(t)\ge 0`$ everywhere should force the two-time Gram matrix to be positive definite. Now take the honest test function $`\Psi(t)=t^4`$ (nonnegative value, nonnegative second derivative everywhere) and build the two-time Gram at the sample points $`t=\pm 1`$:
 
 $$
-G=\begin{pmatrix}2 & -14\cr -14 & 2\end{pmatrix},\qquad \det G = (2)(2)-(-14)(-14)=4-196=-192<0.
+G=\begin{pmatrix}2 & -14\cr -14 & 2\end{pmatrix},\qquad \det G = (2)(2)-(-14)(-14)=4-196=-192\lt 0.
 $$
 
 A negative determinant means $`G`$ is **indefinite** — it has a negative eigenvalue — so it is not positive definite. The pointwise-positive function produced a sign-indefinite correlation. (The converse also fails, which pins the lesson down: $`\Psi(t)=1-\cos t`$ gives a *positive* Hilbert Gram while its pointwise curvature $`\Psi''`$ *changes sign*.) The Suzuki kernel these Grams come from is $`K_\Psi(t,u)=\Psi(t)+\Psi(u)-\Psi(t-u)`$ with $`\partial_t\partial_u K_\Psi=\Psi''(t-u)=W_{\mathrm{Weil}}(t-u)`$, which is why this toy calculation is a faithful rehearsal of the real Weil-positivity question — and why cheap pointwise positivity cannot stand in for it.

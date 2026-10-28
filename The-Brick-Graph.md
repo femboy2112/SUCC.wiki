@@ -37,7 +37,7 @@ equivalence **is** normality and is OPEN (Concept 14).
 - **Object.** $`y_{J_B}(n)=\mathrm{Hom}_C(-,n)\big|_{J_B}`$, the representable presheaf on the
   divisibility poset $`C`$ restricted to a finite observer subcategory $`J_B=\lbrace 1,\dots,B\rbrace `$.
 - **Small theorem (Y1, sharp first-distinguishability).**
-  $`y_{J_B}(a)\cong y_{J_B}(b)\iff B< D(a,b)`$, where
+  $`y_{J_B}(a)\cong y_{J_B}(b)\iff B\lt  D(a,b)`$, where
   $`D(a,b)=\min_{p: v_p(a)\neq v_p(b)} p^{ 1+\min(v_p a,v_p b)}`$. A finite observer's probe
   family cannot separate two targets below its horizon; the natural iso is exact *within* $`B`$
   and never promoted to global equivalence.
@@ -92,7 +92,7 @@ equivalence **is** normality and is OPEN (Concept 14).
 - **Small theorem.** The **same** recursive arithmetic triangulation supplies both the ideal
   coherent path $`\lambda`$ and the realized logarithmic correction $`\gamma`$; their difference is
   a well-defined constant with certified finite bounds
-  $`|\Omega_N-\Omega|<\tfrac1{F_{N+1}F_{N+2}}+\tfrac1{2N}`$ ($`N=64`$ proves $`\Omega>0`$).
+  $`|\Omega_N-\Omega|\lt \tfrac1{F_{N+1}F_{N+2}}+\tfrac1{2N}`$ ($`N=64`$ proves $`\Omega\gt 0`$).
 - **Status.** **RESTRICTED-ESTABLISHED** (classical ingredients, proved finite bounds) — and
   explicitly **not canonical**: "the choice of golden reference is **not structural**"
   (`OILY_MACARONI_SOURCE_BRIDGE.md:189`); it does **not** identify a unique source from a
