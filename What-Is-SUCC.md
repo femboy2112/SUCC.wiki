@@ -159,9 +159,11 @@ This "the arrows cancel" condition, $`S_N(h) = o(N)`$, is **the gate** ([π sele
 
 - **The reduction is PROVED.** For all $`N \ge 1`$ and $`h \neq 0`$, the π orbit and the rational BBP orbit stay a bounded distance apart, uniformly: $`\left\lvert \sum_{n\le N} e(h 16^{n-1}\pi) - \sum_{n\le N} e(hU_n) \right\rvert < \tfrac{119}{648}\lvert h\rvert`$ (#293 / SGO-09). This is an elementary $`O_h(1)`$ transport — it *earns the equivalence above*, and supplies **no cancellation** on its own.
 - **An absolute-modulus bound is PROVED (paper, conditional on a published irrationality bound — the proof uses only the Diophantine exponent $`15/2`$, which follows from $`\mu(\pi) \le 7.103`$, Zeilberger–Zudilin), and it is NOT the gate.** On the leading route there is an integer $`J_0`$ with
+
   $$
   \left\lvert \sum_{n\le N} e(hU_n) \right\rvert \le N - \frac{1}{1250}\max \Big(0,\ \lfloor \log_8 N \rfloor - \max(J_0,\ \lceil \log_{64}\lvert h\rvert \rceil)\Big).
   $$
+
   **Read the firewall carefully:** this is a *modulus upper bound*, its normalized value tends to $`1`$, and it is explicitly **NOT** $`S_N(h)=o(N)`$. The onset constant $`J_0`$ is proved to exist but is **not effective** (no number is extracted). A later integer-branch argument improves the coefficient $`1/1250`$ to $`1/29`$ — still a constant improvement only, still not $`o(N)`$.
 - **The gate is OPEN.** $`S_N(h) = o(N)`$ is **UNPROVEN.** It is not proved, not "likely," not "nearly proved." The narrowest sufficient target on record is a *selected-source* collision estimate — whether $`K_p(1) = p^{o(1)}`$ holds on all sufficiently large good primes at scale $`c = 2/5`$ (SCE-07) — and that is itself **OPEN and UNVERIFIED** ([README](https://github.com/femboy2112/SUCC/blob/main/README.md); [frontier](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md)).
 

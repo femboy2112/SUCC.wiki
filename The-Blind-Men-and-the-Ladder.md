@@ -128,11 +128,13 @@ Every symbol ties back to the picture:
 **Two receipts you can check by hand** (in the author's indexing):
 
 - $`x = 3`$: the run $`3 \to 5 \to 1`$ has $`2`$ odd-steps, so $`n = 1`$, with $`f(0)=1`$, $`m=5`$, $`y=1`$.
+
 $$
 3\cdot 3^{2} + 3^{1} + \big(3^{0}\cdot 2^{1}\big)  =  27 + 3 + 2  =  32  =  2^{5}. \checkmark
 $$
 
 - $`x = 7`$: the run $`7 \to 11 \to 17 \to 13 \to 5 \to 1`$ has $`5`$ odd-steps, so $`n = 4`$, with $`f=[1,2,4,7]`$, $`m=11`$, $`y=1`$.
+
 $$
 7\cdot 3^{5} + 3^{4} + \big(3^{3}2^{1} + 3^{2}2^{2} + 3^{1}2^{4} + 3^{0}2^{7}\big)  =  1701 + 81 + 266  =  2048  =  2^{11}. \checkmark
 $$

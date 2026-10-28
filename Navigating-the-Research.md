@@ -33,9 +33,11 @@ shelf of books (the canonical record) stays the authority on what is actually pr
 **The bridge.** Write the body of research as a set of claims $`C = \lbrace c_1, c_2, \dots\rbrace `$, each
 with a status $`\sigma(c)`$ (is it classical? proved locally? only finite-tested? open?). The
 discovery layer is a map
+
 $$
 \mathcal{I} : C \longrightarrow (\text{location}, \text{provenance}, \text{typed relations}),
 $$
+
 and crucially $`\mathcal{I}`$ **does not compute $`\sigma`$**. It records *where* $`\sigma(c)`$ is
 decided and lets you jump there; the value of $`\sigma(c)`$ is read off the canonical record, the
 dossier, or a Lean receipt. The index tells you the address; it never signs the deed.
@@ -60,9 +62,11 @@ vague human phrasings in one column and, in the next, what the thing actually is
 It is a translation dictionary from half-memory to precise location.
 
 **The bridge.** Formally this is a crosswalk
+
 $$
 \text{(natural-language alias)} \longrightarrow \lbrace \text{concept node } MM\text{-}*\rbrace  \cup \lbrace \text{claim family}\rbrace ,
 $$
+
 a many-to-few lookup that lands you on a node ID or a family of claim rows. Two real rows from
 the atlas show the shape:
 
@@ -96,16 +100,20 @@ Each arrow carries a specific logical promise, so the graph tells you not just t
 related but *how* strongly and in which direction.
 
 **The bridge.** The graph is a directed, typed structure
+
 $$
 G = (V, E), \qquad V = \lbrace MM\text{-}*\text{ nodes}\rbrace , \qquad E \subseteq V \times \mathcal{R} \times V,
 $$
+
 where $`\mathcal{R}`$ is a fixed vocabulary of relation types (`reduces_to`, `depends_on`,
 `does_not_imply`, `candidate_bridge`, `shares_value_with`, `shares_source_with`, and the
 descriptive `formalizes`/`specializes`/`generalizes`/`complements`/`constrains`/`motivates`).
 Every node pins its origin as a provenance triple
+
 $$
 \mathrm{prov}(v) = (\text{PR number},\ \text{head SHA},\ \text{repo path}),
 $$
+
 so a node is never a free-floating assertion — it is nailed to an exact state of the tree. For
 example, `MM-N-039` pins to PR #323 at head SHA `ae5dad40…` and path
 `research/2026-10-27/BBP_ECHO_DELAY_TRANSPORT.md`, with status `REFUTED` and kind `counterexample`.
@@ -151,9 +159,11 @@ The vocabulary is deliberately small and sharply defined so this cannot happen b
   independent corroboration.
 
 The "two golden numbers" case is exactly a `does_not_imply`:
+
 $$
 MM\text{-}T\text{-}045 \xrightarrow{\ \text{does\_not\_imply}\ } MM\text{-}T\text{-}004,
 $$
+
 with evidence "Oily $`q^{*}=\varphi^{-2}`$ is NOT the Farey/Gauss fixed point $`\lambda=\varphi^{-1}`$;
 distinct lineages." A separate `shares_value_with` edge records that a third construction carries
 the *value* $`\Omega = \varphi^{-1}-\gamma`$ without sharing a source with the Farey/Gauss one.
@@ -182,15 +192,19 @@ cited somewhere" to the exact file and line where it is defined — and then onw
 and the Lean receipt if one exists.
 
 **The bridge.** Each catalog entry is a tuple
+
 $$
 \big(\text{bare\_id},\ \text{namespace},\ \text{path},\ \text{line},\ \text{raw\_table\_row},\ \text{authority},\ \text{registered}\big),
 $$
+
 with a SHA-256 taken per source document so the row is pinned to exact content. Critically, the
 `authority` field is the constant string **`UNCLASSIFIED_RAW; read original text`**. In other
 words, the catalog deliberately refuses to assign a proof status:
+
 $$
 \text{catalog entry} \ \not\Rightarrow\ \sigma(c).
 $$
+
 Parsing a table row does not certify the claim in it. Two concrete entries make this vivid. `SB-3`
 resolves to
 [`docs/CLAIM_SUPPLEMENT_SELECTED_BRANCH.md`](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_SUPPLEMENT_SELECTED_BRANCH.md)
@@ -230,9 +244,11 @@ do not get silently conflated. The discipline is a clean separation of powers: t
 
 **The bridge.** Think of two maps over the same claim set $`C`$. The discovery layer gives location
 and relations; the canonical record gives the status function
+
 $$
 \sigma : C \longrightarrow \lbrace \text{CLASSICAL},\ \text{PROVED (LOCAL)},\ \text{TESTED MODEL},\ \text{HYPOTHESIS},\ \text{CONDITIONAL},\ \text{UNVERIFIED},\ \text{OPEN},\ \text{REFUTED}\rbrace ,
 $$
+
 plus a name-resolution map from an ambiguous bare prefix to a stable fully-qualified ID (FQID). The
 registry even carries a top-level constant you can read in one line: `RH_PROVED: "NO"`.
 
@@ -264,20 +280,26 @@ base 16 and base 3**, and that RH is a separate open problem. Nothing on this pa
 this repository, closes them.
 
 **The bridge.** With $`e(x) := e^{2\pi i x}`$, the real four-pole orbit is
+
 $$
 U_n = 16^{ n-1}\pi - T_n,
 $$
+
 whose fractional part carries the base-16 digits of π (this is the authentic source, **not** an
 integer carry-recursion — for an integer recursion the sum below is trivially $`N`$ and says
 nothing). The gate is the signed Weyl sum condition
+
 $$
 \forall  h \neq 0:\qquad S_N(h) = \sum_{n \le N} e \big(h U_n\big) = o(N).
 $$
+
 "$`o(N)`$" means the sum grows *strictly slower* than $`N`$ — genuine cancellation among the phases.
 What is actually *proved* is a far weaker, *absolute-modulus* bound,
+
 $$
 \big|S_N(h)\big| \le N - O(\log N) \qquad\Big(\text{with a current coefficient } \tfrac{1}{14}\text{ on the log-count}\Big),
 $$
+
 which, after normalizing by $`N`$, tends to $`1`$ — it does **not** give $`o(N)`$. A ceiling that sits
 just below the trivial maximum is not cancellation. Likewise, carry packing gives $`K_N = O(N/\log N)`$,
 again a bound, not the vanishing.
@@ -396,9 +418,11 @@ text, then read the dossier and any Lean receipt. You began with a fuzzy memory 
 pinned, status-labeled source — and the status you found was *REFUTED*, which is exactly the point.
 
 **The bridge.** The three entry points are three functions into the same pinned source set:
+
 $$
 \text{alias} \xrightarrow{\text{atlas}} MM\text{-}* \xrightarrow{\text{graph}} (\text{PR}, \text{SHA}, \text{path}) \qquad\text{and}\qquad \text{claim ID} \xrightarrow{\text{catalog}} (\text{path}, \text{line}, \text{raw}).
 $$
+
 They compose: the human query and the machine ID land in the same place, by design, so that
 "human topic pages and AI graph ... resolve to the same historical proofs"
 ([`SCHEMA.md`](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/SCHEMA.md)).
