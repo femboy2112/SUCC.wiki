@@ -109,31 +109,32 @@ The author's verbatim statement of it:
 Write $`x`$ for the starting odd number and $`y`$ for the odd number you eventually land on (Collatz says $`y`$ should be able to reach $`1`$). Let:
 
 - $`n = (\text{number of odd-steps}) - 1`$,
-- $`f(k)`$ = the *cumulative* number of divisions-by-two completed through step $`(k+1)`$ — one-indexed, with the trajectory's starting valuation taken as $`0`$,
-- $`2^{m}`$ = the total power of two divided out across the whole run.
+- $`f = [f_0, f_1, \dots, f_{n-1}]`$ = the **signal** — the number of twos divided out at each odd-step (that step's $`2`$-adic valuation),
+- $`F(k) = f_0 + f_1 + \cdots + f_k`$ = the running total of the signal through step $`k`$ (the partial sums of $`f`$); the exponents of $`2`$ in the convolution are these partial sums, not the individual entries,
+- $`2^{m}`$ = the total power of two divided out across the *whole* run — the signal plus the final landing step's own valuation — so $`m \gt f_0 + \cdots + f_{n-1}`$.
 
 Then the trajectory satisfies exactly:
 
 $$
-\boxed{ y\cdot 2^{m}  =  x\cdot 3^{ n+1}  +  3^{ n}  +  \sum_{k=0}^{n-1} 3^{ n-1-k} 2^{ f(k)} }
+\boxed{ y\cdot 2^{m}  =  x\cdot 3^{ n+1}  +  3^{ n}  +  \sum_{k=0}^{n-1} 3^{ n-1-k} 2^{ F(k)} }
 $$
 
 Every symbol ties back to the picture:
 
 - $`x\cdot 3^{ n+1}`$ — where you *started*, carried through all the multiply-by-three steps.
-- $`\sum_{k=0}^{n-1} 3^{ n-1-k} 2^{ f(k)}`$ — the **convolution** the author named: the geometric run of powers of $`3`$ (the $`3^{ n-1-k}`$) folded against the $`2`$-adic *signal* $`2^{ f(k)}`$ (the record of carries/divisions). This is the "conv(powers of 3, collatz signal)."
+- $`\sum_{k=0}^{n-1} 3^{ n-1-k} 2^{ F(k)}`$ — the **convolution** the author named: the geometric run of powers of $`3`$ (the $`3^{ n-1-k}`$) folded against the $`2`$-adic *signal* $`f`$ — the record of carries/divisions, i.e. how many twos come out at each step. Because a convolution *accumulates*, the exponent of $`2`$ in the $`k`$-th term is the running total $`F(k)=f_0+\cdots+f_k`$, not a single entry of the signal. This is the "conv(powers of 3, collatz signal)."
 - The standalone $`+ 3^{ n}`$ — this is the convolution's opening term, pulled out and written in the open. It belongs at the very start of the sum once you reindex it to include the initial step (whose $`2`$-adic valuation is $`0`$), and it equals $`3^{ n}`$ precisely because that starting valuation is $`0`$, so $`2^{0}=1`$. Keeping it visible is the honest output of unrolling the raw algebra and tracking every term; absorb it back into the sum and you get the equivalent "clean" form. The author's bookkeeping keeps the initial condition in plain sight.
 - $`y\cdot 2^{m}`$ — where you *land*: a power of two times the final odd number.
 
 **Two receipts you can check by hand** (in the author's indexing):
 
-- $`x = 3`$: the run $`3 \to 5 \to 1`$ has $`2`$ odd-steps, so $`n = 1`$, with $`f(0)=1`$, $`m=5`$, $`y=1`$.
+- $`x = 3`$: the run $`3 \to 5 \to 1`$ has $`2`$ odd-steps, so $`n = 1`$, with signal $`f=[1]`$ (so $`F(0)=1`$), $`m=5`$, $`y=1`$.
 
 $$
 3\cdot 3^{2} + 3^{1} + \big(3^{0}\cdot 2^{1}\big)  =  27 + 3 + 2  =  32  =  2^{5}. \checkmark
 $$
 
-- $`x = 7`$: the run $`7 \to 11 \to 17 \to 13 \to 5 \to 1`$ has $`5`$ odd-steps, so $`n = 4`$, with $`f=[1,2,4,7]`$, $`m=11`$, $`y=1`$.
+- $`x = 7`$: the run $`7 \to 11 \to 17 \to 13 \to 5 \to 1`$ has $`5`$ odd-steps, so $`n = 4`$, with signal $`f=[1,1,2,3]`$ — its partial sums $`1,\ 1+1,\ 1+1+2,\ 1+1+2+3`$ are the exponents $`F=[1,2,4,7]`$ — and $`m = 1+1+2+3+4 = 11`$ (the signal, plus the final step's valuation $`4`$), $`y=1`$.
 
 $$
 7\cdot 3^{5} + 3^{4} + \big(3^{3}2^{1} + 3^{2}2^{2} + 3^{1}2^{4} + 3^{0}2^{7}\big)  =  1701 + 81 + 266  =  2048  =  2^{11}. \checkmark
@@ -143,7 +144,7 @@ $$
 
 **Status: CLASSICAL trajectory bookkeeping — an exact identity, verified. It is NOT progress toward the Collatz conjecture.** This is the crucial seam, and it is where the author's own instinct is sharpest. The final clause — "there exists $`f(k)`$ such that $`y = 1`$" — makes the problem sound like a search for lucky exponents. It is not, and that is the whole point.
 
-The $`f(k)`$ are **not free parameters you get to choose.** Each increment in $`f`$ is *forced* by arithmetic: at the $`k`$-th odd number $`n_k`$ in the trajectory, the number of twos you divide out is
+The entries $`f_k`$ of the signal are **not free parameters you get to choose.** Each one is *forced* by arithmetic: at the $`k`$-th odd number $`n_k`$ in the trajectory, the number of twos you divide out is
 
 $$
 v_2\big(3n_k + 1\big)  =  \text{the exact power of } 2 \text{ dividing } 3n_k+1,
