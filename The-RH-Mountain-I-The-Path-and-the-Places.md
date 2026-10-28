@@ -14,7 +14,7 @@ Read each idea in three layers: **Plain terms** (the picture he's holding), **Th
 
 **The bridge.** The sum of naturals is
 $$
-\sum_{n\ge 1} n \;=\; \sum_n n^{1} \;=\; \sum_n n^{-(-1)},
+\sum_{n\ge 1} n  =  \sum_n n^{1}  =  \sum_n n^{-(-1)},
 $$
 which is the Riemann zeta function $\zeta(s)=\sum_n n^{-s}$ read at the single point $s=-1$. The one self-consistent "path," analytic continuation, assigns
 $$
@@ -26,7 +26,7 @@ Why stare at $s=-1$ at all? Because the prime content of zeta is the Euler produ
 
 One honest subtlety keeps the picture from overreaching: at $s=-1$ the Euler **product** itself diverges — $\prod_p \frac{1}{1-p}$ does not converge, so $-1/12$ does *not* come from multiplying the factors. The lawful way to "read the primes at $s=-1$" is the functional equation, which reflects $s=-1$ onto $s=2$:
 $$
-\zeta(-1) \;=\; 2^{-1}\,\pi^{-2}\,\sin\!\big(-\tfrac{\pi}{2}\big)\,\Gamma(2)\,\zeta(2) \;=\; \tfrac12\cdot\tfrac1{\pi^2}\cdot(-1)\cdot 1\cdot \tfrac{\pi^2}{6} \;=\; -\tfrac1{12}.
+\zeta(-1)  =  2^{-1} \pi^{-2} \sin \big(-\tfrac{\pi}{2}\big) \Gamma(2) \zeta(2)  =  \tfrac12\cdot\tfrac1{\pi^2}\cdot(-1)\cdot 1\cdot \tfrac{\pi^2}{6}  =  -\tfrac1{12}.
 $$
 At $s=2$ the Euler product $\prod_p \frac{1}{1-p^{-2}}$ genuinely converges, so the prime structure "at $s=-1$" really lives at the reflected point $s=2$, and the functional equation carries it across. The Basel value $\pi^2/6$ goes in and $-1/12$ comes right back out.
 
@@ -40,7 +40,7 @@ At $s=2$ the Euler product $\prod_p \frac{1}{1-p^{-2}}$ genuinely converges, so 
 
 **The bridge.** A prime genuinely *is* a phase. Write $s=\sigma+it$:
 $$
-p^{-s} = p^{-\sigma}\,e^{-it\log p}.
+p^{-s} = p^{-\sigma} e^{-it\log p}.
 $$
 The factor $e^{-it\log p}$ is a point on the unit circle spinning at frequency $\log p$. On the critical line (where $t$ runs) each prime is exactly a rotating phase, and the way those rotations interfere is the content of the Riemann–Weil **explicit formula** — the true home of "primes out of phase."
 
@@ -60,7 +60,7 @@ And "a new prime at the point of infinite finite completion" is Euclid in poetry
 $$
 -1 = (p-1) + (p-1)p + (p-1)p^2 + \cdots = \frac{p-1}{1-p} = -1,
 $$
-and at every finite level the partial sum is $p^k-1 \equiv -1 \pmod{p^k}$. So $-1$ is exactly $\lim_k\,(p^k-1)$ — the author's intuition is correct on the nose. Taking all the finite levels together, the inverse limit $\varprojlim_k \mathbb Z/p^k\mathbb Z = \mathbb Z_p$ **locks** the whole tower onto the single number $-1$. "After infinite finite terms, locked into $-1$" is precisely that passage to the limit, and his "point of infinite finite completion" is the profinite completion $\widehat{\mathbb Z} = \prod_p \mathbb Z_p$. The analytic side keeps a matching avatar: the functional equation's factor $\sin(\pi s/2)$ is a genuine oscillation that reads $\sin(-\pi/2) = -1$ right at $s=-1$.
+and at every finite level the partial sum is $p^k-1 \equiv -1 \pmod{p^k}$. So $-1$ is exactly $\lim_k (p^k-1)$ — the author's intuition is correct on the nose. Taking all the finite levels together, the inverse limit $\varprojlim_k \mathbb Z/p^k\mathbb Z = \mathbb Z_p$ **locks** the whole tower onto the single number $-1$. "After infinite finite terms, locked into $-1$" is precisely that passage to the limit, and his "point of infinite finite completion" is the profinite completion $\widehat{\mathbb Z} = \prod_p \mathbb Z_p$. The analytic side keeps a matching avatar: the functional equation's factor $\sin(\pi s/2)$ is a genuine oscillation that reads $\sin(-\pi/2) = -1$ right at $s=-1$.
 
 **The precise statement.** The identity $-1 = \lim_k(p^k-1)$ and the lock-in under the inverse limit are **real, standard facts about $\mathbb Z_p$**. **Status: classical.** *Boundary* — and this is the load-bearing seam of the whole page: the freezing happens at the **p-adic places**, while the rotations $e^{-it\log p}$ happen at the **Archimedean place** (the "real infinity," the critical line). These are **different completions of $\mathbb Q$ — different circles**. The adeles hold every place at once, but holding them together is not making them the same circle. In fact, on the critical line the prime-rotors do *not* freeze at all: they **equidistribute** (the differences grow, they do not shrink). The genuine freeze-to-$(-1)$ is the profinite one, not the Archimedean one; the author's single "infinity" is really two. None of this is progress on RH, a claim about any zero, or a value claim on $\zeta(-1)$ — and a completion is a limit object, not a finished infinite computation. RH is **OPEN**.
 
@@ -72,22 +72,22 @@ and at every finite level the partial sum is $p^k-1 \equiv -1 \pmod{p^k}$. So $-
 
 **The bridge.** Each clause of that sentence names a real operation on
 $$
-\Gamma(z) = \int_0^\infty t^{\,z-1}\,e^{-t}\,dt, \qquad \Gamma(n) = (n-1)!.
+\Gamma(z) = \int_0^\infty t^{ z-1} e^{-t} dt, \qquad \Gamma(n) = (n-1)!.
 $$
 - *value → continuum-sheet:* $\Gamma$ is the **Mellin transform** of $e^{-t}$; it spreads the discrete factorial into a continuous integral that interpolates $n!$ to all complex $z$.
 - *"rotate like 90s":* **Wick rotation** $t\mapsto it$ (and $i=e^{i\pi/2}$ is a $90^\circ$ turn) converts the decay $e^{-t}$ into the oscillation $e^{-it}$ — Laplace transform turning into Fourier — and $\Gamma$ stays analytic across the turn.
 - *"rotate against itself → interference":* the **reflection formula**
 $$
-\Gamma(z)\,\Gamma(1-z) = \frac{\pi}{\sin(\pi z)}
+\Gamma(z) \Gamma(1-z) = \frac{\pi}{\sin(\pi z)}
 $$
 rotates $\Gamma$ against its own mirror $z\leftrightarrow 1-z$, and out comes the sine — the *same* $\sin$ that appeared as the functional-equation phase in the last two sections. The picture is internally consistent.
-- *"collapse → value":* **Laplace's method / stationary phase** localizes the integral at its saddle point, and Stirling's formula $\Gamma(z)\sim\sqrt{2\pi}\,z^{\,z-1/2}e^{-z}$ falls out. One honest sharpening of his words: the collapse is **destructive** interference everywhere *except* the stationary point — the oscillations cancel away from the saddle and the value concentrates where the phase stands still. "Constructively interferes" is better read as "coherent at the saddle, cancelling elsewhere."
+- *"collapse → value":* **Laplace's method / stationary phase** localizes the integral at its saddle point, and Stirling's formula $\Gamma(z)\sim\sqrt{2\pi} z^{ z-1/2}e^{-z}$ falls out. One honest sharpening of his words: the collapse is **destructive** interference everywhere *except* the stationary point — the oscillations cancel away from the saddle and the value concentrates where the phase stands still. "Constructively interferes" is better read as "coherent at the saddle, cancelling elsewhere."
 
 Now the payoff, and it closes the page. The **completed** zeta function is
 $$
-\xi(s) = \pi^{-s/2}\,\Gamma\!\big(\tfrac{s}{2}\big)\,\zeta(s), \qquad \xi(s) = \xi(1-s).
+\xi(s) = \pi^{-s/2} \Gamma \big(\tfrac{s}{2}\big) \zeta(s), \qquad \xi(s) = \xi(1-s).
 $$
-In Tate's framework the block $\pi^{-s/2}\,\Gamma(s/2)$ is the local Euler factor at the **Archimedean place** — the "Euler factor of the infinite prime," the exact analogue of $(1-p^{-s})^{-1}$ at each finite prime $p$. So $\xi$ really *is* the author's "all places at once": the Gamma factor (the rotations, the real place, $\infty$) times the Euler product (the $-1$-mod-$p$ freezing, the p-adic places). The Gamma function he almost forgot is the Archimedean prime that completes the adelic picture — and it is precisely what powers the functional-equation symmetry $s\leftrightarrow 1-s$. The rotations he kept feeling have a home, and it is the $\Gamma$ factor.
+In Tate's framework the block $\pi^{-s/2} \Gamma(s/2)$ is the local Euler factor at the **Archimedean place** — the "Euler factor of the infinite prime," the exact analogue of $(1-p^{-s})^{-1}$ at each finite prime $p$. So $\xi$ really *is* the author's "all places at once": the Gamma factor (the rotations, the real place, $\infty$) times the Euler product (the $-1$-mod-$p$ freezing, the p-adic places). The Gamma function he almost forgot is the Archimedean prime that completes the adelic picture — and it is precisely what powers the functional-equation symmetry $s\leftrightarrow 1-s$. The rotations he kept feeling have a home, and it is the $\Gamma$ factor.
 
 **The precise statement.** Every ingredient — $\Gamma$, the Mellin transform, Wick rotation, Laplace/stationary phase, the reflection formula, the completed $\xi$, and Tate's local factor at $\infty$ — is **classical and standard**. **Status: established, not new, not RH progress.** *Boundary:* "rotate like 90s" is really a **family** of related-but-distinct rotations (Wick $t\mapsto it$, multiplication by $i$, the reflection $z\leftrightarrow 1-z$), not one single operation; and "interference/collapse" is classical asymptotics, not quantum or physical evidence. No zeros of $\zeta$ are used anywhere. RH is **OPEN** (RH proved: NO).
 

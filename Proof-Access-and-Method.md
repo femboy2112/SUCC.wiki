@@ -74,10 +74,10 @@ Each class is a precise mathematical condition on the triple. Writing $z$ for a 
 - **FuckedField**, three disjoint modes:
   - *nonexistence* — every finite horizon $z_N$ is satisfiable, but the global $z$ provably does not exist;
   - *nonidentifiability (toolkit)* — the permitted action/readout closure forces distinct source states carrying different target values to look identical;
-  - *phantom source-map* — the quantifier order is $\forall N\,\exists z_N$ but **not** $\exists z\,\forall N$. For every finite stage some source matches it, yet no one source matches every stage.
+  - *phantom source-map* — the quantifier order is $\forall N \exists z_N$ but **not** $\exists z \forall N$. For every finite stage some source matches it, yet no one source matches every stage.
 - **Unresolved:** none of the above is *proved*. "We cannot currently prove or disprove this within this toolkit."
 
-The phantom-source quantifier swap, $\forall N\,\exists z_N$ versus $\exists z\,\forall N$, is the mathematical heart of the whole taxonomy: the difference between "every finite view is explainable" and "there is one thing that explains them all" is exactly the gap between what a finite observer sees and what globally exists.
+The phantom-source quantifier swap, $\forall N \exists z_N$ versus $\exists z \forall N$, is the mathematical heart of the whole taxonomy: the difference between "every finite view is explainable" and "there is one thing that explains them all" is exactly the gap between what a finite observer sees and what globally exists.
 
 ### The precise statement — with the project's own calibration examples
 
@@ -90,12 +90,12 @@ and
 
 | Class | Calibration example | Status in repo |
 |---|---|---|
-| SimpleField | the $2$-adic point $x_n = \text{seed} \bmod 2^{\,n}$ with a uniform coordinate decoder and modular coherence | PROVED ELEMENTARY |
+| SimpleField | the $2$-adic point $x_n = \text{seed} \bmod 2^{ n}$ with a uniform coordinate decoder and modular coherence | PROVED ELEMENTARY |
 | IdealHardField | a decidable, finitely-branching **Kleene binary tree**: every level is inhabited (so an infinite path exists, by König's lemma) yet no path is computable (by self-diagonalization) | CLASSICAL / PROVED PAPER |
 | IdealHard boundary | effective compactness + a **unique** path $\Rightarrow$ a computable path; hence a tree with no computable path must have at least two paths | PROVED CLASSICAL |
-| FuckedField / nonexistence | the noncompact tail $X_n=\{m\ge n\}$, a strictly-decreasing-naturals tree: every finite level inhabited, empty global limit by well-foundedness | PROVED ELEMENTARY |
-| FuckedField / phantom source-map | a profinite CRT "ghost" ($x_2=1$, $x_p=0$ for odd $p$): $\forall N\,\exists z_N$ matching $N$ stages, $\neg\,\exists z\,\forall N$ | PROVED EXACT (quantifier-correct) |
-| FuckedField / toolkit | a hidden-tag source $\{(x,t)\}$ where the action flips $x$ and the readout sees $x$ only; $(0,0)$ and $(0,1)$ are indistinguishable for all words, until a new-tag probe repairs it | PROVED EXACT |
+| FuckedField / nonexistence | the noncompact tail $X_n=\lbrace m\ge n\rbrace $, a strictly-decreasing-naturals tree: every finite level inhabited, empty global limit by well-foundedness | PROVED ELEMENTARY |
+| FuckedField / phantom source-map | a profinite CRT "ghost" ($x_2=1$, $x_p=0$ for odd $p$): $\forall N \exists z_N$ matching $N$ stages, $\neg \exists z \forall N$ | PROVED EXACT (quantifier-correct) |
+| FuckedField / toolkit | a hidden-tag source $\lbrace (x,t)\rbrace $ where the action flips $x$ and the readout sees $x$ only; $(0,0)$ and $(0,1)$ are indistinguishable for all words, until a new-tag probe repairs it | PROVED EXACT |
 | Unresolved | the Tate/Suzuki completed-Weil sign: high-sector coercivity is proved, the all-radii low-Schur sign is uncertified $\Rightarrow$ **not classifiable** | UNVERIFIED / not classifiable |
 
 **Boundary:** the Kleene-tree example shows IdealHard is a real, inhabited category (it is not empty), but it is a calibration *model*, not a statement about any target the project cares about. The toolkit example *repairs* — a richer probe can move a target out of the FuckedField/toolkit mode — which is exactly why "dark" never means "impossible."
@@ -177,10 +177,10 @@ certifies "a declared finite model, not authentication of a physical instrument.
 **The bridge.** The real
 
 $$
-\Omega_4 = \sum_{e} 4^{-(e+1)}\cdot \mathbf{1}\big[\varphi_e(e)\!\downarrow\big]
+\Omega_4 = \sum_{e} 4^{-(e+1)}\cdot \mathbf{1}\big[\varphi_e(e) \downarrow\big]
 $$
 
-is provably noncomputable, yet it has exact rational enclosures at every finite precision. Here $\mathbf{1}[\varphi_e(e)\!\downarrow]$ is $1$ exactly when the $e$-th program halts on its own index.
+is provably noncomputable, yet it has exact rational enclosures at every finite precision. Here $\mathbf{1}[\varphi_e(e) \downarrow]$ is $1$ exactly when the $e$-th program halts on its own index.
 
 **Precise statement.** PROVED
 ([OBSERVER_PROOF_ACCESS.md](https://github.com/femboy2112/SUCC/blob/main/docs/OBSERVER_PROOF_ACCESS.md) §3). **Boundary:** a finite observer *handed* $\Omega_4$ would be holding unbounded halting information as an assumed oracle — a warning against mistaking "I can query it" for "I can compute it."
@@ -200,7 +200,7 @@ SUCC grows from physical and semantic intuition — hunches, analogies, "it feel
 The method is a three-stage loop applied to every proposal $p$ — a hypothesis, an analogy, a proposed arrow between pipeline levels, a candidate theorem:
 
 $$
-p \;\xrightarrow{\ \text{Steelman}\ }\; \hat p \;\xrightarrow{\ \text{Crucible}\ }\; \{\text{receipt or named wall}\} \;\xrightarrow{\ \text{Verdict}\ }\; \text{(label, scope)}.
+p  \xrightarrow{\ \text{Steelman}\ }  \hat p  \xrightarrow{\ \text{Crucible}\ }  \lbrace \text{receipt or named wall}\rbrace   \xrightarrow{\ \text{Verdict}\ }  \text{(label, scope)}.
 $$
 
 Read $\hat p$ as "the honest strongest version of the idea," the Crucible as the adversarial test, and the output as a status label together with an explicit *boundary* — what the surviving claim does not buy.
@@ -247,13 +247,13 @@ The positivity firewall guards against the project's most seductive mistake. Man
 Here is exactly where the cheap positivity comes from, and exactly why it is not enough. For a positive semantic evidence distribution with exponential-family normalizer
 
 $$
-Z(\theta)=\sum_n a(n)\,e^{\theta\cdot v(n)},\qquad \nabla^2 \log Z = \mathrm{Cov}(v,v)\succeq 0,
+Z(\theta)=\sum_n a(n) e^{\theta\cdot v(n)},\qquad \nabla^2 \log Z = \mathrm{Cov}(v,v)\succeq 0,
 $$
 
 the Hessian of $\log Z$ is a covariance, so it is automatically positive semidefinite ($\succeq 0$). A square-root encoding turns that covariance into a Hilbert-space metric — genuinely positive, genuinely free. The firewall is the refusal to identify this $\succeq 0$ with completed-Weil positivity:
 
 $$
-\underbrace{\mathrm{Cov}(v,v)\succeq 0}_{\text{cheap; fakes have it too}} \;\;\not\Longrightarrow\;\; \underbrace{W_{\mathrm{Weil}}\succeq 0}_{\text{the hard, RH-equivalent fact}}.
+\underbrace{\mathrm{Cov}(v,v)\succeq 0}_{\text{cheap; fakes have it too}}   \not\Longrightarrow   \underbrace{W_{\mathrm{Weil}}\succeq 0}_{\text{the hard, RH-equivalent fact}}.
 $$
 
 The missing step is a genuine *source-sensitive* theorem; it cannot be a reused positivity of covariance, because the counterfeit arithmetic sources satisfy the left side without satisfying the right.
@@ -277,7 +277,7 @@ This rule cuts both ways and that is the point: it protects good ideas from lazy
 A refutation is admissible only if it carries one of four receipt types:
 
 $$
-\text{receipt} \in \{\ \text{concrete counterexample},\ \text{cited classical theorem},\ \text{ledger REFUTED entry},\ \text{typed contradiction}\ \}.
+\text{receipt} \in \lbrace \ \text{concrete counterexample},\ \text{cited classical theorem},\ \text{ledger REFUTED entry},\ \text{typed contradiction}\ \rbrace .
 $$
 
 If no element of that set can be produced, the output is not "REFUTED" but
@@ -302,14 +302,14 @@ Every pass through the loop ends in a verdict — never a shrug. There are exact
 
 The three verdicts, and the invariant that no test promotes:
 
-- **SURVIVES** — emit a label $\in\{$ CLASSICAL, PROVED LOCAL, TESTED MODEL, HYPOTHESIS $\}$ *and* the boundary (what it does not establish).
+- **SURVIVES** — emit a label $\in\lbrace $ CLASSICAL, PROVED LOCAL, TESTED MODEL, HYPOTHESIS $\rbrace $ *and* the boundary (what it does not establish).
 - **FAILS** — with its receipt, then one of: *repair* (restrict domain / weaken a quantifier / change the arrow), *pivot* (name the nearby true statement), or *retire* (record the labeled REFUTED corpse — never delete it).
 - **PRODUCTIVE FAILURE** — the failed idea leaves a true residual constraint or a lemma target; record it as the next falsification opportunity.
 
 The promotion invariant:
 
 $$
-\text{status upgrade} \iff \text{independent proof},\qquad \text{numerical agreement}\;\not\Rightarrow\;\text{promotion}.
+\text{status upgrade} \iff \text{independent proof},\qquad \text{numerical agreement} \not\Rightarrow \text{promotion}.
 $$
 
 ### The precise statement — the ledger's labels
@@ -340,7 +340,7 @@ Here is the whole method in one real case, and it is the cleanest illustration o
 Steelman the guess as: pointwise $\Psi(t)\ge 0$ and $\Psi''(t)\ge 0$ everywhere should force the two-time Gram matrix to be positive definite. Now take the honest test function $\Psi(t)=t^4$ (nonnegative value, nonnegative second derivative everywhere) and build the two-time Gram at the sample points $t=\pm 1$:
 
 $$
-G=\begin{pmatrix}2 & -14\\ -14 & 2\end{pmatrix},\qquad \det G = (2)(2)-(-14)(-14)=4-196=-192<0.
+G=\begin{pmatrix}2 & -14\cr -14 & 2\end{pmatrix},\qquad \det G = (2)(2)-(-14)(-14)=4-196=-192<0.
 $$
 
 A negative determinant means $G$ is **indefinite** — it has a negative eigenvalue — so it is not positive definite. The pointwise-positive function produced a sign-indefinite correlation. (The converse also fails, which pins the lesson down: $\Psi(t)=1-\cos t$ gives a *positive* Hilbert Gram while its pointwise curvature $\Psi''$ *changes sign*.) The Suzuki kernel these Grams come from is $K_\Psi(t,u)=\Psi(t)+\Psi(u)-\Psi(t-u)$ with $\partial_t\partial_u K_\Psi=\Psi''(t-u)=W_{\mathrm{Weil}}(t-u)$, which is why this toy calculation is a faithful rehearsal of the real Weil-positivity question — and why cheap pointwise positivity cannot stand in for it.
@@ -364,16 +364,16 @@ One more worked boundary, because it is the single most common way an onlooker c
 Write $e(x):=\exp(2\pi i x)$ and let $U_n$ be the authentic source history. The gate for base-$16$ normality of $\pi$ is a *cancellation* statement — a little-$o$:
 
 $$
-\pi \text{ is base-16 normal} \iff S_N(h)=\sum_{n\le N} e\big(h\,U_n\big)=o(N)\quad\text{for every fixed integer } h\neq 0.
+\pi \text{ is base-16 normal} \iff S_N(h)=\sum_{n\le N} e\big(h U_n\big)=o(N)\quad\text{for every fixed integer } h\neq 0.
 $$
 
 What is proved is only an **absolute-modulus** bound of the frontier form
 
 $$
-|S_N(h)| \le N - O(\log N) \;\xrightarrow[\text{normalize by } N]{}\; 1,\qquad\text{which is } \neq o(N).
+|S_N(h)| \le N - O(\log N)  \xrightarrow[\text{normalize by } N]{}  1,\qquad\text{which is } \neq o(N).
 $$
 
-A separate proved estimate controls how closely the carrier sum tracks the true $\pi$ sum — a difference bounded by a constant, so $O_h(1/N)$ after normalizing — but that too "does not assert $S_N(h)=o(N)$." Reaching $o(N)$ would require, for a growing band of frequencies $H_N$, that $H_N\,(1-c_N)^2\to 0$; merely $c_N\to 1$ is provably insufficient.
+A separate proved estimate controls how closely the carrier sum tracks the true $\pi$ sum — a difference bounded by a constant, so $O_h(1/N)$ after normalizing — but that too "does not assert $S_N(h)=o(N)$." Reaching $o(N)$ would require, for a growing band of frequencies $H_N$, that $H_N (1-c_N)^2\to 0$; merely $c_N\to 1$ is provably insufficient.
 
 ### The precise statement
 

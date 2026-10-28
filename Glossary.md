@@ -22,7 +22,7 @@ Status labels used throughout: **CLASSICAL**, **PROVED (LOCAL)**, **TESTED MODEL
 
 **The bridge.** The proven result has the shape
 $$
-\Big\lvert \sum_{n\le N} e(hU_n)\Big\rvert \;\le\; N - \frac{1}{c}\,\big(\text{a term that grows like }\log N\big).
+\Big\lvert \sum_{n\le N} e(hU_n)\Big\rvert  \le  N - \frac{1}{c} \big(\text{a term that grows like }\log N\big).
 $$
 Here $N$ is the number of terms, and the subtracted piece grows only logarithmically. Divide by $N$: the right side tends to $1$. So even at best the normalized sum is pushed *just barely* under its ceiling.
 
@@ -32,7 +32,7 @@ Here $N$ is the number of terms, and the subtracted piece grows only logarithmic
 
 **In plain terms.** BBP is a classical formula that lets you compute a chosen hexadecimal (base-16) digit of π without computing all the earlier ones. In this project it is the source of the exact recurrence whose orbit carries π's base-16 digits.
 
-**The bridge.** The repository works with the single authentic BBP recurrence driving the orbit $U_n$ (see *Four-pole source*). The base-16 digits live in the fractional parts $x_n=\{U_n\}$.
+**The bridge.** The repository works with the single authentic BBP recurrence driving the orbit $U_n$ (see *Four-pole source*). The base-16 digits live in the fractional parts $x_n=\lbrace U_n\rbrace $.
 
 **The precise statement.** The repository refers to this throughout as the "BBP recurrence"; the acronym expands to Bailey–Borwein–Plouffe in the classical literature. **Status: CLASSICAL** (the spigot formula). Boundary: having a digit-extraction formula tells you nothing about whether the digits are *equidistributed* — that is the open normality question, not the spigot. See [INDEX.md](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/INDEX.md).
 
@@ -42,7 +42,7 @@ Here $N$ is the number of terms, and the subtracted piece grows only logarithmic
 
 **The bridge.** Typical carriers form a chain,
 $$
-\mathbb{N}\;\to\;\mathbb{Z}\;\to\;\mathbb{Q}\;\to\;\mathbb{Q}(i)\;\to\;\mathbb{C}, \qquad \{\mathbb{Z}/n\mathbb{Z}\}\;\to\;\widehat{\mathbb{Z}}\;\to\;\mathbb{A}_f\;\to\;\mathbb{A}_{\mathbb{Q}},
+\mathbb{N} \to \mathbb{Z} \to \mathbb{Q} \to \mathbb{Q}(i) \to \mathbb{C}, \qquad \lbrace \mathbb{Z}/n\mathbb{Z}\rbrace  \to \widehat{\mathbb{Z}} \to \mathbb{A}_f \to \mathbb{A}_{\mathbb{Q}},
 $$
 each arrow a specific admissible construction (group completion, localization, quotient, completion, product). The arrows are typed: a proper embedding is **not** an isomorphism, a dense inclusion is **not** an equality.
 
@@ -82,7 +82,7 @@ Each arrow adds one realized fact. $O_\omega$ glues all compatible records. The 
 
 **The bridge.** For a finite stochastic readout $C$ and two distributions $p,q$,
 $$
-\mathrm{TV}(Cp,Cq)\;\le\;\mathrm{TV}(p,q),
+\mathrm{TV}(Cp,Cq) \le \mathrm{TV}(p,q),
 $$
 where $\mathrm{TV}$ is total-variation distinguishability. The channel $C$ is the "processing"; the inequality says it never increases separability.
 
@@ -106,7 +106,7 @@ So $e(x)$ has modulus $1$, and $e(\text{integer})=1$: only the fractional part o
 
 **The bridge.**
 $$
-\delta(x)=\frac1x-\log\!\Big(1+\frac1x\Big)\;>\;0.
+\delta(x)=\frac1x-\log \Big(1+\frac1x\Big) > 0.
 $$
 The $1/x$ is the harmonic (plain-ruler) increment; the $\log(1+1/x)$ is the log-ruler increment; $\delta(x)$ is the source-typed discrepancy between them.
 
@@ -126,11 +126,11 @@ The $1/x$ is the harmonic (plain-ruler) increment; the $\log(1+1/x)$ is the log-
 
 **The bridge.**
 $$
-\mathrm{FieldClass}(\text{Source},\text{Target},\text{Tools})\in\{\text{Simple},\ \text{IdealHard},\ \text{Fucked},\ \text{Unresolved}\}.
+\mathrm{FieldClass}(\text{Source},\text{Target},\text{Tools})\in\lbrace \text{Simple},\ \text{IdealHard},\ \text{Fucked},\ \text{Unresolved}\rbrace .
 $$
 - **SimpleField** — a verified finite program returns any requested finite coordinate.
 - **IdealHardField** — provably exists/true, yet *provably* no computable selector for a witness (slowness alone does not count).
-- **FuckedField** — a proved impossibility or non-identifiable fiber (nonexistence; toolkit non-identifiability; or a phantom source-map, quantifier order $\forall N\,\exists z$, not $\exists z\,\forall N$).
+- **FuckedField** — a proved impossibility or non-identifiable fiber (nonexistence; toolkit non-identifiability; or a phantom source-map, quantifier order $\forall N \exists z$, not $\exists z \forall N$).
 - **Unresolved** — none of the above is *proved*; "we currently cannot decide within this toolkit."
 
 **The precise statement.** Definitions live in `field_limit_compactness.py`, with calibration examples for each class. **Status: PROVED** for the calibration examples; **Unresolved** is explicitly *not* a theorem of impossibility. Boundary: **RH is NOT classified** here — it is recorded `UNVERIFIED`, never labeled IdealHard/undecidable/Fucked. See [OBSERVER_PROOF_ACCESS.md](https://github.com/femboy2112/SUCC/blob/main/docs/OBSERVER_PROOF_ACCESS.md) and [[Proof Access and Method|Proof-Access-and-Method]].
@@ -155,17 +155,17 @@ automatically positive semidefinite — for authentic *and* counterfeit $a(n)$ a
 $$
 r(n)=\frac{4}{8n-7}-\frac{2}{8n-4}-\frac{1}{8n-3}-\frac{1}{8n-2},\qquad U_0=0,\qquad U_{n+1}=16U_n+r(n+1).
 $$
-The four fractions are the poles; $U_{n+1}=16U_n+r(n+1)$ is the $\times 16$ shift (one hex digit) plus the fresh source term; $U_0=0$ is the zero anchor. Unwrapped, $U_n=16^{n-1}\pi - T_n$, with $T_n$ the accumulated rational carry, so the fractional part $x_n=\{U_n\}$ holds the digits.
+The four fractions are the poles; $U_{n+1}=16U_n+r(n+1)$ is the $\times 16$ shift (one hex digit) plus the fresh source term; $U_0=0$ is the zero anchor. Unwrapped, $U_n=16^{n-1}\pi - T_n$, with $T_n$ the accumulated rational carry, so the fractional part $x_n=\lbrace U_n\rbrace $ holds the digits.
 
 **The precise statement.** All $U_n$ are exact rationals; literal integer carries and the forcing conductor belong to the source, not to metadata. **Status: CLASSICAL** (the BBP recurrence). Boundary: $U_n$ is the **real** four-pole orbit — not an integer carry-recursion (for that the Weyl sum is trivially $N$). Changing the seed or the forcing produces non-normal counterfeits, which is exactly why they are used as controls. See [PI_SELECTED_CATEGORICAL_FRONTIER.md §0](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md).
 
 ### FUCC
 
-**In plain terms.** SUCC is the additive move — take one step, $x\mapsto x+1$. FUCC is its multiplicative partner — rescale, $x\mapsto a\,x$. Where a successor *shifts* a position, FUCC *dilates* it, and the two together give the project's "successor / FUCC dynamics."
+**In plain terms.** SUCC is the additive move — take one step, $x\mapsto x+1$. FUCC is its multiplicative partner — rescale, $x\mapsto a x$. Where a successor *shifts* a position, FUCC *dilates* it, and the two together give the project's "successor / FUCC dynamics."
 
-**The bridge.** In the core frame, the successor is `succ` ($x\mapsto x+\text{step}$) and the dilation is `scale` ($x\mapsto a\,x$), which rejects a zero multiplier (`"FUCC multiplier must be nonzero"`), i.e.
+**The bridge.** In the core frame, the successor is `succ` ($x\mapsto x+\text{step}$) and the dilation is `scale` ($x\mapsto a x$), which rejects a zero multiplier (`"FUCC multiplier must be nonzero"`), i.e.
 $$
-\text{SUCC}:x\mapsto x+1,\qquad \text{FUCC}:x\mapsto a\,x,\ a\neq 0.
+\text{SUCC}:x\mapsto x+1,\qquad \text{FUCC}:x\mapsto a x,\ a\neq 0.
 $$
 In modular carriers, an *inverse* FUCC needs $\gcd(a,\text{modulus})=1$ — a non-unit dilation has no single-valued inverse.
 
@@ -181,7 +181,7 @@ $$
 $$
 one complex number per frequency $h$. A proved transport step bounds the distance from the clean version by a constant,
 $$
-\Big\lvert \sum_{n\le N} e(h\,16^{n-1}\pi)-\sum_{n\le N} e(hU_n)\Big\rvert < \frac{119}{648}\,\lvert h\rvert,
+\Big\lvert \sum_{n\le N} e(h 16^{n-1}\pi)-\sum_{n\le N} e(hU_n)\Big\rvert < \frac{119}{648} \lvert h\rvert,
 $$
 so the carrier is normality-neutral and the orbit $U_n$ decides everything.
 
@@ -203,7 +203,7 @@ so the carrier is normality-neutral and the orbit $U_n$ decides everything.
 
 **The bridge.** For a commuting Beck–Chevalley square, amplitude base change
 $$
-g^\ast(q_! z)=q'_!\,(g'^\ast z) \quad\text{holds for \emph{every} amplitude } z \iff \text{the square is cartesian.}
+g^\ast(q_! z)=q'_! (g'^\ast z) \quad\text{holds for \emph{every} amplitude } z \iff \text{the square is cartesian.}
 $$
 "Cartesian" (a genuine pullback) is the exact condition; ghost/realization-faithfulness is only necessary.
 
@@ -221,7 +221,7 @@ $$
 
 **In plain terms.** A number is normal in base $b$ if its digits are as evenly spread as random: every single digit, every pair, every finite block appears in the long run with exactly its fair frequency. Whether π is normal in any base is a famous open problem, and this project does not resolve it.
 
-**The bridge.** Base-$b$ normality of $x$ is equidistribution of $\{b^{n}x\}$; by the reduction it is equivalent, for base 16, to the gate $\widehat S_N(h)=o(N)$ for all fixed $h\neq 0$.
+**The bridge.** Base-$b$ normality of $x$ is equidistribution of $\lbrace b^{n}x\rbrace $; by the reduction it is equivalent, for base 16, to the gate $\widehat S_N(h)=o(N)$ for all fixed $h\neq 0$.
 
 **The precise statement.** **Status: OPEN** for π in base 16 and in base 3. Boundary: never say π is normal, probably normal, or nearly-normal in any base. Known certified-digit *computations* and the $N-O(\log N)$ modulus bound are not normality. See [TOPIC_ATLAS.md](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/TOPIC_ATLAS.md) and [[The Pi-Normality Program|The-Pi-Normality-Program]].
 
@@ -261,7 +261,7 @@ where $\varphi^{-1}$ is the all-ones continued-fraction fixed point (ideal path)
 
 **In plain terms.** You are not allowed to kill an idea by assertion. To call something refuted you must *show* the body: a concrete counterexample, a cited theorem, an existing refuted entry, or a typed contradiction. No receipt, no refutation — the idea is parked as unverified with the blocking wall named.
 
-**The bridge.** A refutation $\Rightarrow$ `REFUTED` requires a demonstrated receipt $\in\{$counterexample, cited theorem, ledger REFUTED entry, typed contradiction$\}$; otherwise the verdict is `UNVERIFIED` with the wall named.
+**The bridge.** A refutation $\Rightarrow$ `REFUTED` requires a demonstrated receipt $\in\lbrace $counterexample, cited theorem, ledger REFUTED entry, typed contradiction$\rbrace $; otherwise the verdict is `UNVERIFIED` with the wall named.
 
 **The precise statement.** **Status: enforced methodological constraint** (hard rule). Boundary: surviving a crucible is **not** a status promotion — an upgrade still costs an independent proof; numerical agreement alone never promotes a claim. See [METHOD.md](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md).
 
@@ -277,7 +277,7 @@ where $\varphi^{-1}$ is the all-ones continued-fraction fixed point (ideal path)
 
 **In plain terms.** The thing being observed — the entity that actually *carries the authentic law*. The observer never sees the source whole; it interacts with it through realized events. Keeping "the source" distinct from "the model of the source" is one of the deepest commitments of the theory.
 
-**The bridge.** A source supplies a coordinate ring $R$ and, at each stage, an uncertainty fiber $B$ with justified zeros $I(B)=\{f\in R: f(s)=0\ \forall s\in B\}$; shrinking $B$ to $B'\subseteq B$ can only *justify more* identities, $I(B)\subseteq I(B')$.
+**The bridge.** A source supplies a coordinate ring $R$ and, at each stage, an uncertainty fiber $B$ with justified zeros $I(B)=\lbrace f\in R: f(s)=0\ \forall s\in B\rbrace $; shrinking $B$ to $B'\subseteq B$ can only *justify more* identities, $I(B)\subseteq I(B')$.
 
 **The precise statement.** **Status: definitional (research frame).** Boundary: a source label is a property of a triple, never intrinsic to an object (see *FieldClass*); the authentic source — not a convenient counterfeit — is what any success must be *forced by*. See [FOUNDATIONS.md §0](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md).
 
@@ -305,7 +305,7 @@ Genuine zeta data give $b(6)=0$ though $a(6)=1$ (explained by earlier channels);
 
 **In plain terms.** The project's method for handling any new idea, in three beats: first build the strongest *faithful* version of it (steelman — no strawman in heroic costume); then attack it where it is weakest with a real receipt (crucible); then write down a labeled verdict and its boundary. It is how intuition becomes something you may or may not trust.
 
-**The bridge.** steelman (strongest faithful reading, with explicit objects/domains/hypotheses/quantifiers) $\to$ crucible (adversarial test + receipt) $\to$ verdict $\in\{$SURVIVES at a label, FAILS with receipt$\}$.
+**The bridge.** steelman (strongest faithful reading, with explicit objects/domains/hypotheses/quantifiers) $\to$ crucible (adversarial test + receipt) $\to$ verdict $\in\lbrace $SURVIVES at a label, FAILS with receipt$\rbrace $.
 
 **The precise statement.** **Status: enforced methodology.** Boundary: a verdict of SURVIVES states what the claim buys, at what label, and what it does *not* establish; it is not a promotion. See [METHOD.md](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md) and [[Proof Access and Method|Proof-Access-and-Method]].
 

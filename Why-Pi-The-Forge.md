@@ -33,7 +33,7 @@ The phrase $o(N)$ means the sum grows *strictly slower* than $N$ — the terms g
 The payoff of choosing π is the **carrier**. For π it is explicit and finite — an adding machine you can write down:
 
 $$
-U_0 = 0, \qquad U_{n+1} = 16\,U_n + r(n+1),
+U_0 = 0, \qquad U_{n+1} = 16 U_n + r(n+1),
 $$
 
 coming straight from the BBP $16^n$ structure of π. You can compute $U_n$ for as long as you like. RH asks the *same* cancellation question, but its carrier **is the primes** — the one sequence you do not get to control. So π is, in the author's framing, "RH with a carrier you can actually hold," and the machinery for turning a finite, controlled, cancelling sum into a statement about an infinite limit can be designed here, on the tractable example.
@@ -112,7 +112,7 @@ He also floats a bigger, newer picture: a "virtual field" whose entire dynamics 
 The orbit he means already lives in the repo as a countable, constructive object — an **adic clock**. Its seam, the adding machine $z \mapsto z+1$ on the base-16 integers, is the choice-free move he actually needs: no well-order of the circle anywhere in sight. π's *own* path *along* that clock is the explicit **BBP carrier**, a different (source-selected) recursion riding on it:
 
 $$
-U_0 = 0, \qquad U_{n+1} = 16\,U_n + r(n+1), \qquad x_n = \{U_n\}.
+U_0 = 0, \qquad U_{n+1} = 16 U_n + r(n+1), \qquad x_n = \lbrace U_n\rbrace .
 $$
 
 Both the seam and the carrier are countable, constructive, **choice-free** — see [POINTED_CIRCLE_SOLENOID_TWO_ADIC_CLOCK.md](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-27/POINTED_CIRCLE_SOLENOID_TWO_ADIC_CLOCK.md). The author's family of cut-charts $(0,1)$, $(-1,1)$, $(-\infty,\infty)$ are exactly this object's charts; the "integer winding forgotten when you pass from the line to the circle" is his seam, made precise.

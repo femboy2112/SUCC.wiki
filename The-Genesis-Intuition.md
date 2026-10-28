@@ -20,7 +20,7 @@ The status labels you will see are the project's standard ones: **CLASSICAL** (k
 
 **In plain terms.** Imagine a circle with one point marked on it — think of a clock with a single dot. Now cut the circle at that dot and unroll it into a straight line. The dot becomes the two ends of the line (you cut *through* it, so a copy of the mark sits at each end). Then do something recursive and arithmetic to that line: keep subdividing it into triangles in a way that follows a rule, not a whim. The founding hope was that this recursive triangulation would carry "ideal" global structure — that the simple act of marking, cutting, and subdividing would already encode something deep.
 
-**The bridge.** A circle is the one-dimensional object $S^1$. Removing a single point leaves something that can be straightened into the real line: $S^1 \setminus \{\text{pt}\} \cong \mathbb{R}$. Completing the cut carefully gives a closed interval with *two* boundary copies of the mark — a "seam." Writing the recursive subdivision down means choosing a concrete rule. The rule SUCC uses is the **Farey triangulation** of the upper half-plane: start from the ideal triangle whose corners are the boundary points $0$, $1$, and $\infty$, and generate all the others by the group $\mathrm{PSL}_2(\mathbb{Z})$ of integer Möbius maps. Two neighbouring reduced fractions $\tfrac{a}{b} < \tfrac{c}{d}$ in this picture always satisfy
+**The bridge.** A circle is the one-dimensional object $S^1$. Removing a single point leaves something that can be straightened into the real line: $S^1 \setminus \lbrace \text{pt}\rbrace  \cong \mathbb{R}$. Completing the cut carefully gives a closed interval with *two* boundary copies of the mark — a "seam." Writing the recursive subdivision down means choosing a concrete rule. The rule SUCC uses is the **Farey triangulation** of the upper half-plane: start from the ideal triangle whose corners are the boundary points $0$, $1$, and $\infty$, and generate all the others by the group $\mathrm{PSL}_2(\mathbb{Z})$ of integer Möbius maps. Two neighbouring reduced fractions $\tfrac{a}{b} < \tfrac{c}{d}$ in this picture always satisfy
 
 $$
 bc - ad = 1,
@@ -83,21 +83,21 @@ $$
 For the first continued-fraction digit $A(x) = \lfloor 1/x\rfloor$, the event $A \ge k$ is exactly $x \le \tfrac1k$, and integrating the density gives the exact **digit-tail law**
 
 $$
-(\log 2)\,\mu_G(A \ge k) = \log\!\Big(1 + \frac1k\Big).
+(\log 2) \mu_G(A \ge k) = \log \Big(1 + \frac1k\Big).
 $$
 
 Now compare that tail against the plain harmonic term $\tfrac1k$ and sum the gap:
 
 $$
-E_N = \sum_{k=1}^{N}\left[\frac1k - (\log 2)\,\mu_G(A \ge k)\right]
-= \sum_{k=1}^N\left[\frac1k - \log\!\Big(1+\frac1k\Big)\right]
+E_N = \sum_{k=1}^{N}\left[\frac1k - (\log 2) \mu_G(A \ge k)\right]
+= \sum_{k=1}^N\left[\frac1k - \log \Big(1+\frac1k\Big)\right]
 = H_N - \log(N+1).
 $$
 
 Because $\gamma = \lim_N (H_N - \log N)$, we get $E_N \to \gamma$. Each summand is positive — it is the exact area
 
 $$
-\frac1k - \log\!\Big(1+\frac1k\Big) = \int_0^1 \frac{t}{k(k+t)}\,dt \;>\;0,
+\frac1k - \log \Big(1+\frac1k\Big) = \int_0^1 \frac{t}{k(k+t)} dt  > 0,
 $$
 
 and the tail of the sum is controlled to the end:
@@ -128,7 +128,7 @@ $$
 \big|\Omega_N - \Omega\big| < \frac{1}{F_{N+1}F_{N+2}} + \frac{1}{2N}.
 $$
 
-Running this with Python's exact `Fraction` arithmetic at $N=64$ already certifies $\Omega > 0$, with a certified rational enclosure of approximately $[0.04071785,\; 0.04853036]$ (the true value is $\varphi^{-1}-\gamma \approx 0.0408$).
+Running this with Python's exact `Fraction` arithmetic at $N=64$ already certifies $\Omega > 0$, with a certified rational enclosure of approximately $[0.04071785,  0.04853036]$ (the true value is $\varphi^{-1}-\gamma \approx 0.0408$).
 
 **The precise statement.** This is **`MM-D-007`**, the *Oily $\Omega$ as a declared same-carrier comparison*, status **PROVED (LOCAL)**. The word "declared" is doing all the work and is kept in the title on purpose. The catalog limitation reads: *declared difference, not intrinsic topology / physical metric.* The dossier's own "type firewall" spells it out: $\lambda$ is **one periodic continued-fraction orbit**, while the Gauss measure is **the invariant distribution over all digit histories** — comparing them is only legitimate *after* you declare the common arithmetic carrier and clock, and changing the selected itinerary, the harmonic benchmark, or the normalization changes the contrast. So the N=64 certificate is an honest finite proof of one thing (the number $\Omega$ is positive and roughly $0.041$) and silent on another (whether $\Omega$ is a canonical observable of anything). **Finite numerical agreement is never a proof certificate for the interpretation** — it certifies the arithmetic, not the story. The interpretation stays **`MM-I-008`, UNVERIFIED**. See §4 of the [genesis dossier](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-27/FAREY_GAUSS_GOLDEN_GAMMA_GENESIS.md).
 
@@ -153,7 +153,7 @@ $$
 Separately, a third-order, golden-centered log-covariance in that grammar carries the coefficient $-\tfrac{8}{27}\big(\varphi^{-1} - \gamma\big)$ — the same $\Omega$ value as §5. But — and this is the crux — that coefficient only appears when you center the log observable at the *externally chosen* point $q^{*}$. For a general real center $c$, the coefficient is
 
 $$
-2\,[\,1 - \gamma - c\,]\,H_q(z),
+2 [ 1 - \gamma - c ] H_q(z),
 $$
 
 so if you instead center the observable at its **own mean** $c = 1-\gamma$, the coefficient collapses to **zero**. The appearance of $\Omega$ is thus a *gauge choice*, not a forced feature.
@@ -171,7 +171,7 @@ Why dwell on this? Because "the same constant appeared" is precisely the kind of
 **The bridge.** For any real $x>0$, the additive successor costs $(x+1)-x = 1$, while in the natural-log chart the same successor costs $\log(x+1)-\log(x) = \log(1+\tfrac1x)$, which is *not* $1$. Define the **finite chart defect**
 
 $$
-\delta(x) = \frac1x - \log\!\Big(1 + \frac1x\Big) > 0,
+\delta(x) = \frac1x - \log \Big(1 + \frac1x\Big) > 0,
 $$
 
 the gap between the linearized additive unit $\tfrac1x$ and the exact logarithmic increment. Accumulate it over all integer successors to build the **translated Euler field**
@@ -205,13 +205,13 @@ Here $\delta(x)$ is the "cost difference" of one step, $E_1(x)$ is the running t
 **The bridge.** Building positive-moment Gram matrices $H_d^G$ (from the Gamma defect) and $H_d^B$ (from the authentic BBP $\pi$ forcing) side by side, the dossier proves the two-sided operator sandwich, for every finite Gram dimension $d$:
 
 $$
-4\,H_d^{G} \preceq H_d^{B} \preceq 30\,H_d^{G} \qquad (d \ge 1),
+4 H_d^{G} \preceq H_d^{B} \preceq 30 H_d^{G} \qquad (d \ge 1),
 $$
 
 where $\preceq$ is the positive-semidefinite (Loewner) order, and the endpoint constants $4$ and $30$ are sharp over the full positive carrier. The source that defines the BBP side is the authentic four-pole $\pi$ recurrence
 
 $$
-r(n) = \frac{4}{8n-7} - \frac{2}{8n-4} - \frac{1}{8n-3} - \frac{1}{8n-2}, \qquad U_0 = 0,\quad U_{n+1} = 16\,U_n + r(n+1),
+r(n) = \frac{4}{8n-7} - \frac{2}{8n-4} - \frac{1}{8n-3} - \frac{1}{8n-2}, \qquad U_0 = 0,\quad U_{n+1} = 16 U_n + r(n+1),
 $$
 
 which is held fixed and never edited. The catch: an exact positive **polynomial counterfeit** can reproduce *any fixed finite prefix* of the BBP moments and any finite endpoint jet, stay positive, and yet carry a genuinely different resolvent — so finite agreement inside the container cannot single out $\pi$.
@@ -227,7 +227,7 @@ which is held fixed and never edited. The catch: an exact positive **polynomial 
 **The bridge.** The program's actual central gate is a *cancellation* statement about the $\pi$ source. For every fixed nonzero integer $h$, writing $e(x) := \exp(2\pi i x)$, the signed Weyl sum over the base-16 orbit $U_n$ is required to be small:
 
 $$
-S_N(h) = \sum_{n \le N} e\big(h\,U_n\big) = o(N).
+S_N(h) = \sum_{n \le N} e\big(h U_n\big) = o(N).
 $$
 
 This $o(N)$ gate is **UNPROVEN**. The best *proven* result points the other way in strength: an absolute-modulus ceiling of the shape $|S_N(h)| \le N - O(\log N)$, which — crucially — normalizes to $1$ and is **not** an $o(N)$ cancellation at all. A bound on the size of the sum is not a statement that the sum cancels.

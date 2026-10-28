@@ -30,7 +30,7 @@ It does not rewrite the books and it does not vouch for whether a book's argumen
 tells you the book exists, what it claims, where it sits, and which other books it leans on. The
 shelf of books (the canonical record) stays the authority on what is actually proven.
 
-**The bridge.** Write the body of research as a set of claims $C = \{c_1, c_2, \dots\}$, each
+**The bridge.** Write the body of research as a set of claims $C = \lbrace c_1, c_2, \dots\rbrace $, each
 with a status $\sigma(c)$ (is it classical? proved locally? only finite-tested? open?). The
 discovery layer is a map
 $$
@@ -61,14 +61,14 @@ It is a translation dictionary from half-memory to precise location.
 
 **The bridge.** Formally this is a crosswalk
 $$
-\text{(natural-language alias)} \longrightarrow \{\text{concept node } MM\text{-}*\} \cup \{\text{claim family}\},
+\text{(natural-language alias)} \longrightarrow \lbrace \text{concept node } MM\text{-}*\rbrace  \cup \lbrace \text{claim family}\rbrace ,
 $$
 a many-to-few lookup that lands you on a node ID or a family of claim rows. Two real rows from
 the atlas show the shape:
 
 | If you half-remember… | It is… | Where it lands you |
 |---|---|---|
-| "the hammer/echo that was secretly π" | the causal Green convolution $U_n = \sum 16^{s}\, r(n-s)$ and the **LTI delay no-go** that kills the echo shortcut | node `MM-N-039` |
+| "the hammer/echo that was secretly π" | the causal Green convolution $U_n = \sum 16^{s}  r(n-s)$ and the **LTI delay no-go** that kills the echo shortcut | node `MM-N-039` |
 | "the two golden numbers that weren't the same" | $\varphi^{-1}$ (Farey/Gauss fixed point) versus $\varphi^{-2}$ (the Oily packet) — *distinct lineages, same numeric $\Omega$* | `MM-T-004` vs. `MM-T-045` |
 
 Each alias is a door; behind it is a node ID whose provenance and relations you then read. Note
@@ -97,7 +97,7 @@ related but *how* strongly and in which direction.
 
 **The bridge.** The graph is a directed, typed structure
 $$
-G = (V, E), \qquad V = \{MM\text{-}*\text{ nodes}\}, \qquad E \subseteq V \times \mathcal{R} \times V,
+G = (V, E), \qquad V = \lbrace MM\text{-}*\text{ nodes}\rbrace , \qquad E \subseteq V \times \mathcal{R} \times V,
 $$
 where $\mathcal{R}$ is a fixed vocabulary of relation types (`reduces_to`, `depends_on`,
 `does_not_imply`, `candidate_bridge`, `shares_value_with`, `shares_source_with`, and the
@@ -231,7 +231,7 @@ do not get silently conflated. The discipline is a clean separation of powers: t
 **The bridge.** Think of two maps over the same claim set $C$. The discovery layer gives location
 and relations; the canonical record gives the status function
 $$
-\sigma : C \longrightarrow \{\text{CLASSICAL},\ \text{PROVED (LOCAL)},\ \text{TESTED MODEL},\ \text{HYPOTHESIS},\ \text{CONDITIONAL},\ \text{UNVERIFIED},\ \text{OPEN},\ \text{REFUTED}\},
+\sigma : C \longrightarrow \lbrace \text{CLASSICAL},\ \text{PROVED (LOCAL)},\ \text{TESTED MODEL},\ \text{HYPOTHESIS},\ \text{CONDITIONAL},\ \text{UNVERIFIED},\ \text{OPEN},\ \text{REFUTED}\rbrace ,
 $$
 plus a name-resolution map from an ambiguous bare prefix to a stable fully-qualified ID (FQID). The
 registry even carries a top-level constant you can read in one line: `RH_PROVED: "NO"`.
@@ -265,13 +265,13 @@ this repository, closes them.
 
 **The bridge.** With $e(x) := e^{2\pi i x}$, the real four-pole orbit is
 $$
-U_n = 16^{\,n-1}\pi - T_n,
+U_n = 16^{ n-1}\pi - T_n,
 $$
 whose fractional part carries the base-16 digits of π (this is the authentic source, **not** an
 integer carry-recursion — for an integer recursion the sum below is trivially $N$ and says
 nothing). The gate is the signed Weyl sum condition
 $$
-\forall\, h \neq 0:\qquad S_N(h) = \sum_{n \le N} e\!\big(h\,U_n\big) = o(N).
+\forall  h \neq 0:\qquad S_N(h) = \sum_{n \le N} e \big(h U_n\big) = o(N).
 $$
 "$o(N)$" means the sum grows *strictly slower* than $N$ — genuine cancellation among the phases.
 What is actually *proved* is a far weaker, *absolute-modulus* bound,
@@ -397,7 +397,7 @@ pinned, status-labeled source — and the status you found was *REFUTED*, which 
 
 **The bridge.** The three entry points are three functions into the same pinned source set:
 $$
-\text{alias} \xrightarrow{\text{atlas}} MM\text{-}* \xrightarrow{\text{graph}} (\text{PR},\,\text{SHA},\,\text{path}) \qquad\text{and}\qquad \text{claim ID} \xrightarrow{\text{catalog}} (\text{path},\,\text{line},\,\text{raw}).
+\text{alias} \xrightarrow{\text{atlas}} MM\text{-}* \xrightarrow{\text{graph}} (\text{PR}, \text{SHA}, \text{path}) \qquad\text{and}\qquad \text{claim ID} \xrightarrow{\text{catalog}} (\text{path}, \text{line}, \text{raw}).
 $$
 They compose: the human query and the machine ID land in the same place, by design, so that
 "human topic pages and AI graph ... resolve to the same historical proofs"

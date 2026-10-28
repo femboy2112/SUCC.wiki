@@ -23,15 +23,15 @@ The clean way to capture "the relationship between two readings" is a two-input 
 Let $K(t,u)$ be a **two-time kernel** — a report indexed by two observation times $t$ and $u$. Nudge the first time by a small step $h$ and the second by a small step $k$. The finite relational second difference is
 
 $$
-\Delta_t^{h}\,\Delta_u^{k}\,K
-\;=\;
-K(t+h,\,u+k)\;-\;K(t+h,\,u)\;-\;K(t,\,u+k)\;+\;K(t,\,u).
+\Delta_t^{h} \Delta_u^{k} K
+ = 
+K(t+h, u+k) - K(t+h, u) - K(t, u+k) + K(t, u).
 $$
 
 Read the four terms as a story. $K(t+h,u+k)$ is "both readings moved." The two middle terms, $K(t+h,u)$ and $K(t,u+k)$, are "only one reading moved" — these are the *single-observer* contributions. The last term $K(t,u)$ is "nothing moved." The alternating signs make the two single-observer terms **cancel against the corners**: what is left is purely the part that depends on *both* nudges at once — the genuinely relational signal. When $K$ is smooth enough and we normalize by $hk$ and shrink the steps, this becomes the mixed partial derivative
 
 $$
-\partial_t\,\partial_u\,K .
+\partial_t \partial_u K .
 $$
 
 So $\partial_t\partial_u K$ is the infinitesimal version of "how the relationship between two readings responds when both readings move" — the formal skeleton of the plain-terms picture. The symbol $\partial_t\partial_u$ *is* the "relational second derivative."
@@ -57,16 +57,16 @@ The catch — and this is the whole game — is that nobody has shown the positi
 Suzuki's **even screw function** builds the two-time kernel from one function $\Psi$:
 
 $$
-K_\Psi(t,u)\;=\;\Psi(t)+\Psi(u)-\Psi(t-u).
+K_\Psi(t,u) = \Psi(t)+\Psi(u)-\Psi(t-u).
 $$
 
 Notice the shape. The $\Psi(t)$ and $\Psi(u)$ pieces are the "each reading on its own" terms; the $-\Psi(t-u)$ piece is what couples them, and it depends only on the *gap* $t-u$ between the two observation times. Run the relational second derivative from §1 on this kernel and the self terms die (they have no $u$, respectively no $t$, to differentiate), leaving only the coupling term:
 
 $$
-\partial_t\,\partial_u\,K_\Psi
-\;=\;
+\partial_t \partial_u K_\Psi
+ = 
 \Psi''(t-u)
-\;=\;
+ = 
 W_{\mathrm{Weil}}(t-u),
 $$
 
@@ -99,15 +99,15 @@ Here is the first and most seductive mistake, and the firewall's first wall. You
 Take $\Psi(t)=t^4$. Its values are nonnegative everywhere ($t^4\ge0$) and its curvature is nonnegative everywhere ($\Psi''(t)=12t^2\ge 0$). By the tempting intuition, its correlations should be positive. Build the two-time Gram matrix from $K_\Psi(t,u)=\Psi(t)+\Psi(u)-\Psi(t-u)$ at the two times $t=+1$ and $t=-1$:
 
 $$
-G \;=\;
+G  = 
 \begin{pmatrix}
-K_\Psi(1,1) & K_\Psi(1,-1)\\[2pt]
+K_\Psi(1,1) & K_\Psi(1,-1)\cr 
 K_\Psi(-1,1) & K_\Psi(-1,-1)
 \end{pmatrix}
-\;=\;
-\begin{pmatrix} 2 & -14\\ -14 & 2 \end{pmatrix},
+ = 
+\begin{pmatrix} 2 & -14\cr -14 & 2 \end{pmatrix},
 \qquad
-\det G \;=\; 2\cdot 2-(-14)(-14)\;=\;-192.
+\det G  =  2\cdot 2-(-14)(-14) = -192.
 $$
 
 A negative determinant means $G$ has a negative eigenvalue: the "correlations" are **indefinite**, not positive — even though $\Psi$ and $\Psi''$ were nonnegative at every single point. (You can check the entries by hand: $K_\Psi(1,1)=1+1-0=2$, and $K_\Psi(1,-1)=1+1-2^4=1+1-16=-14$.)
@@ -124,7 +124,7 @@ The two arrows point opposite ways on purpose: they sever the link between "bend
 
 ### The precise statement
 
-Both examples are stated in [FOUNDATIONS §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md): for $\Psi(t)=t^4$ the two-time Gram at $t=\pm1$ is $\left(\begin{smallmatrix}2&-14\\-14&2\end{smallmatrix}\right)$ with determinant $-192$; for $\Psi(t)=1-\cos t$ the Hilbert Gram is positive while the pointwise curvature changes sign. **Status: CLASSICAL (elementary, exactly computable).**
+Both examples are stated in [FOUNDATIONS §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md): for $\Psi(t)=t^4$ the two-time Gram at $t=\pm1$ is $\left(\begin{smallmatrix}2&-14\cr -14&2\end{smallmatrix}\right)$ with determinant $-192$; for $\Psi(t)=1-\cos t$ the Hilbert Gram is positive while the pointwise curvature changes sign. **Status: CLASSICAL (elementary, exactly computable).**
 
 **Boundary.** The lesson is a prohibition, not a result: *do not confuse pointwise positive curvature with positive-definite correlations.* This is the single most common way to believe you have made RH progress when you have not. The screw kernel's RH content lives entirely in the **global** positive-definiteness of §2, which these small examples show cannot be read off from the local sign of $\Psi''$.
 
@@ -143,9 +143,9 @@ There is also a more delicate trap right on the critical line, where one's finit
 The "cheap positivity" comes from the **exponential-family normalizer**. For a positive semantic evidence distribution built from source coefficients $a(n)$ and feature vectors $v(n)$,
 
 $$
-Z(\theta)\;=\;\sum_n a(n)\,e^{\,\theta\cdot v(n)},
+Z(\theta) = \sum_n a(n) e^{ \theta\cdot v(n)},
 \qquad
-\nabla^2 \log Z \;=\; \mathrm{Cov}(v,v)\;\succeq\;0 .
+\nabla^2 \log Z  =  \mathrm{Cov}(v,v) \succeq 0 .
 $$
 
 The Hessian of $\log Z$ is a **covariance matrix**, and covariance matrices are *automatically* positive semidefinite (the $\succeq 0$). That is where the free positivity comes from — it is a structural fact about $\log$-partition functions, true for *any* coefficients $a(n)$. In particular, feed in a counterfeit $a(n)$ (not the real arithmetic source) and you still get $\mathrm{Cov}(v,v)\succeq 0$. Hence:
@@ -185,7 +185,7 @@ If positivity is so easy to fake, how does the program make *any* rigorous, hone
 The certified object is the prime-source screw contribution. For a fully integrated finite arithmetic source $a(1),\dots,a(N)$ normalized by $a(1)=1$, with finite Dirichlet-convolution logarithm $b=\log_* a$,
 
 $$
-\Psi_{\mathrm{prime},a}(t)\;=\;-\sum_{n\ge 2} b(n)\,\frac{\log n}{\sqrt n}\,\big(\lvert t\rvert-\log n\big)_+ ,
+\Psi_{\mathrm{prime},a}(t) = -\sum_{n\ge 2} b(n) \frac{\log n}{\sqrt n} \big(\lvert t\rvert-\log n\big)_+ ,
 $$
 
 where $(x)_+=\max(x,0)$ is the "ramp," active only once $\lvert t\rvert$ exceeds $\log n$. For genuine zeta, $a(n)\equiv 1$ forces $b(p^k)=1/k$ and $b(n)=0$ off prime powers, so $b(n)\log n = \Lambda(n)$ (the von Mangoldt weight): the interval encloses exactly the **prime part** of Suzuki's source-defined screw function. The module evaluates this in **exact `Fraction` interval arithmetic**: logarithms via a positive $\mathrm{atanh}$ series with a *proved* geometric remainder, inverse square roots via exact integer square-root bounds, the ramp enclosed without guessing which side is active.
@@ -193,7 +193,7 @@ where $(x)_+=\max(x,0)$ is the "ramp," active only once $\lvert t\rvert$ exceeds
 The firewall discipline shows up as a *working control*, not a slogan. Swap in a counterfeit composite, $a(6)=2$ (the real source has $a(6)=1$). Then the new connected coefficient is $b(6)=a(6)-a(2)a(3)=1$, and on the first exposed window $\log 6 < t < \log 12$,
 
 $$
-\delta\Psi_{\mathrm{prime}}(t)\;=\;-\frac{\log 6}{\sqrt 6}\,\big(t-\log 6\big)\;<\;0 ,
+\delta\Psi_{\mathrm{prime}}(t) = -\frac{\log 6}{\sqrt 6} \big(t-\log 6\big) < 0 ,
 $$
 
 a strictly negative difference whose sign the implementation certifies with rational upper bounds. The fake source is *detectable* and its effect is *signed* — which is exactly what a source-faithful instrument must be able to do.
@@ -248,7 +248,7 @@ The RH gate is the §2 positivity: $K_\Psi \succeq 0$ globally for the completed
 The $\pi$-normality gate is a *different* object. Writing $e(x):=e^{2\pi i x}$ and letting $U_n$ be the authentic base-$16$ orbit of the program's $\pi$ source, base-$16$ normality of $\pi$ is equivalent to the signed Weyl-sum cancellation
 
 $$
-S_N(h)\;=\;\sum_{n\le N} e\big(h\,U_n\big)\;=\;o(N)\qquad\text{for every fixed nonzero integer }h .
+S_N(h) = \sum_{n\le N} e\big(h U_n\big) = o(N)\qquad\text{for every fixed nonzero integer }h .
 $$
 
 This gate is **UNPROVEN**. What *is* proved is only an absolute **modulus** bound of the shape $\lvert S_N(h)\rvert \le N - O(\log N)$ — and this must not be mistaken for the gate: a modulus bound normalizes to $1$, not to $0$, so it gives **no cancellation and is not an $o(N)$ result**. Different object, different page: the full story is [[The π-Normality Program|The-Pi-Normality-Program]].

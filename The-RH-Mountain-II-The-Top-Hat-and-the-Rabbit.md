@@ -78,7 +78,7 @@ $$
 and since $\xi$ is real on the real axis (Schwarz reflection gives $\xi(\bar s)=\overline{\xi(s)}$), the two facts collide into $\overline{\xi(s)}=\xi(s)$ — meaning $\xi(\tfrac12+it)$ is a **real number**. On the mirror, the whole complex object collapses to one real, oscillating wave:
 
 $$
-Z(t)=\xi\!\left(\tfrac12+it\right)\in\mathbb{R}.
+Z(t)=\xi \left(\tfrac12+it\right)\in\mathbb{R}.
 $$
 
 The zeros *on the line* are just the places where this real wave crosses zero — its **sign changes**. No operator. No eigenvalue. A real function wiggling through the axis. (This is the author's Mountain I picture paying off: the functional equation is "rotate against itself," the critical line is where it folds exactly onto itself, and $Z(t)\in\mathbb{R}$ is "the collapse back to a readable value.")
@@ -86,10 +86,10 @@ The zeros *on the line* are just the places where this real wave crosses zero �
 **Description B — the frequencies that correct the prime count.** The Riemann–von Mangoldt explicit formula writes the running count of prime powers as a smooth main term plus a sum over the zeros $\rho$:
 
 $$
-\psi(x)=x-\sum_{\rho}\frac{x^{\rho}}{\rho}-\log(2\pi)-\tfrac12\log\!\left(1-x^{-2}\right).
+\psi(x)=x-\sum_{\rho}\frac{x^{\rho}}{\rho}-\log(2\pi)-\tfrac12\log \left(1-x^{-2}\right).
 $$
 
-Write $\rho=\beta+i\gamma$. Then each term carries $x^{\rho}=x^{\beta}\,e^{\,i\gamma\log x}$ — an oscillation of **frequency** $\gamma$ and **amplitude** $x^{\beta}$. So the zeros are the *overtones* of the prime count: the pure tones whose sum bends the smooth curve $x$ into the real, jagged staircase of the primes. This is the "music of the primes" in the literal Fourier sense — not the spectrum of an operator, the frequency content of a fluctuation.
+Write $\rho=\beta+i\gamma$. Then each term carries $x^{\rho}=x^{\beta} e^{ i\gamma\log x}$ — an oscillation of **frequency** $\gamma$ and **amplitude** $x^{\beta}$. So the zeros are the *overtones* of the prime count: the pure tones whose sum bends the smooth curve $x$ into the real, jagged staircase of the primes. This is the "music of the primes" in the literal Fourier sense — not the spectrum of an operator, the frequency content of a fluctuation.
 
 ### What's actually true (and what isn't)
 
@@ -123,7 +123,7 @@ Two columns. One is free. One is unpaid.
 **Unpaid (a mechanism that forces the spectrum to be *real* — this is the rabbit):** either
 
 $$
-\exists\,H=H^{*}\ \text{self-adjoint with eigenvalues }\{\gamma\}\quad(\text{Hilbert–Pólya}),\qquad\text{or}\qquad \text{completed Weil/Connes positivity}.
+\exists H=H^{*}\ \text{self-adjoint with eigenvalues }\lbrace \gamma\rbrace \quad(\text{Hilbert–Pólya}),\qquad\text{or}\qquad \text{completed Weil/Connes positivity}.
 $$
 
 Self-adjoint would *force* $\gamma\in\mathbb{R}$; positivity would *force* the explicit-formula quadratic form to be nonnegative. Either one closes RH. Neither has been produced over the rationals.

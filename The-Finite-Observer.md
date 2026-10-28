@@ -25,7 +25,7 @@ So SUCC refuses to treat "the knower" as a free-floating logical oracle. It trea
 To keep the physics and the mathematics from being silently glued together, SUCC separates five distinct *levels* that the slogan above collapses into one. Writing them as a chain of levels an observer works across:
 
 $$
-\textsf{Physical carrier} \;\longrightarrow\; \textsf{Causal record} \;\longrightarrow\; \textsf{Semantic representation} \;\longrightarrow\; \textsf{Mathematical structure} \;\longrightarrow\; \textsf{Global report}
+\textsf{Physical carrier}  \longrightarrow  \textsf{Causal record}  \longrightarrow  \textsf{Semantic representation}  \longrightarrow  \textsf{Mathematical structure}  \longrightarrow  \textsf{Global report}
 $$
 
 Each arrow is a *kind of translation*, and each level is a different type of thing:
@@ -59,7 +59,7 @@ Then the world ticks forward by one step. Crucially, when SUCC takes that step i
 Write a single finite recorded stage as a tuple:
 
 $$
-O_n = (\text{events through } n,\; \text{source journal},\; \text{field context},\; \text{admissible probes}).
+O_n = (\text{events through } n,  \text{source journal},  \text{field context},  \text{admissible probes}).
 $$
 
 Read each slot back into the plain-terms picture: *events through $n$* is the log so far; *source journal* is the provenance (where each datum came from); *field context* is the mathematical setting in use; *admissible probes* is the current menu of legal measurements. The index $n$ is just "how many realized steps have happened."
@@ -75,13 +75,13 @@ and the rule attached to it is the entire ethic: this arrow **appends a realized
 A small arithmetic example makes "realized versus already-explained" concrete. Give a source normalized coefficients with $a(1)=1$, and define its *causal Dirichlet logarithm* $b = \log_* a$ (recoverable by $a = \exp_* b$). At two independent primes $p, q$:
 
 $$
-b(pq) = a(pq) - a(p)\,a(q).
+b(pq) = a(pq) - a(p) a(q).
 $$
 
 Here $b(pq)$ measures the *new* information in the composite observation $pq$ beyond what its prime pieces $p$ and $q$ already told you. Genuine zeta data have every $a(n)=1$, so
 
 $$
-b(6) = a(6) - a(2)\,a(3) = 1 - 1\cdot 1 = 0,
+b(6) = a(6) - a(2) a(3) = 1 - 1\cdot 1 = 0,
 $$
 
 **even though $a(6)=1$ is perfectly real.** The composite $6$ carried no surprise — it was fully explained by the earlier prime channels, not invalidated. A deliberate counterfeit with $a(6)=2$ instead gives $b(6) = 2 - 1 = 1$: a genuine, nonzero residual that flags the source as something other than zeta.
@@ -107,7 +107,7 @@ The slogan is: **zero is typed.** It carries an index saying "zero with respect 
 Model the observer's current uncertainty as a set $B$ of positions it still considers possible, living inside the coordinate ring $R$ of a finite declared source. The relations that are *currently justified as zero* form the **vanishing ideal**
 
 $$
-I(B) = \{\, f \in R : f(s) = 0 \text{ for every } s \in B \,\}.
+I(B) = \lbrace   f \in R : f(s) = 0 \text{ for every } s \in B  \rbrace .
 $$
 
 In words: $f$ counts as "zero here" exactly when it vanishes at *every* position the observer has not yet ruled out. Now watch what an observation does. If a realized observation shrinks the possibilities from $B$ down to a smaller set $B' \subseteq B$, then
@@ -147,16 +147,16 @@ $$
 Think of $\mathrm{TV}$ as the best chance any test has of distinguishing the two. The theorem is the clean inequality
 
 $$
-\mathrm{TV}(Cp, Cq) \;\le\; \mathrm{TV}(p,q).
+\mathrm{TV}(Cp, Cq)  \le  \mathrm{TV}(p,q).
 $$
 
-Every symbol earns its place: $C$ is the meaning-making step, $p$ and $q$ are two rival realities, and the $\le$ says *the readout can shrink your discriminating power but never grow it*. The proof is one honest line — with $\delta_i = p_i - q_i$, positivity and row-normalization give $2\,\mathrm{TV}(Cp,Cq) = \sum_j \lvert \sum_i C_{ij}\delta_i \rvert \le \sum_{i,j} C_{ij}\lvert\delta_i\rvert = \sum_i \lvert\delta_i\rvert = 2\,\mathrm{TV}(p,q)$.
+Every symbol earns its place: $C$ is the meaning-making step, $p$ and $q$ are two rival realities, and the $\le$ says *the readout can shrink your discriminating power but never grow it*. The proof is one honest line — with $\delta_i = p_i - q_i$, positivity and row-normalization give $2 \mathrm{TV}(Cp,Cq) = \sum_j \lvert \sum_i C_{ij}\delta_i \rvert \le \sum_{i,j} C_{ij}\lvert\delta_i\rvert = \sum_i \lvert\delta_i\rvert = 2 \mathrm{TV}(p,q)$.
 
 A real-qubit example makes the *loss* vivid. Take the two states $\lvert 0\rangle$ and $\lvert 1\rangle$. A $Z$-basis instrument returns outcome laws $(1,0)$ and $(0,1)$ — perfectly distinguishable, $\mathrm{TV} = 1$. An $X$-basis instrument returns $(\tfrac12,\tfrac12)$ for *both* — $\mathrm{TV} = 0$, totally blind. And even the perfect $Z$-outcomes, pushed through a forgetful readout that maps every label to the single word "observed," collapse to $\mathrm{TV}=0$. The states did not become invalid, and the separately stored causal record is untouched: **the semantic image simply has fewer distinguishing probes.**
 
 ### The precise statement
 
-**Status: CLASSICAL theorem** (the data-processing inequality), with an **exact rational implementation** that checks its own hypotheses and reports before/after distance and slack with no floating point. Proof and controls: [`research/2026-10-10/FINITE_SEMANTIC_DATA_PROCESSING.md`](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-10/FINITE_SEMANTIC_DATA_PROCESSING.md); module [`observational_succ/operational_semantics.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/operational_semantics.py) with the real-qubit instrument in [`observational_succ/quantum_records.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/quantum_records.py). Composition is immediate: stacking readouts $D\!\circ\!C$ can only lose more, $\mathrm{TV}(DCp, DCq) \le \mathrm{TV}(Cp,Cq) \le \mathrm{TV}(p,q)$.
+**Status: CLASSICAL theorem** (the data-processing inequality), with an **exact rational implementation** that checks its own hypotheses and reports before/after distance and slack with no floating point. Proof and controls: [`research/2026-10-10/FINITE_SEMANTIC_DATA_PROCESSING.md`](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-10/FINITE_SEMANTIC_DATA_PROCESSING.md); module [`observational_succ/operational_semantics.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/operational_semantics.py) with the real-qubit instrument in [`observational_succ/quantum_records.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/quantum_records.py). Composition is immediate: stacking readouts $D \circ C$ can only lose more, $\mathrm{TV}(DCp, DCq) \le \mathrm{TV}(Cp,Cq) \le \mathrm{TV}(p,q)$.
 
 **Boundary.** It is **independent of RH**. It does **not** claim human understanding is a Markov channel, nor that every meaningful update loses information — its scope is a declared finite observation alphabet and a declared channel. And it explicitly does **not** imply the Weil functional is positive. It is exactly as strong as it says, and no stronger.
 
@@ -183,7 +183,7 @@ The warning lives in the symbols: $\mathrm{colim}$ is an **ideal** limit, not a 
 There is a hard classical result that keeps the ladder honest. For an increasing chain of first-order theories $T_n$:
 
 $$
-\left(\bigcup_{n<\omega} T_n\right) \vdash_{\mathrm{finite}} \varphi \quad\Longleftrightarrow\quad \exists\, n < \omega :\; T_n \vdash_{\mathrm{finite}} \varphi.
+\left(\bigcup_{n<\omega} T_n\right) \vdash_{\mathrm{finite}} \varphi \quad\Longleftrightarrow\quad \exists  n < \omega :  T_n \vdash_{\mathrm{finite}} \varphi.
 $$
 
 Read it plainly: *any finite proof from the whole infinite union already uses finitely many axioms, so it already lived at some single finite stage $n$.* The $\Longleftrightarrow$ is the punchline — **a formal limit manufactures no new finitary proofs.** Taking $\omega$ of your theories buys you nothing a finite stage did not already have.
@@ -233,7 +233,7 @@ Two concrete places where "it looks positive, so it must be proved" is explicitl
 **Positivity is cheap.** For a positive semantic evidence distribution, the exponential-family normalizer
 
 $$
-Z(\theta) = \sum_n a(n)\, e^{\theta \cdot v(n)}, \qquad \nabla^2 \log Z = \mathrm{Cov}(v,v) \succeq 0,
+Z(\theta) = \sum_n a(n)  e^{\theta \cdot v(n)}, \qquad \nabla^2 \log Z = \mathrm{Cov}(v,v) \succeq 0,
 $$
 
 has a positive-semidefinite covariance Hessian — a genuine Hilbert metric. But the symbol $a(n)$ can be a **fake arithmetic source**, and *it still produces this positivity*. So $\succeq 0$ here carries no information about whether a particular arithmetic Weil form is positive; that identification "requires its own source-sensitive theorem" and must never be asserted silently.
@@ -241,7 +241,7 @@ has a positive-semidefinite covariance Hessian — a genuine Hilbert metric. But
 **A bound is not cancellation.** The central downstream gate concerns the signed exponential sum. With $e(x) := \exp(2\pi i x)$ and the authenticated base-16 orbit phases $U_n$ (where $U_0 = 0$, $U_{n+1} = 16U_n + r(n+1)$), define for each fixed nonzero integer $h$:
 
 $$
-S_N(h) = \sum_{n \le N} e(h\,U_n).
+S_N(h) = \sum_{n \le N} e(h U_n).
 $$
 
 By Weyl's criterion, base-16 normality of $\pi$ is **equivalent** to the cancellation statement
@@ -253,7 +253,7 @@ $$
 What *is* proved is only an absolute-modulus bound with a logarithmic saving,
 
 $$
-\lvert S_N(h) \rvert \;\le\; N - \tfrac{1}{14}\log_8 N + O_h(1),
+\lvert S_N(h) \rvert  \le  N - \tfrac{1}{14}\log_8 N + O_h(1),
 $$
 
 a fixed per-block $1/14$ saving over roughly $\log_8 N$ blocks. Divide by $N$ and this normalizes to $1$, not $0$ — so **it is an absolute-modulus bound, and it does NOT give $o(N)$.** Cancellation requires driving the normalized sum to zero; shaving a logarithm off the trivial bound $\lvert S_N(h)\rvert \le N$ does not do that. The module [`observational_succ/signed_pushforward.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/signed_pushforward.py) is explicitly a *negative* result on this front: it is "gate-conservative" and *positivity-blind*, making no progress on $o(N)$.

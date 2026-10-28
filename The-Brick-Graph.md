@@ -11,7 +11,7 @@ No brick claims or assumes $o(N)$, normality, or Weil positivity.
 
 **The gate (OPEN, never promoted).** π base-16 normality $\iff$ for all $h\neq 0$,
 $$
-S_N(h)=\sum_{n\le N} e(h\,U_n)=o(N),\qquad e(x):=e^{2\pi i x},
+S_N(h)=\sum_{n\le N} e(h U_n)=o(N),\qquad e(x):=e^{2\pi i x},
 $$
 with the explicit source carrier $U_0=0,\ U_{n+1}=16U_n+r(n+1)$,
 $r(x)=\tfrac{4}{8x-7}-\tfrac{2}{8x-4}-\tfrac{1}{8x-3}-\tfrac{1}{8x-2}$. This gate is
@@ -33,10 +33,10 @@ equivalence **is** normality and is OPEN (Concept 14).
 
 ### Atom A — Restricted divisibility representable (the finite probe horizon)
 - **Object.** $y_{J_B}(n)=\mathrm{Hom}_C(-,n)\big|_{J_B}$, the representable presheaf on the
-  divisibility poset $C$ restricted to a finite observer subcategory $J_B=\{1,\dots,B\}$.
+  divisibility poset $C$ restricted to a finite observer subcategory $J_B=\lbrace 1,\dots,B\rbrace $.
 - **Small theorem (Y1, sharp first-distinguishability).**
   $y_{J_B}(a)\cong y_{J_B}(b)\iff B< D(a,b)$, where
-  $D(a,b)=\min_{p:\,v_p(a)\neq v_p(b)} p^{\,1+\min(v_p a,v_p b)}$. A finite observer's probe
+  $D(a,b)=\min_{p: v_p(a)\neq v_p(b)} p^{ 1+\min(v_p a,v_p b)}$. A finite observer's probe
   family cannot separate two targets below its horizon; the natural iso is exact *within* $B$
   and never promoted to global equivalence.
 - **Status.** **ESTABLISHED** (CY-1, DEMONSTRATED). This brick models "the restricted Yoneda
@@ -61,7 +61,7 @@ equivalence **is** normality and is OPEN (Concept 14).
   and $\Phi(x)=\sum_{s\ge 0}16^s r(x-s)$ on $\mathbb Z_2\cong\mathbb Z_{16}$.
 - **Small theorems (PAPER-PROVED).** (BW-1) $C_{\rm past}=\Phi(0)=0$ exactly in $\mathbb Q_2$,
   via 2-adic logarithms of roots of unity; (BW-2) $\Phi(n)=U_n\ \forall n$; (BW-3) every block
-  of $16^k$ consecutive times hits each residue $\bmod\,16^k$ exactly once, so **every fixed
+  of $16^k$ consecutive times hits each residue $\bmod 16^k$ exactly once, so **every fixed
   2-adic character cancels exactly over complete periods** (PC-8); $v_2(U_n-U_m)=v_2(n-m)$.
   The compatibility content: the orbit is the representable that cancels on the **2-adic**
   character group — and the source zero $C_{\rm past}=0$ *distinguishes the specific four-pole
@@ -161,7 +161,7 @@ single step that must carry the irreducible $o(N)$ cancellation of the specific 
   **UNPROVEN**. $N-O(\log N)$ is a modulus bound, **not** $o(N)$.
 - **RH proved: NO.** Function-field RH is proven (Weil/Deligne, genuine Frobenius spectrum +
   intersection positivity); number-field RH is **not**; the analogy has **not** transferred
-  (missing geometry over $\mathrm{Spec}\,\mathbb Z$). Connes' RH $\iff$ positivity is a
+  (missing geometry over $\mathrm{Spec} \mathbb Z$). Connes' RH $\iff$ positivity is a
   **reformulation, not a proof**.
 - Positive physical/semantic/Gram/spectral positivity is **not** completed Weil positivity.
   No brick constructs a positive Weil form (`SUCC_GAMMA_PRIME_PATH_GERMS.md:13`; CY-6 UNVERIFIED).

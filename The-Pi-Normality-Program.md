@@ -32,12 +32,12 @@ Here is the strange state of the art. Almost every real number is normal — "no
 **The bridge.** "Fairness of every block of digits" sounds like infinitely many separate conditions. The first move of the whole program is to replace that infinite checklist with a single, cleaner object. The hexadecimal digits of π are read off by repeatedly multiplying by 16 and looking at the part before the point; equivalently, the relevant object is the sequence of *fractional parts*
 
 $$
-x_t = \{\,16^{\,t-1}\,\pi\,\}, \qquad t = 1, 2, 3, \ldots
+x_t = \lbrace  16^{ t-1} \pi \rbrace , \qquad t = 1, 2, 3, \ldots
 $$
 
-where $\{y\}$ means "$y$ minus its integer part." Each $x_t$ lives on the circle $[0,1)$, and the hexadecimal digit at position $t$ is just which of the sixteen equal arcs $x_t$ lands in. "The digits are fair" becomes "**these points spread out evenly around the circle**."
+where $\lbrace y\rbrace $ means "$y$ minus its integer part." Each $x_t$ lives on the circle $[0,1)$, and the hexadecimal digit at position $t$ is just which of the sixteen equal arcs $x_t$ lands in. "The digits are fair" becomes "**these points spread out evenly around the circle**."
 
-**The precise statement.** Base-$b$ normality of a real number $\alpha$ is **equivalent** to the sequence $(b^{\,t}\alpha)$ being *equidistributed modulo 1* — its fractional parts fill $[0,1)$ with uniform density (CLASSICAL). For π in base 16, the relevant orbit is $x_t=\{16^{t-1}\pi\}$ (see [`docs/PI_FRONTIER_CONTRACT.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_FRONTIER_CONTRACT.md), "Common objects"). This replaces the infinite digit-block checklist with one geometric statement about one orbit on the circle. **Status of the conclusion we want (π normal base 16): OPEN.**
+**The precise statement.** Base-$b$ normality of a real number $\alpha$ is **equivalent** to the sequence $(b^{ t}\alpha)$ being *equidistributed modulo 1* — its fractional parts fill $[0,1)$ with uniform density (CLASSICAL). For π in base 16, the relevant orbit is $x_t=\lbrace 16^{t-1}\pi\rbrace $ (see [`docs/PI_FRONTIER_CONTRACT.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_FRONTIER_CONTRACT.md), "Common objects"). This replaces the infinite digit-block checklist with one geometric statement about one orbit on the circle. **Status of the conclusion we want (π normal base 16): OPEN.**
 
 ---
 
@@ -54,7 +54,7 @@ $$
 a unit arrow that spins once around as $x$ goes from $0$ to $1$. Summing it over the orbit gives the **Weyl sum**
 
 $$
-\sum_{t=1}^{N} e(h\,x_t).
+\sum_{t=1}^{N} e(h x_t).
 $$
 
 Each symbol is a piece of the picture: $x_t$ is where the $t$-th point sits on the circle, $h$ is which tone we are testing with, $e(h x_t)$ is that tone's arrow at that point, and the sum is "all the arrows laid tip-to-tail." Even spread means the arrows point every which way and the walk stays near where it started. The trivial bound is that $N$ unit arrows can reach no farther than $N$.
@@ -62,7 +62,7 @@ Each symbol is a piece of the picture: $x_t$ is where the $t$-th point sits on t
 **The precise statement.** **Weyl's criterion (CLASSICAL):** a sequence $(x_t)$ is equidistributed mod 1 **iff** for every fixed nonzero integer $h$,
 
 $$
-\frac{1}{N}\sum_{t=1}^{N} e(h\,x_t) \longrightarrow 0 \quad\text{as } N\to\infty,
+\frac{1}{N}\sum_{t=1}^{N} e(h x_t) \longrightarrow 0 \quad\text{as } N\to\infty,
 $$
 
 equivalently $\sum_{t\le N} e(h x_t) = o(N)$ (grows strictly slower than $N$). So π base-16 normality is equivalent to: **this Weyl sum is $o(N)$ for every fixed $h\neq 0$.** This is a faithful restatement, not a step toward a proof — it tells us precisely what quantity must be shown to cancel. **The cancellation itself: OPEN.**
@@ -88,7 +88,7 @@ $$
 and unwrap π one digit at a time by
 
 $$
-U_0 = 0, \qquad U_{n+1} = 16\,U_n + r(n+1).
+U_0 = 0, \qquad U_{n+1} = 16 U_n + r(n+1).
 $$
 
 Read this as a clock: at each tick we shift left by one hex place (multiply by 16) and add the next pole contribution $r$. The four poles are the gears; the $\times 16$ is the escapement. The numbers $2, 3, 5$ are special to this source (its "bad primes"): the resultant and discriminant of the pole data factor as powers of exactly $2,3,5$, so $7$ is the first "clean" prime, and the natural scaling unit is $\lambda = 1+i$ with $\lambda^8 = 16$ — which is *why* base 16 is the natural base for this spigot (PROVED (LOCAL); see [`docs/math_memory/RELATION_GRAPH.json`](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/RELATION_GRAPH.json), node "Exact bad-reduction prime set {2,3,5} and lambda^8=16").
@@ -104,10 +104,10 @@ Read this as a clock: at each tick we shift left by one hex place (multiply by 1
 **The bridge.** The exact relationship is
 
 $$
-U_n + T_n = 16^{\,n-1}\pi \quad (n\ge 1), \qquad T_n = \sum_{j\ge 1} 16^{-j}\, r(n+j),
+U_n + T_n = 16^{ n-1}\pi \quad (n\ge 1), \qquad T_n = \sum_{j\ge 1} 16^{-j}  r(n+j),
 $$
 
-where $T_n$ is the **future tail** — the part of the spigot not yet unwrapped at time $n$. So $U_n$ is $16^{n-1}\pi$ minus a small, controllable remainder; its fractional part $\{U_n\}$ sits right next to the true orbit point $x_n=\{16^{n-1}\pi\}$. The tail is genuinely small: the entire selected tail satisfies $\sum_{n\ge 1} T_n \le \tfrac{17}{648}$ (PROVED (LOCAL)). In words: at every step, where $U_n$ lands on the circle is where π's hex digit is, up to a provably tiny, summable correction.
+where $T_n$ is the **future tail** — the part of the spigot not yet unwrapped at time $n$. So $U_n$ is $16^{n-1}\pi$ minus a small, controllable remainder; its fractional part $\lbrace U_n\rbrace $ sits right next to the true orbit point $x_n=\lbrace 16^{n-1}\pi\rbrace $. The tail is genuinely small: the entire selected tail satisfies $\sum_{n\ge 1} T_n \le \tfrac{17}{648}$ (PROVED (LOCAL)). In words: at every step, where $U_n$ lands on the circle is where π's hex digit is, up to a provably tiny, summable correction.
 
 **The precise statement.** $U_n = 16^{n-1}\pi - T_n$ with $T_n$ the source-defined positive future Green correction (MM-T-017 in [`docs/math_memory/TOPIC_ATLAS.md`](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/TOPIC_ATLAS.md); the $\ell^1$ tail bound and the $U_n+T_n=16^{n-1}\pi$ identity are in [`docs/PI_FRONTIER_CONTRACT.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_FRONTIER_CONTRACT.md), "Exact preliminary reduction"). Crucially, **$U_n$ is the real four-pole orbit mod 1, not an integer carry recursion** — for the integer version the Weyl sum is trivially $N$ and says nothing (firewall note, [`docs/math_memory/INDEX.md`](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/INDEX.md)). This distinction is load-bearing and must never be blurred.
 
@@ -115,24 +115,24 @@ where $T_n$ is the **future tail** — the part of the spigot not yet unwrapped 
 
 ## 5. The reduction (PROVED): normality becomes one cancellation
 
-**In plain terms.** Now we connect the two threads. The orbit we care about is the true one, $\{16^{n-1}\pi\}$. The orbit we can actually *run and reason about arithmetically* is the spigot's, $\{U_n\}$. Because the gap between them (the tail $T_n$) is provably tiny and summable, listening to one orbit with any fixed tone gives essentially the same reading as listening to the other — the small difference cannot accumulate to anything of size $N$. So we are allowed to swap the real target for the exact rational orbit. This swap is a genuine theorem, hand-re-derived, and it is one of the solid floorboards of the program.
+**In plain terms.** Now we connect the two threads. The orbit we care about is the true one, $\lbrace 16^{n-1}\pi\rbrace $. The orbit we can actually *run and reason about arithmetically* is the spigot's, $\lbrace U_n\rbrace $. Because the gap between them (the tail $T_n$) is provably tiny and summable, listening to one orbit with any fixed tone gives essentially the same reading as listening to the other — the small difference cannot accumulate to anything of size $N$. So we are allowed to swap the real target for the exact rational orbit. This swap is a genuine theorem, hand-re-derived, and it is one of the solid floorboards of the program.
 
 **The bridge.** Compare the two Weyl sums at frequency $h$. The reduction bounds their difference by a constant that does *not* grow with $N$:
 
 $$
-\left|\;\sum_{n\le N} e\!\left(h\,16^{\,n-1}\pi\right) - \sum_{n\le N} e(h\,U_n)\;\right| < \frac{119}{648}\,|h|, \qquad N\ge 1,\ h\neq 0.
+\left| \sum_{n\le N} e \left(h 16^{ n-1}\pi\right) - \sum_{n\le N} e(h U_n) \right| < \frac{119}{648} |h|, \qquad N\ge 1,\ h\neq 0.
 $$
 
 The right side is a fixed number (it depends on $h$ but not on $N$). So dividing by $N$ and letting $N\to\infty$, the two normalized sums have the *same* limiting behavior. Define the spigot's own Weyl sum
 
 $$
-\widehat S_N(h) = \sum_{n\le N} e(h\,U_n).
+\widehat S_N(h) = \sum_{n\le N} e(h U_n).
 $$
 
 **The precise statement.** **Reduction (PROVED (LOCAL); claim SGO-09 / PR #293).** For all $N\ge 1$ and $h\neq 0$ the displayed $O_h(1)$ bound holds, hence
 
 $$
-\boxed{\ \pi \text{ is base-16 normal} \iff \widehat S_N(h) = \sum_{n\le N} e(h\,U_n) = o(N)\ \text{ for every fixed nonzero integer } h.\ }
+\boxed{\ \pi \text{ is base-16 normal} \iff \widehat S_N(h) = \sum_{n\le N} e(h U_n) = o(N)\ \text{ for every fixed nonzero integer } h.\ }
 $$
 
 This is an elementary, $O_h(1)$ Weyl-level transport; **it supplies the equivalence, not any cancellation** ([`docs/PI_SELECTED_CATEGORICAL_FRONTIER.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md) §0; MM-T-030 in the Topic Atlas). The boundary is explicit: the Gamma / signed-moment machinery around PR #293 is **not** load-bearing for this bridge, and summable amplitudes cannot by themselves create $N$-scale cancellation (SGO-12 is itself a no-go). This theorem tells us *what* to prove. It does not prove it.
@@ -146,7 +146,7 @@ This is an elementary, $O_h(1)$ Weyl-level transport; **it supplies the equivale
 **The bridge.** The gate is
 
 $$
-\frac{1}{N}\,\widehat S_N(h) = \frac{1}{N}\sum_{n\le N} e(h\,U_n) \longrightarrow 0 \qquad\text{for each fixed } h\neq 0.
+\frac{1}{N} \widehat S_N(h) = \frac{1}{N}\sum_{n\le N} e(h U_n) \longrightarrow 0 \qquad\text{for each fixed } h\neq 0.
 $$
 
 The trivial fact is $|\widehat S_N(h)|\le N$ (the arrows can at most all point the same way). The gate demands a *power of cancellation* below that ceiling — not $|\widehat S_N(h)|\le N-(\text{something small})$, but $|\widehat S_N(h)|/N\to 0$.
@@ -162,13 +162,13 @@ The trivial fact is $|\widehat S_N(h)|\le N$ (the arrows can at most all point t
 **The bridge.** Carry packing: the number $K_N$ of conductor-birth carries up to time $N$ satisfies
 
 $$
-K_N = O\!\left(\frac{N}{\log N}\right) \quad\text{(PROVED (LOCAL); MM-T-031/032).}
+K_N = O \left(\frac{N}{\log N}\right) \quad\text{(PROVED (LOCAL); MM-T-031/032).}
 $$
 
 The absolute modulus loss (a series of sharpenings of the *same* result) currently reads, for one universal but **uncomputed** onset constant $J$,
 
 $$
-|\widehat S_N(h)| \;\le\; N - \frac{1}{14}\,\max\!\Big(0,\ \lfloor\log_8 N\rfloor - \max\big(J,\ 1+\lceil\log_{64}|h|\rceil\big)\Big).
+|\widehat S_N(h)|  \le  N - \frac{1}{14} \max \Big(0,\ \lfloor\log_8 N\rfloor - \max\big(J,\ 1+\lceil\log_{64}|h|\rceil\big)\Big).
 $$
 
 Read the right side: it is $N$ minus a term of size $\log N$. Divide by $N$: the subtracted term divided by $N$ goes to $0$, so the **normalized bound tends to $1$, not to $0$.** The constant $1/14$ is the best proven as of this writing; it was sharpened in stages $1/1250 \to 1/29 \to 1/14$, the $1/29$ step via an exact "adjacent-coefficient norm" $546 = 16^2 + 17^2 + 1$ (see [`docs/PI_SELECTED_CATEGORICAL_FRONTIER.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md) §1–2 and the "Global Signed" update in [`docs/PI_FRONTIER_CONTRACT.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_FRONTIER_CONTRACT.md)). Each sharpening improves the constant only; none changes the logarithmic order, and none is $o(N)$.
@@ -184,7 +184,7 @@ Read the right side: it is $N$ minus a term of size $\log N$. Divide by $N$: the
 **The bridge.** The needed input is a Diophantine inequality: there is a rational constant $C\in(0,1]$ with
 
 $$
-\left|\pi - \frac{p}{q}\right| \ge C\,q^{-15/2}\qquad\text{for all fractions } p/q.
+\left|\pi - \frac{p}{q}\right| \ge C q^{-15/2}\qquad\text{for all fractions } p/q.
 $$
 
 Only the *exponent* $15/2$ is used. The published irrationality measure of π gives much more room: $\mu(\pi) \le 7.103205334137$ (Zeilberger–Zudilin, [arXiv:1912.06345v2](https://arxiv.org/abs/1912.06345v2)), and since $7.103\ldots < 15/2 = 7.5$, the exponent we need is comfortably available. The "width-8 blocks" in the proof are essential — a width-4 version fails to clear the $15/2$ margin.
@@ -216,7 +216,7 @@ which makes Fourier cancellation an *internal-matrix* question: the left side is
 **The bridge.** Find admissible moduli $M_N = 16^{k}3^{L} = o(N)$ such that
 
 $$
-E_{N,\,M_N}(h) \longrightarrow 0 \qquad\text{for every fixed } h\neq 0,
+E_{N, M_N}(h) \longrightarrow 0 \qquad\text{for every fixed } h\neq 0,
 $$
 
 which is equivalent (via §5 and §9) to the selected real Weyl statement $\widehat S_N(h)=o(N)$.

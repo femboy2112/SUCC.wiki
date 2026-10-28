@@ -72,7 +72,7 @@ Notice how 3, 4, 5, 6 each use a different arrow ($\hookrightarrow$, $\twoheadri
 **The bridge.** Take the cleanest example from the atlas. Start from the free one-object category on one looping arrow, call it $B(\mathbb{N})$, whose arrows are just "apply the loop $k$ times" for $k \in \mathbb{N}$. Group-complete it — formally invert the loop $s$ — and you land on $B(\mathbb{Z})$:
 
 $$
-\mathrm{Gr}\big(B(\mathbb{N})\big) \;\cong\; B(\mathbb{Z}).
+\mathrm{Gr}\big(B(\mathbb{N})\big)  \cong  B(\mathbb{Z}).
 $$
 
 That $\cong$ is a true isomorphism — **of the group completion**. But the source inclusion is only a **proper embedding**,
@@ -94,7 +94,7 @@ and as plain categories $B(\mathbb{N}) \not\simeq B(\mathbb{Z})$: the monoid $\m
 **The bridge.** A *carrier reconstruction certificate* is one atlas row. Its fields are:
 
 $$
-\big(\underbrace{\text{source}}_{\text{where you stand}},\; \underbrace{\text{construction}}_{\text{the move}},\; \underbrace{\text{target}}_{\text{far shore}},\; \underbrace{\text{comparison map}}_{\text{the dock}},\; \underbrace{\text{strength}}_{\text{how good}},\; \underbrace{\text{preserved}}_{\text{arrived intact}},\; \underbrace{\text{lost}}_{\text{left behind}},\; \underbrace{\text{status}}_{\text{epistemic label}},\; \underbrace{\text{evidence}}_{\text{code/proof}}\big)
+\big(\underbrace{\text{source}}_{\text{where you stand}},  \underbrace{\text{construction}}_{\text{the move}},  \underbrace{\text{target}}_{\text{far shore}},  \underbrace{\text{comparison map}}_{\text{the dock}},  \underbrace{\text{strength}}_{\text{how good}},  \underbrace{\text{preserved}}_{\text{arrived intact}},  \underbrace{\text{lost}}_{\text{left behind}},  \underbrace{\text{status}}_{\text{epistemic label}},  \underbrace{\text{evidence}}_{\text{code/proof}}\big)
 $$
 
 The **strength** field is a fixed vocabulary, strongest to weakest:
@@ -107,7 +107,7 @@ The **strength** field is a fixed vocabulary, strongest to weakest:
 
 Three real rows, read straight off the atlas (grounding the vocabulary):
 
-- **EC-05, the profinite integers.** Source: the inverse system $\{\mathbb{Z}/n\mathbb{Z}\}$ with divisibility bonding. Construction: inverse limit plus CRT. Target: $\widehat{\mathbb{Z}} = \varprojlim_n \mathbb{Z}/n\mathbb{Z} \cong \prod_p \mathbb{Z}_p$. The limit *is* $\widehat{\mathbb{Z}}$ by definition (**iso**), but the diagonal $\mathbb{Z} \to \widehat{\mathbb{Z}}$ is a **proper dense embedding, not a ring iso**. Preserved: all compatible residues, $+$, $\times$, the profinite topology, CRT idempotents. **Lost: a finite-code description of a *general* point** — $\widehat{\mathbb{Z}}$ is uncountable and only a subclass of its points has finite programs. **Status: CLASSICAL / PROVED (PAPER) / FINITE EXACT CRT TESTED.**
+- **EC-05, the profinite integers.** Source: the inverse system $\lbrace \mathbb{Z}/n\mathbb{Z}\rbrace $ with divisibility bonding. Construction: inverse limit plus CRT. Target: $\widehat{\mathbb{Z}} = \varprojlim_n \mathbb{Z}/n\mathbb{Z} \cong \prod_p \mathbb{Z}_p$. The limit *is* $\widehat{\mathbb{Z}}$ by definition (**iso**), but the diagonal $\mathbb{Z} \to \widehat{\mathbb{Z}}$ is a **proper dense embedding, not a ring iso**. Preserved: all compatible residues, $+$, $\times$, the profinite topology, CRT idempotents. **Lost: a finite-code description of a *general* point** — $\widehat{\mathbb{Z}}$ is uncountable and only a subclass of its points has finite programs. **Status: CLASSICAL / PROVED (PAPER) / FINITE EXACT CRT TESTED.**
 - **EC-04, the complex numbers.** Source: $\mathbb{Q}(i)$. Construction: metric completion in the complex absolute value. Target: $\mathbb{C}$. Strength: **iso** of complete topological fields; the inclusion $\mathbb{Q}(i)\hookrightarrow\mathbb{C}$ is a **proper dense subfield embedding**. Lost: a finite computable name of a general point (non-computable complex numbers exist). **Status: CLASSICAL / PROVED (PAPER)** with an exact $\sqrt{2}+ir$ specimen.
 - **The Hilbert space-filling chart.** Source: finite $4^k$ dyadic Hilbert address cells (a *finite executable chart*). Construction: nested 2D Hilbert ordering, order $\to \infty$. Target: a continuous measure-preserving surjection $[0,1]\to[0,1]^2$. Strength: **quotient / surjection — NOT injective, NOT bi-Lipschitz.** Preserved: Lebesgue measure, $L^2$ inner products. Lost: injectivity, $H^1$ derivatives, inverse locality — *and the finite path is not the limit*. **Status: CLASSICAL + PROVED (LOCAL)** finite (bijective/self-inverse through $k=5$).
 
@@ -122,13 +122,13 @@ Three real rows, read straight off the atlas (grounding the vocabulary):
 **The bridge.** On the adeles $\mathbb{A} = \mathbb{A}_{\mathbb{Q}}$, adelic Poisson summation reads
 
 $$
-\sum_{q\in\mathbb{Q}} f(q) \;=\; \sum_{q\in\mathbb{Q}} \widehat{f}(q), \qquad f \in \mathcal{S}(\mathbb{A}) = \mathcal{S}(\mathbb{R}) \otimes_{\mathrm{alg}} \mathcal{S}(\mathbb{A}_f),
+\sum_{q\in\mathbb{Q}} f(q)  =  \sum_{q\in\mathbb{Q}} \widehat{f}(q), \qquad f \in \mathcal{S}(\mathbb{A}) = \mathcal{S}(\mathbb{R}) \otimes_{\mathrm{alg}} \mathcal{S}(\mathbb{A}_f),
 $$
 
 where $\widehat{f}$ is the adelic Fourier transform. Feeding the canonical Tate test function — a Gaussian at the real place times $\prod_p \mathbf{1}_{\mathbb{Z}_p}$ — through the idelic Mellin integral reproduces the completed zeta integrand,
 
 $$
-Z_{\mathbb{R}}\!\left(e^{-\pi x^2}, s\right) = \pi^{-s/2}\,\Gamma(s/2) =: \Gamma_{\mathbb{R}}(s), \qquad \Gamma_{\mathbb{R}}(s)\,\zeta(s) \ \text{ for } \mathrm{Re}(s) > 1.
+Z_{\mathbb{R}} \left(e^{-\pi x^2}, s\right) = \pi^{-s/2} \Gamma(s/2) =: \Gamma_{\mathbb{R}}(s), \qquad \Gamma_{\mathbb{R}}(s) \zeta(s) \ \text{ for } \mathrm{Re}(s) > 1.
 $$
 
 Each symbol is a reading on a carrier: the left-hand Mellin integral is taken on the real place, $\mathbf{1}_{\mathbb{Z}_p}$ is the unit-ball indicator on $\mathbb{Q}_p$, and the product assembles the archimedean and finite places into one adelic statement.
@@ -144,7 +144,7 @@ Each symbol is a reading on a carrier: the left-hand Mellin integral is taken on
 **The bridge.** Draw a line through the dependency chain:
 
 $$
-\underbrace{B(\mathbb{N}) \to \mathbb{Z} \to \mathbb{Q} \to \mathbb{Q}(i) \to \mathbb{C}, \quad \{\mathbb{Z}/n\mathbb{Z}\} \to \widehat{\mathbb{Z}} \to \mathbb{A}_f \to \mathbb{A}_{\mathbb{Q}}, \quad \widehat{\mathbb{Z}}^{\vee} \cong \mathbb{Q}/\mathbb{Z}}_{\textbf{CLOSED — classical theorems, realized as exact finite source charts}}
+\underbrace{B(\mathbb{N}) \to \mathbb{Z} \to \mathbb{Q} \to \mathbb{Q}(i) \to \mathbb{C}, \quad \lbrace \mathbb{Z}/n\mathbb{Z}\rbrace  \to \widehat{\mathbb{Z}} \to \mathbb{A}_f \to \mathbb{A}_{\mathbb{Q}}, \quad \widehat{\mathbb{Z}}^{\vee} \cong \mathbb{Q}/\mathbb{Z}}_{\textbf{CLOSED — classical theorems, realized as exact finite source charts}}
 $$
 
 $$
@@ -168,19 +168,19 @@ Everything above the line is **CLOSED** and realized exactly. SUCC's four genuin
 **The bridge.** Write the quantity the whole number-theoretic program ultimately cares about. For every fixed nonzero integer $h$, form the signed Weyl sum over the source orbit $U_n$,
 
 $$
-S_N(h) \;=\; \sum_{n \le N} e\big(h\,U_n\big), \qquad e(x) := \exp(2\pi i x),
+S_N(h)  =  \sum_{n \le N} e\big(h U_n\big), \qquad e(x) := \exp(2\pi i x),
 $$
 
 and the central **gate** is the cancellation statement
 
 $$
-S_N(h) \;=\; o(N) \qquad \text{for every fixed } h \ne 0.
+S_N(h)  =  o(N) \qquad \text{for every fixed } h \ne 0.
 $$
 
 This gate is **UNPROVEN**. It is *not* the same as the absolute-modulus bound that *has* been proved,
 
 $$
-|S_N(h)| \;\le\; N - O(\log N) \quad\Longrightarrow\quad \frac{|S_N(h)|}{N} \le 1 - O\!\left(\tfrac{\log N}{N}\right) \to 1,
+|S_N(h)|  \le  N - O(\log N) \quad\Longrightarrow\quad \frac{|S_N(h)|}{N} \le 1 - O \left(\tfrac{\log N}{N}\right) \to 1,
 $$
 
 which normalizes to $1$, not to $0$. A bound that says "no bigger than almost-everything" is an **absolute-modulus bound** and gives you **no cancellation**; only $o(N)$ is cancellation. On the Weil side, the parallel refusal is sharp: the completed $\zeta$ Weil distribution is *negative* on an explicit test bump, with an exact certificate $W < -\tfrac{19}{75}$ (claim CTW-12, **REFUTED** as a positivity shortcut), and self-duality plus Euler factors plus normalized poles provably do **not** force positivity (CTW-13, **REFUTED**).
