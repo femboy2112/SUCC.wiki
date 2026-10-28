@@ -1,50 +1,49 @@
 # Observational SUCC — the human-readable guide
 
-*Status, kept honest everywhere on this wiki: **π base-16 and base-3 normality are OPEN**; the central cancellation gate is **UNPROVEN**; the **Riemann Hypothesis is OPEN — RH PROVED: NO**. Nothing here promotes any of those. This wiki explains the program and the ideas; it does not claim a result the repository has not earned.*
+> *Status, kept honest on every page: **π base-16 and base-3 normality are OPEN**; the central cancellation gate is **UNPROVEN**; the **Riemann Hypothesis is OPEN — RH proved: NO.** Nothing here promotes any of those. This wiki explains the ideas and the program; it never claims a result the repository has not earned.*
 
 ---
 
 ## What this is, in one breath
 
-**Observational SUCC (ObsSUCC)** is a freestanding mathematical theory of **how a finite, embodied observer builds, relates, and justifies mathematical knowledge from lawful causal interactions with a *source*.** It studies carriers (the mathematical objects we work with — $\mathbb{N}, \mathbb{Z}, \mathbb{Q}, \mathbb{R}, \mathbb{C}$, the $p$-adics, the adeles), the lawful transitions that build an interface to a *larger* carrier out of *smaller* ones, and the categorical laws that say exactly which structure, information, and proof-authority survive each step.
+**Observational SUCC** is a freestanding mathematical theory of **how a finite, embodied observer builds and justifies mathematical knowledge from lawful interactions with a *source*.** Two famous problems — **base-16 normality of $\pi$** (the working moonshot) and the **Riemann Hypothesis** — appear only as **downstream applications**, walled off from the core and both still open.
 
-Two famous problems — **base-16 normality of $\pi$** (the "working moonshot") and the **Riemann Hypothesis** — appear here only as **downstream applications**, rigorously walled off from the core theory. They are tests the machinery is pointed at, not the definition of the machinery, and both remain open.
+This guide is built from the maintainer's **own words** — the actual intuitions, in order, that drive the project — with one rule enforced everywhere: the line between *a picture in the author's head* and *a thing that has been proved* stays bright. As the author puts it, *"I'm using math to describe the vibes I'm getting from staring at the actual math."* So every idea comes in **three layers**:
 
-## How to read this wiki
+1. **In plain terms** — the picture.
+2. **The bridge** — the actual math, each symbol tied back to the picture.
+3. **The precise statement** — the rigorous version with an **honest status label** (CLASSICAL · PROVED · TESTED · OPEN · …) and its boundary: what it does *not* establish.
 
-Every page is built in **three connected layers**, so you can meet each idea as a picture before you meet it as a formula:
+---
 
-1. **In plain terms** — the ordinary-language picture: what we are doing and why.
-2. **The bridge** — the actual math, with each symbol tied back to the picture, so the equation reads as the *skeleton of the intuition* rather than a wall.
-3. **The precise statement** — the rigorous definition or theorem, carrying its **honest status label** (CLASSICAL · PROVED · TESTED MODEL · HYPOTHESIS · CONDITIONAL · OPEN · REFUTED) and its boundary — what it does *not* establish.
+## The Journey (start here — the author's own path)
 
-The point of the three layers is that by the time you reach the correct formulation, you already have a grounded reason to expect it to look the way it does.
+This is the spine of the whole framework, told as the path the author actually walked, from a teenager with self-taught algebra to a precise categorical attack plan. Read it in order.
 
-## The pages
+1. **[[The Blind Men and the Ladder|The-Blind-Men-and-the-Ladder]]** — the origin. Feeling the great unsolved problems from different sides; the difficulty ladder (π-normality < RH < Collatz) as nested *toolsets*; "to prove it from scratch, first construct the cosmos."
+2. **[[The RH Mountain I — The Path and the Places|The-RH-Mountain-I-The-Path-and-the-Places]]** — characterizing infinity by the *path* you take to it; $s=-1$ and $-1/12$; primes as phases; the $p$-adic $-1$; the Gamma function as the "infinite prime."
+3. **[[The RH Mountain II — The Top Hat and the Rabbit|The-RH-Mountain-II-The-Top-Hat-and-the-Rabbit]]** — Tate (done) vs. Connes (open); describing the zeros without the loaded word "spectrum"; why the zeros *look* spectral for free but the operator that would prove RH is the rabbit nobody has.
+4. **[[Why π — The Forge|Why-Pi-The-Forge]]** — the mountain you can't afford the gear for, so you forge it on a lower peak; the circle cut to a line and $\Omega=\varphi^{-1}-\gamma$; the choice-free (constructive) stance; and why *"set theory is the uncle"* — genericity can never catch one specific number.
+5. **[[The Strategy — Yoneda Bricks|The-Strategy-Yoneda-Bricks]]** — the language the author believes the proof must be written in (a thing is known by all its probes), and the plan: decompose the problem into a *graph of small verified theorems* instead of one monolith.
+6. **[[The Brick Graph|The-Brick-Graph]]** — the technical frontier: the concrete candidate bricks, how they would glue, and the single predicted obstruction where the 117-year wall is cornered. *(Denser; the research companion to page 5.)*
 
-**Start here**
-- [[What Is SUCC?|What-Is-SUCC]] — the 10,000-foot orientation: the observer, the source, the carriers, the mission, and where RH and $\pi$ sit.
-- [[The Finite Observer|The-Finite-Observer]] — the foundations: the five levels an observer works across, what a "realized" observation is, and why a limit of proofs is not a new proof.
+---
 
-**The core machinery**
-- [[Carriers and Lawful Transport|Carriers-and-Lawful-Transport]] — how you build a lawful interface to a bigger object from smaller ones, and why "the completions match" never means "the originals matched."
-- [[Proof Access and the Method|Proof-Access-and-Method]] — how the project decides what is reachable (the `(Source, Target, Tools)` taxonomy) and how raw intuition becomes a labeled claim (steelman → crucible → verdict).
+## Reference library (deeper, topic by topic)
 
-**The moonshots (downstream, firewalled)**
-- [[The Pi-Normality Program|The-Pi-Normality-Program]] — "are the hex digits of $\pi$ statistically fair?" The spigot, the orbit, the one cancellation that would settle it, and exactly how far the proof actually reaches.
-- [[The Genesis Intuition|The-Genesis-Intuition]] — the originating picture (circle → line → triangle → $\varphi^{-1}$ → $\gamma$), corrected: why two "golden" numbers that look like a coincidence really are only a coincidence.
-- [[The Riemann Connection|The-Riemann-Connection]] — the second-derivative idea, Suzuki's screw function, and the positivity firewall that keeps "nice and positive" from masquerading as RH.
+The earlier topic-by-topic pages. They cover the same machinery more formally.
 
-**Reference**
-- [[Navigating the Research|Navigating-the-Research]] — how to look anything up: the concept graph, the claim catalog, the natural-language crosswalk, and the repository layout.
-- [[Glossary|Glossary]] — every recurring term: plain meaning, compact math form, honest status.
+- [[What Is SUCC?|What-Is-SUCC]] · [[The Finite Observer|The-Finite-Observer]]
+- [[Carriers and Lawful Transport|Carriers-and-Lawful-Transport]] · [[Proof Access and the Method|Proof-Access-and-Method]]
+- [[The Pi-Normality Program|The-Pi-Normality-Program]] · [[The Genesis Intuition|The-Genesis-Intuition]] · [[The Riemann Connection|The-Riemann-Connection]]
+- [[Navigating the Research|Navigating-the-Research]] · [[Glossary|Glossary]]
+
+---
 
 ## The canonical record (the source of truth)
 
-This wiki is an explanatory *layer*. The authoritative record lives in the repository:
+This wiki is an explanatory *layer*. The authoritative record lives in the repository, and **if anything here ever disagrees with it, the repository wins:**
 
-- [README](https://github.com/femboy2112/SUCC/blob/main/README.md) · [Foundations](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) · [Development method](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md) · [Architecture](https://github.com/femboy2112/SUCC/blob/main/docs/ARCHITECTURE.md)
-- [Claim ledger](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_LEDGER.md) · [Claim index](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_INDEX.md) · [Mathematical memory index](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/INDEX.md)
-- [The single open $\pi$ gate, stated exactly](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md) · [RH outbound-handoff protocol](https://github.com/femboy2112/SUCC/blob/main/docs/RH_HANDOFF.md)
-
-If anything on this wiki ever disagrees with the claim ledger or the frontier doc, **the repository wins** — tell a maintainer so the wiki can be fixed.
+- [README](https://github.com/femboy2112/SUCC/blob/main/README.md) · [Foundations](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) · [Method](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md) · [Architecture](https://github.com/femboy2112/SUCC/blob/main/docs/ARCHITECTURE.md)
+- [Claim ledger](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_LEDGER.md) · [Claim index](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_INDEX.md)
+- [The single open $\pi$ gate, stated exactly](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md) · [RH handoff protocol](https://github.com/femboy2112/SUCC/blob/main/docs/RH_HANDOFF.md)
