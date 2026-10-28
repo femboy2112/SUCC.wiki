@@ -30,14 +30,14 @@ It does not rewrite the books and it does not vouch for whether a book's argumen
 tells you the book exists, what it claims, where it sits, and which other books it leans on. The
 shelf of books (the canonical record) stays the authority on what is actually proven.
 
-**The bridge.** Write the body of research as a set of claims $C = \lbrace c_1, c_2, \dots\rbrace $, each
-with a status $\sigma(c)$ (is it classical? proved locally? only finite-tested? open?). The
+**The bridge.** Write the body of research as a set of claims $`C = \lbrace c_1, c_2, \dots\rbrace `$, each
+with a status $`\sigma(c)`$ (is it classical? proved locally? only finite-tested? open?). The
 discovery layer is a map
 $$
 \mathcal{I} : C \longrightarrow (\text{location}, \text{provenance}, \text{typed relations}),
 $$
-and crucially $\mathcal{I}$ **does not compute $\sigma$**. It records *where* $\sigma(c)$ is
-decided and lets you jump there; the value of $\sigma(c)$ is read off the canonical record, the
+and crucially $`\mathcal{I}`$ **does not compute $`\sigma`$**. It records *where* $`\sigma(c)`$ is
+decided and lets you jump there; the value of $`\sigma(c)`$ is read off the canonical record, the
 dossier, or a Lean receipt. The index tells you the address; it never signs the deed.
 
 **The precise statement.** The front page states this directly: the mathematical memory is "a
@@ -68,8 +68,8 @@ the atlas show the shape:
 
 | If you half-remember… | It is… | Where it lands you |
 |---|---|---|
-| "the hammer/echo that was secretly π" | the causal Green convolution $U_n = \sum 16^{s}  r(n-s)$ and the **LTI delay no-go** that kills the echo shortcut | node `MM-N-039` |
-| "the two golden numbers that weren't the same" | $\varphi^{-1}$ (Farey/Gauss fixed point) versus $\varphi^{-2}$ (the Oily packet) — *distinct lineages, same numeric $\Omega$* | `MM-T-004` vs. `MM-T-045` |
+| "the hammer/echo that was secretly π" | the causal Green convolution $`U_n = \sum 16^{s}  r(n-s)`$ and the **LTI delay no-go** that kills the echo shortcut | node `MM-N-039` |
+| "the two golden numbers that weren't the same" | $`\varphi^{-1}`$ (Farey/Gauss fixed point) versus $`\varphi^{-2}`$ (the Oily packet) — *distinct lineages, same numeric $`\Omega`$* | `MM-T-004` vs. `MM-T-045` |
 
 Each alias is a door; behind it is a node ID whose provenance and relations you then read. Note
 the second row's lesson is baked into *where* it sends you: two different sources that happen to
@@ -99,7 +99,7 @@ related but *how* strongly and in which direction.
 $$
 G = (V, E), \qquad V = \lbrace MM\text{-}*\text{ nodes}\rbrace , \qquad E \subseteq V \times \mathcal{R} \times V,
 $$
-where $\mathcal{R}$ is a fixed vocabulary of relation types (`reduces_to`, `depends_on`,
+where $`\mathcal{R}`$ is a fixed vocabulary of relation types (`reduces_to`, `depends_on`,
 `does_not_imply`, `candidate_bridge`, `shares_value_with`, `shares_source_with`, and the
 descriptive `formalizes`/`specializes`/`generalizes`/`complements`/`constrains`/`motivates`).
 Every node pins its origin as a provenance triple
@@ -137,26 +137,26 @@ numbers are equal." A third says "here is a *proposal* for a bridge that nobody 
 If you read a weak arrow as a strong one, you will think the research proves more than it does.
 The vocabulary is deliberately small and sharply defined so this cannot happen by accident.
 
-**The bridge.** Let $A$ and $B$ be nodes. The core arrows are:
+**The bridge.** Let $`A`$ and $`B`$ be nodes. The core arrows are:
 
-- $A \xrightarrow{\text{reduces\_to}} B$ and $A \xrightarrow{\text{depends\_on}} B$: a **proved
-  implication with stated hypotheses** — "if $B$ (under these conditions) then $A$."
-- $A \xrightarrow{\text{does\_not\_imply}} B$: a **refutation with an explicit counterexample** —
-  there is a witness showing $A \not\Rightarrow B$.
-- $A \xrightarrow{\text{candidate\_bridge}} B$: an **unproved proposal**, a transport or map that
+- $`A \xrightarrow{\text{reduces\_to}} B`$ and $`A \xrightarrow{\text{depends\_on}} B`$: a **proved
+  implication with stated hypotheses** — "if $`B`$ (under these conditions) then $`A`$."
+- $`A \xrightarrow{\text{does\_not\_imply}} B`$: a **refutation with an explicit counterexample** —
+  there is a witness showing $`A \not\Rightarrow B`$.
+- $`A \xrightarrow{\text{candidate\_bridge}} B`$: an **unproved proposal**, a transport or map that
   is wished-for, not established.
-- $A \xrightarrow{\text{shares\_value\_with}} B$: the two carry an **equal scalar** — same number,
+- $`A \xrightarrow{\text{shares\_value\_with}} B`$: the two carry an **equal scalar** — same number,
   *not* a common source, *not* an isomorphism.
-- $A \xrightarrow{\text{shares\_source\_with}} B$: a **common provenance passport only**, *not*
+- $`A \xrightarrow{\text{shares\_source\_with}} B`$: a **common provenance passport only**, *not*
   independent corroboration.
 
 The "two golden numbers" case is exactly a `does_not_imply`:
 $$
 MM\text{-}T\text{-}045 \xrightarrow{\ \text{does\_not\_imply}\ } MM\text{-}T\text{-}004,
 $$
-with evidence "Oily $q^{*}=\varphi^{-2}$ is NOT the Farey/Gauss fixed point $\lambda=\varphi^{-1}$;
+with evidence "Oily $`q^{*}=\varphi^{-2}`$ is NOT the Farey/Gauss fixed point $`\lambda=\varphi^{-1}`$;
 distinct lineages." A separate `shares_value_with` edge records that a third construction carries
-the *value* $\Omega = \varphi^{-1}-\gamma$ without sharing a source with the Farey/Gauss one.
+the *value* $`\Omega = \varphi^{-1}-\gamma`$ without sharing a source with the Farey/Gauss one.
 
 **The precise statement.** The discipline is stated in
 [`INDEX.md`](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/INDEX.md) and
@@ -228,7 +228,7 @@ truth for claim-ID names, so that two research rounds that both happened to use 
 do not get silently conflated. The discipline is a clean separation of powers: the discovery layer
 *finds*, the canonical record *judges*.
 
-**The bridge.** Think of two maps over the same claim set $C$. The discovery layer gives location
+**The bridge.** Think of two maps over the same claim set $`C`$. The discovery layer gives location
 and relations; the canonical record gives the status function
 $$
 \sigma : C \longrightarrow \lbrace \text{CLASSICAL},\ \text{PROVED (LOCAL)},\ \text{TESTED MODEL},\ \text{HYPOTHESIS},\ \text{CONDITIONAL},\ \text{UNVERIFIED},\ \text{OPEN},\ \text{REFUTED}\rbrace ,
@@ -263,34 +263,34 @@ repeated everywhere, is that this cancellation is **unproven**, that π normalit
 base 16 and base 3**, and that RH is a separate open problem. Nothing on this page, and nothing in
 this repository, closes them.
 
-**The bridge.** With $e(x) := e^{2\pi i x}$, the real four-pole orbit is
+**The bridge.** With $`e(x) := e^{2\pi i x}`$, the real four-pole orbit is
 $$
 U_n = 16^{ n-1}\pi - T_n,
 $$
 whose fractional part carries the base-16 digits of π (this is the authentic source, **not** an
-integer carry-recursion — for an integer recursion the sum below is trivially $N$ and says
+integer carry-recursion — for an integer recursion the sum below is trivially $`N`$ and says
 nothing). The gate is the signed Weyl sum condition
 $$
 \forall  h \neq 0:\qquad S_N(h) = \sum_{n \le N} e \big(h U_n\big) = o(N).
 $$
-"$o(N)$" means the sum grows *strictly slower* than $N$ — genuine cancellation among the phases.
+"$`o(N)`$" means the sum grows *strictly slower* than $`N`$ — genuine cancellation among the phases.
 What is actually *proved* is a far weaker, *absolute-modulus* bound,
 $$
 \big|S_N(h)\big| \le N - O(\log N) \qquad\Big(\text{with a current coefficient } \tfrac{1}{14}\text{ on the log-count}\Big),
 $$
-which, after normalizing by $N$, tends to $1$ — it does **not** give $o(N)$. A ceiling that sits
-just below the trivial maximum is not cancellation. Likewise, carry packing gives $K_N = O(N/\log N)$,
+which, after normalizing by $`N`$, tends to $`1`$ — it does **not** give $`o(N)`$. A ceiling that sits
+just below the trivial maximum is not cancellation. Likewise, carry packing gives $`K_N = O(N/\log N)`$,
 again a bound, not the vanishing.
 
 **The precise statement.** The firewall line in
 [`INDEX.md`](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/INDEX.md) is exact: π
-base-16 **and** base-3 normality are **OPEN**; the gate $\sum_{n\le N} e(hU_n)=o(N)$ on the
+base-16 **and** base-3 normality are **OPEN**; the gate $`\sum_{n\le N} e(hU_n)=o(N)`$ on the
 authentic four-pole source "is an **UNPROVEN required cancellation, not an existing bound**"; and
 "RH is **OPEN**." The reduction node `MM-T-030` (status **PROVED (LOCAL)**) records the exact
-equivalence "base-16 normality **IFF** $\hat S_N(h)=o(N)$," and it `reduces_to` the open obligation
+equivalence "base-16 normality **IFF** $`\hat S_N(h)=o(N)`$," and it `reduces_to` the open obligation
 `MM-O-022` (**OPEN**), pinned to
 [`docs/PI_SELECTED_CATEGORICAL_FRONTIER.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md).
-The proven moat is nodes `MM-T-031/032`: "$N-O(\log N)$, normalizes to 1, never $o(N)$." The
+The proven moat is nodes `MM-T-031/032`: "$`N-O(\log N)`$, normalizes to 1, never $`o(N)`$." The
 echo/LTI and signed-pushforward obstruction maps (`MM-N-039/041`, the latter pinned to
 [`docs/CLAIM_SUPPLEMENT_SIGNED_PUSHFORWARD_OBSTRUCTION.md`](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_SUPPLEMENT_SIGNED_PUSHFORWARD_OBSTRUCTION.md))
 are **REFUTED** shortcuts — they cap routes, they do not open one. **RH PROVED: NO.** No
@@ -419,9 +419,9 @@ whatever the dossier and ledger honestly say — here, **REFUTED**.
 ## Where to go next
 
 - [[What SUCC is, in one sitting|What-Is-SUCC]] — the theory this research map indexes.
-- [[The π-normality program|The-Pi-Normality-Program]] — the gate $S_N(h)=o(N)$ in full, and why
+- [[The π-normality program|The-Pi-Normality-Program]] — the gate $`S_N(h)=o(N)`$ in full, and why
   it is still open.
 - [[Proof access and method|Proof-Access-and-Method]] — the steelman → crucible → verdict
   discipline and what each status label commits to.
-- [[Glossary|Glossary]] — the terms (carrier, FUCC, $U_n$, $\Omega$, FQID, gate) collected in one
+- [[Glossary|Glossary]] — the terms (carrier, FUCC, $`U_n`$, $`\Omega`$, FQID, gate) collected in one
   place.

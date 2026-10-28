@@ -38,7 +38,7 @@ To prove one of these giants *from scratch*, you first have to build the entire 
 
 The two touches point at two real mathematical objects.
 
-**Collatz, finitely.** The Collatz process sends an odd number $x$ to $3x+1$, then strips out every factor of $2$ to land on the next odd number, and asks whether you always eventually reach $1$. "Modular reasoning" means watching a number's behavior through its residues $x \bmod 2^k$. The "convolutional form" is the closed-form bookkeeping of a whole trajectory — a sum of powers of $3$ folded against the signal of how many $2$'s get divided out at each step. That signal is a *carry* signal, the same **species** of object (powers of a base, convolved against a 2-adic / carry signal) that shows up later in the π base-16 work. Same kind of animal — not yet the same theorem. We keep that seam.
+**Collatz, finitely.** The Collatz process sends an odd number $`x`$ to $`3x+1`$, then strips out every factor of $`2`$ to land on the next odd number, and asks whether you always eventually reach $`1`$. "Modular reasoning" means watching a number's behavior through its residues $`x \bmod 2^k`$. The "convolutional form" is the closed-form bookkeeping of a whole trajectory — a sum of powers of $`3`$ folded against the signal of how many $`2`$'s get divided out at each step. That signal is a *carry* signal, the same **species** of object (powers of a base, convolved against a 2-adic / carry signal) that shows up later in the π base-16 work. Same kind of animal — not yet the same theorem. We keep that seam.
 
 **RH, finitely.** The Riemann zeta function starts life as
 
@@ -46,7 +46,7 @@ $$
 \zeta(s)  =  \sum_{n=1}^{\infty} \frac{1}{n^{s}},
 $$
 
-a sum that only converges when $\mathrm{Re}(s) > 1$. For $\mathrm{Re}(s) \le 1$ the series diverges — and yet analytic continuation extends $\zeta(s)$ to a single well-defined function on the whole plane, with just one puncture (a simple pole at $s = 1$). That is exactly the tension the author felt: the written-down object blows up, but a coherent finite reading exists. The "line others miss" is, literally, $\mathrm{Re}(s) = \tfrac12$ — and, figuratively, the argument that would pin the zeros to it.
+a sum that only converges when $`\mathrm{Re}(s) > 1`$. For $`\mathrm{Re}(s) \le 1`$ the series diverges — and yet analytic continuation extends $`\zeta(s)`$ to a single well-defined function on the whole plane, with just one puncture (a simple pole at $`s = 1`$). That is exactly the tension the author felt: the written-down object blows up, but a coherent finite reading exists. The "line others miss" is, literally, $`\mathrm{Re}(s) = \tfrac12`$ — and, figuratively, the argument that would pin the zeros to it.
 
 ### The precise statement and its status
 
@@ -82,7 +82,7 @@ $$
 \underbrace{\sqrt{\text{RH}}}_{\text{π-normality}}   <   \underbrace{\text{RH}}_{\text{RH}}   <   \underbrace{\text{RH}^{2}}_{\text{Collatz}}.
 $$
 
-Read it as a ladder where each rung *squares* the hardness of the one below. The exponents $\tfrac12, 1, 2$ are a **feeling about relative difficulty**, not measured quantities — the author is reporting a sense of scale, not a theorem about complexity classes. What the picture buys you is a *priority*: forge at the bottom. And that priority is where the repository's real, active frontier sits — the π program. The felt ordering and the actual research focus agree, which is a consistency check, not a proof.
+Read it as a ladder where each rung *squares* the hardness of the one below. The exponents $`\tfrac12, 1, 2`$ are a **feeling about relative difficulty**, not measured quantities — the author is reporting a sense of scale, not a theorem about complexity classes. What the picture buys you is a *priority*: forge at the bottom. And that priority is where the repository's real, active frontier sits — the π program. The felt ordering and the actual research focus agree, which is a consistency check, not a proof.
 
 ### The precise statement and its status
 
@@ -98,7 +98,7 @@ Read it as a ladder where each rung *squares* the hardness of the one below. The
 
 This is the oldest touch of the elephant — the teenage-with-only-algebra result — and unlike the framings above, it is a genuine *check*, not a vibe. The author offered it from memory and explicitly asked for it to be double-checked. It was. It is correct.
 
-Here is the idea without symbols. Take an odd number and run the Collatz process. Each "odd step" multiplies by $3$, adds $1$, and then divides out however many $2$'s it can. If you refuse to approximate and just honestly unroll the entire trajectory — tracking every multiply-by-$3$ and every division-by-$2$ — the whole journey collapses into one exact equation. On the left, where you *land* (a power of two times the final odd number). On the right, where you *started*, plus a tidy sum that folds the powers of $3$ against the record of all those divisions.
+Here is the idea without symbols. Take an odd number and run the Collatz process. Each "odd step" multiplies by $`3`$, adds $`1`$, and then divides out however many $`2`$'s it can. If you refuse to approximate and just honestly unroll the entire trajectory — tracking every multiply-by-$`3`$ and every division-by-$`2`$ — the whole journey collapses into one exact equation. On the left, where you *land* (a power of two times the final odd number). On the right, where you *started*, plus a tidy sum that folds the powers of $`3`$ against the record of all those divisions.
 
 The author's verbatim statement of it:
 
@@ -106,11 +106,11 @@ The author's verbatim statement of it:
 
 ### The bridge
 
-Write $x$ for the starting odd number and $y$ for the odd number you eventually land on (Collatz says $y$ should be able to reach $1$). Let:
+Write $`x`$ for the starting odd number and $`y`$ for the odd number you eventually land on (Collatz says $`y`$ should be able to reach $`1`$). Let:
 
-- $n = (\text{number of odd-steps}) - 1$,
-- $f(k)$ = the *cumulative* number of divisions-by-two completed through step $(k+1)$ — one-indexed, with the trajectory's starting valuation taken as $0$,
-- $2^{m}$ = the total power of two divided out across the whole run.
+- $`n = (\text{number of odd-steps}) - 1`$,
+- $`f(k)`$ = the *cumulative* number of divisions-by-two completed through step $`(k+1)`$ — one-indexed, with the trajectory's starting valuation taken as $`0`$,
+- $`2^{m}`$ = the total power of two divided out across the whole run.
 
 Then the trajectory satisfies exactly:
 
@@ -120,48 +120,48 @@ $$
 
 Every symbol ties back to the picture:
 
-- $x\cdot 3^{ n+1}$ — where you *started*, carried through all the multiply-by-three steps.
-- $\sum_{k=0}^{n-1} 3^{ n-1-k} 2^{ f(k)}$ — the **convolution** the author named: the geometric run of powers of $3$ (the $3^{ n-1-k}$) folded against the $2$-adic *signal* $2^{ f(k)}$ (the record of carries/divisions). This is the "conv(powers of 3, collatz signal)."
-- The standalone $+ 3^{ n}$ — this is the convolution's opening term, pulled out and written in the open. It belongs at the very start of the sum once you reindex it to include the initial step (whose $2$-adic valuation is $0$), and it equals $3^{ n}$ precisely because that starting valuation is $0$, so $2^{0}=1$. Keeping it visible is the honest output of unrolling the raw algebra and tracking every term; absorb it back into the sum and you get the equivalent "clean" form. The author's bookkeeping keeps the initial condition in plain sight.
-- $y\cdot 2^{m}$ — where you *land*: a power of two times the final odd number.
+- $`x\cdot 3^{ n+1}`$ — where you *started*, carried through all the multiply-by-three steps.
+- $`\sum_{k=0}^{n-1} 3^{ n-1-k} 2^{ f(k)}`$ — the **convolution** the author named: the geometric run of powers of $`3`$ (the $`3^{ n-1-k}`$) folded against the $`2`$-adic *signal* $`2^{ f(k)}`$ (the record of carries/divisions). This is the "conv(powers of 3, collatz signal)."
+- The standalone $`+ 3^{ n}`$ — this is the convolution's opening term, pulled out and written in the open. It belongs at the very start of the sum once you reindex it to include the initial step (whose $`2`$-adic valuation is $`0`$), and it equals $`3^{ n}`$ precisely because that starting valuation is $`0`$, so $`2^{0}=1`$. Keeping it visible is the honest output of unrolling the raw algebra and tracking every term; absorb it back into the sum and you get the equivalent "clean" form. The author's bookkeeping keeps the initial condition in plain sight.
+- $`y\cdot 2^{m}`$ — where you *land*: a power of two times the final odd number.
 
 **Two receipts you can check by hand** (in the author's indexing):
 
-- $x = 3$: the run $3 \to 5 \to 1$ has $2$ odd-steps, so $n = 1$, with $f(0)=1$, $m=5$, $y=1$.
+- $`x = 3`$: the run $`3 \to 5 \to 1`$ has $`2`$ odd-steps, so $`n = 1`$, with $`f(0)=1`$, $`m=5`$, $`y=1`$.
 $$
 3\cdot 3^{2} + 3^{1} + \big(3^{0}\cdot 2^{1}\big)  =  27 + 3 + 2  =  32  =  2^{5}. \checkmark
 $$
 
-- $x = 7$: the run $7 \to 11 \to 17 \to 13 \to 5 \to 1$ has $5$ odd-steps, so $n = 4$, with $f=[1,2,4,7]$, $m=11$, $y=1$.
+- $`x = 7`$: the run $`7 \to 11 \to 17 \to 13 \to 5 \to 1`$ has $`5`$ odd-steps, so $`n = 4`$, with $`f=[1,2,4,7]`$, $`m=11`$, $`y=1`$.
 $$
 7\cdot 3^{5} + 3^{4} + \big(3^{3}2^{1} + 3^{2}2^{2} + 3^{1}2^{4} + 3^{0}2^{7}\big)  =  1701 + 81 + 266  =  2048  =  2^{11}. \checkmark
 $$
 
 ### The precise statement and its status
 
-**Status: CLASSICAL trajectory bookkeeping — an exact identity, verified. It is NOT progress toward the Collatz conjecture.** This is the crucial seam, and it is where the author's own instinct is sharpest. The final clause — "there exists $f(k)$ such that $y = 1$" — makes the problem sound like a search for lucky exponents. It is not, and that is the whole point.
+**Status: CLASSICAL trajectory bookkeeping — an exact identity, verified. It is NOT progress toward the Collatz conjecture.** This is the crucial seam, and it is where the author's own instinct is sharpest. The final clause — "there exists $`f(k)`$ such that $`y = 1`$" — makes the problem sound like a search for lucky exponents. It is not, and that is the whole point.
 
-The $f(k)$ are **not free parameters you get to choose.** Each increment in $f$ is *forced* by arithmetic: at the $k$-th odd number $n_k$ in the trajectory, the number of twos you divide out is
+The $`f(k)`$ are **not free parameters you get to choose.** Each increment in $`f`$ is *forced* by arithmetic: at the $`k`$-th odd number $`n_k`$ in the trajectory, the number of twos you divide out is
 
 $$
 v_2\big(3n_k + 1\big)  =  \text{the exact power of } 2 \text{ dividing } 3n_k+1,
 $$
 
-and $n_k$ itself is determined by everything that came before. You don't pick the exponents; the number does. That forced, nonlinear coupling between the valuations and the trajectory **is the entire elephant** — it is exactly why Collatz sits at the top of the ladder ("RH-squared"): the coupling is more violent than anything in the zeta story.
+and $`n_k`$ itself is determined by everything that came before. You don't pick the exponents; the number does. That forced, nonlinear coupling between the valuations and the trajectory **is the entire elephant** — it is exactly why Collatz sits at the top of the ladder ("RH-squared"): the coupling is more violent than anything in the zeta story.
 
-**Boundary.** Rewriting a trajectory as a closed-form identity does not constrain *which* trajectories reach $1$ — a restatement is not a proof step. The equation is true for every odd $x$ that halts, and says nothing about whether all of them do. Collatz remains **OPEN**. The valuations are the master, not the servant; the identity just writes the master's moves down honestly.
+**Boundary.** Rewriting a trajectory as a closed-form identity does not constrain *which* trajectories reach $`1`$ — a restatement is not a proof step. The equation is true for every odd $`x`$ that halts, and says nothing about whether all of them do. Collatz remains **OPEN**. The valuations are the master, not the servant; the identity just writes the master's moves down honestly.
 
 ---
 
 ## Where this sits in the guide
 
-The three touches on this page set up everything that follows. The RH tension (the divergent-but-meaningful series) is picked up and taken apart carefully in the RH pages; the "lowest rung" — why π-normality is the deliberate current focus, and exactly what its still-**unproven** gate says — is the subject of the π pages. For reference, that gate asks, with $e(x) := \exp(2\pi i x)$, whether
+The three touches on this page set up everything that follows. The RH tension (the divergent-but-meaningful series) is picked up and taken apart carefully in the RH pages; the "lowest rung" — why π-normality is the deliberate current focus, and exactly what its still-**unproven** gate says — is the subject of the π pages. For reference, that gate asks, with $`e(x) := \exp(2\pi i x)`$, whether
 
 $$
 \sum_{n \le N} e\big(h U_n\big) = o(N) \quad \text{for every } h \neq 0,
 $$
 
-and it is **OPEN** — nothing here, and nothing in the repository, has proved it. (A modulus-size bound such as $N - O(\log N)$, which normalizes to $1$, is *not* a cancellation result of this kind and must never be mistaken for one.)
+and it is **OPEN** — nothing here, and nothing in the repository, has proved it. (A modulus-size bound such as $`N - O(\log N)`$, which normalizes to $`1`$, is *not* a cancellation result of this kind and must never be mistaken for one.)
 
 - Back to [[Home]]
 - Next (the middle rung): [[The Top Hat and the Rabbit — RH|The-RH-Mountain-II-The-Top-Hat-and-the-Rabbit]]
