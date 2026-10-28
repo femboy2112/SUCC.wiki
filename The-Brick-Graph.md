@@ -10,7 +10,9 @@ difficulty is forced to re-manifest. **It relocates the open problem; it does no
 No brick claims or assumes $o(N)$, normality, or Weil positivity.
 
 **The gate (OPEN, never promoted).** π base-16 normality $\iff$ for all $h\neq 0$,
-$$S_N(h)=\sum_{n\le N} e(h\,U_n)=o(N),\qquad e(x):=e^{2\pi i x},$$
+$$
+S_N(h)=\sum_{n\le N} e(h\,U_n)=o(N),\qquad e(x):=e^{2\pi i x},
+$$
 with the explicit source carrier $U_0=0,\ U_{n+1}=16U_n+r(n+1)$,
 $r(x)=\tfrac{4}{8x-7}-\tfrac{2}{8x-4}-\tfrac{1}{8x-3}-\tfrac{1}{8x-2}$. This gate is
 **UNPROVEN**. A modulus bound such as $N-O(\log N)$ (which normalizes to $1$) is **not** an
@@ -140,8 +142,7 @@ equivalence **is** normality and is OPEN (Concept 14).
 
 The gluing law is the repo's own (PR #27, `FAREY:9`, `LOCAL_GLOBAL_YONEDA_GLUE_2026-10-12.md`):
 **local Čech/Yoneda bricks glue iff all overlap holonomy constraints vanish**; the exact finite
-model is Proposition MC-2, $\exists x:\delta x=t\iff [t]=0\in H^1(G;\mathbb F_2)\iff
-\bigoplus_{e\in\gamma}t_e=0$ on every closed walk (`SUCC_META_GENERATIVE_CHOICE_DESCENT.md:199-222`).
+model is Proposition MC-2, $\exists x:\delta x=t\iff [t]=0\in H^1(G;\mathbb F_2)\iff \bigoplus_{e\in\gamma}t_e=0$ on every closed walk (`SUCC_META_GENERATIVE_CHOICE_DESCENT.md:199-222`).
 
 ---
 

@@ -145,13 +145,13 @@ The "cheap positivity" comes from the **exponential-family normalizer**. For a p
 $$
 Z(\theta)\;=\;\sum_n a(n)\,e^{\,\theta\cdot v(n)},
 \qquad
-\nabla^2 \log Z \;=\; \operatorname{Cov}(v,v)\;\succeq\;0 .
+\nabla^2 \log Z \;=\; \mathrm{Cov}(v,v)\;\succeq\;0 .
 $$
 
-The Hessian of $\log Z$ is a **covariance matrix**, and covariance matrices are *automatically* positive semidefinite (the $\succeq 0$). That is where the free positivity comes from — it is a structural fact about $\log$-partition functions, true for *any* coefficients $a(n)$. In particular, feed in a counterfeit $a(n)$ (not the real arithmetic source) and you still get $\operatorname{Cov}(v,v)\succeq 0$. Hence:
+The Hessian of $\log Z$ is a **covariance matrix**, and covariance matrices are *automatically* positive semidefinite (the $\succeq 0$). That is where the free positivity comes from — it is a structural fact about $\log$-partition functions, true for *any* coefficients $a(n)$. In particular, feed in a counterfeit $a(n)$ (not the real arithmetic source) and you still get $\mathrm{Cov}(v,v)\succeq 0$. Hence:
 
 $$
-\underbrace{\operatorname{Cov}(v,v)\succeq 0}_{\text{positive, from } \log Z}
+\underbrace{\mathrm{Cov}(v,v)\succeq 0}_{\text{positive, from } \log Z}
 \quad\not\Longrightarrow\quad
 \underbrace{K_\Psi \succeq 0 \text{ for the completed Weil form}}_{\text{the RH-equivalent statement}} .
 $$
@@ -168,7 +168,7 @@ i.e. each vector keeps full length but the sequence drifts, in the weak sense, t
 
 ### The precise statement
 
-The normalizer identity $\nabla^2\log Z = \operatorname{Cov}(v,v)\succeq 0$, the explicit warning that **fake arithmetic sources also produce positive semantic covariances**, and the critical-half-density weak-convergence-to-$0$-at-unit-norm countermodel are all in [FOUNDATIONS §4](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md). The architecture boundary restates it: *"Identification with the completed arithmetic Weil distribution is a separate RH-hard equation"* ([ARCHITECTURE](https://github.com/femboy2112/SUCC/blob/main/docs/ARCHITECTURE.md)). **Status: the positivity-for-free facts are CLASSICAL; the identification with the Weil form is an independent MISSING theorem (UNVERIFIED — never silently asserted).**
+The normalizer identity $\nabla^2\log Z = \mathrm{Cov}(v,v)\succeq 0$, the explicit warning that **fake arithmetic sources also produce positive semantic covariances**, and the critical-half-density weak-convergence-to-$0$-at-unit-norm countermodel are all in [FOUNDATIONS §4](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md). The architecture boundary restates it: *"Identification with the completed arithmetic Weil distribution is a separate RH-hard equation"* ([ARCHITECTURE](https://github.com/femboy2112/SUCC/blob/main/docs/ARCHITECTURE.md)). **Status: the positivity-for-free facts are CLASSICAL; the identification with the Weil form is an independent MISSING theorem (UNVERIFIED — never silently asserted).**
 
 **Boundary.** This is codified as a rule the whole repository obeys: a positive physical, semantic, or Gram covariance does **not** equal and does **not** imply completed-Weil positivity. The [claim index](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_INDEX.md) even logs the *refuted shortcuts* by name — attempts to force positivity from self-duality together with Euler factors and poles are marked **REFUTED**, carrying explicit negative certificates (the $\zeta$ Weil distribution is negative on a suitable test bump, with a recorded strict bound), precisely because "it ought to be positive" is not a proof that it is.
 
@@ -188,7 +188,7 @@ $$
 \Psi_{\mathrm{prime},a}(t)\;=\;-\sum_{n\ge 2} b(n)\,\frac{\log n}{\sqrt n}\,\big(\lvert t\rvert-\log n\big)_+ ,
 $$
 
-where $(x)_+=\max(x,0)$ is the "ramp," active only once $\lvert t\rvert$ exceeds $\log n$. For genuine zeta, $a(n)\equiv 1$ forces $b(p^k)=1/k$ and $b(n)=0$ off prime powers, so $b(n)\log n = \Lambda(n)$ (the von Mangoldt weight): the interval encloses exactly the **prime part** of Suzuki's source-defined screw function. The module evaluates this in **exact `Fraction` interval arithmetic**: logarithms via a positive $\operatorname{atanh}$ series with a *proved* geometric remainder, inverse square roots via exact integer square-root bounds, the ramp enclosed without guessing which side is active.
+where $(x)_+=\max(x,0)$ is the "ramp," active only once $\lvert t\rvert$ exceeds $\log n$. For genuine zeta, $a(n)\equiv 1$ forces $b(p^k)=1/k$ and $b(n)=0$ off prime powers, so $b(n)\log n = \Lambda(n)$ (the von Mangoldt weight): the interval encloses exactly the **prime part** of Suzuki's source-defined screw function. The module evaluates this in **exact `Fraction` interval arithmetic**: logarithms via a positive $\mathrm{atanh}$ series with a *proved* geometric remainder, inverse square roots via exact integer square-root bounds, the ramp enclosed without guessing which side is active.
 
 The firewall discipline shows up as a *working control*, not a slogan. Swap in a counterfeit composite, $a(6)=2$ (the real source has $a(6)=1$). Then the new connected coefficient is $b(6)=a(6)-a(2)a(3)=1$, and on the first exposed window $\log 6 < t < \log 12$,
 

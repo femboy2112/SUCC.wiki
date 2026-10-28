@@ -14,7 +14,9 @@ The big idea in one breath: a finite observer cannot hold an infinite object in 
 
 **The bridge.** SUCC works with an explicit roster of carriers:
 
-$$\mathbb{N},\quad \mathbb{Z},\quad \mathbb{Q},\quad \mathbb{R},\quad \mathbb{C},\quad \widehat{\mathbb{Z}},\quad \mathbb{Q}_p,\quad \mathbb{A}_f,\quad \mathbb{A}_{\mathbb{Q}}$$
+$$
+\mathbb{N},\quad \mathbb{Z},\quad \mathbb{Q},\quad \mathbb{R},\quad \mathbb{C},\quad \widehat{\mathbb{Z}},\quad \mathbb{Q}_p,\quad \mathbb{A}_f,\quad \mathbb{A}_{\mathbb{Q}}
+$$
 
 Read left to right, each symbol is a place to stand. $\mathbb{N}$ is the counting numbers; $\mathbb{Z}$ the integers; $\mathbb{Q}$ the fractions; $\mathbb{R}$ the real line; $\mathbb{C}$ the complex plane. Then $\widehat{\mathbb{Z}}$ is the *profinite integers* (all compatible remainders at once), $\mathbb{Q}_p$ the *$p$-adic numbers* for a prime $p$, $\mathbb{A}_f$ the *finite adeles* (all the $\mathbb{Q}_p$ bundled together with a restriction), and $\mathbb{A}_{\mathbb{Q}}$ the *full adeles* (the finite ones together with $\mathbb{R}$). A carrier is never just the underlying set: it always comes wearing a structure — it is a **group, ring, field, topological space, or category** — and the only maps between carriers that count are the ones that respect that structure, the *structure-preserving morphisms*.
 
@@ -69,11 +71,15 @@ Notice how 3, 4, 5, 6 each use a different arrow ($\hookrightarrow$, $\twoheadri
 
 **The bridge.** Take the cleanest example from the atlas. Start from the free one-object category on one looping arrow, call it $B(\mathbb{N})$, whose arrows are just "apply the loop $k$ times" for $k \in \mathbb{N}$. Group-complete it — formally invert the loop $s$ — and you land on $B(\mathbb{Z})$:
 
-$$\mathrm{Gr}\big(B(\mathbb{N})\big) \;\cong\; B(\mathbb{Z}).$$
+$$
+\mathrm{Gr}\big(B(\mathbb{N})\big) \;\cong\; B(\mathbb{Z}).
+$$
 
 That $\cong$ is a true isomorphism — **of the group completion**. But the source inclusion is only a **proper embedding**,
 
-$$\mathbb{N} \hookrightarrow \mathbb{Z},$$
+$$
+\mathbb{N} \hookrightarrow \mathbb{Z},
+$$
 
 and as plain categories $B(\mathbb{N}) \not\simeq B(\mathbb{Z})$: the monoid $\mathbb{N}$ is *not* the group $\mathbb{Z}$ (you cannot subtract in $\mathbb{N}$). The completed objects coincide; the originals do not. Nothing was lost in the embedding itself ($\mathbb{N}$ is cancellative, so $\mathbb{N}\hookrightarrow\mathbb{Z}$ is injective) — and still the upstream carriers are different worlds.
 
@@ -87,7 +93,9 @@ and as plain categories $B(\mathbb{N}) \not\simeq B(\mathbb{Z})$: the monoid $\m
 
 **The bridge.** A *carrier reconstruction certificate* is one atlas row. Its fields are:
 
-$$\big(\underbrace{\text{source}}_{\text{where you stand}},\; \underbrace{\text{construction}}_{\text{the move}},\; \underbrace{\text{target}}_{\text{far shore}},\; \underbrace{\text{comparison map}}_{\text{the dock}},\; \underbrace{\text{strength}}_{\text{how good}},\; \underbrace{\text{preserved}}_{\text{arrived intact}},\; \underbrace{\text{lost}}_{\text{left behind}},\; \underbrace{\text{status}}_{\text{epistemic label}},\; \underbrace{\text{evidence}}_{\text{code/proof}}\big)$$
+$$
+\big(\underbrace{\text{source}}_{\text{where you stand}},\; \underbrace{\text{construction}}_{\text{the move}},\; \underbrace{\text{target}}_{\text{far shore}},\; \underbrace{\text{comparison map}}_{\text{the dock}},\; \underbrace{\text{strength}}_{\text{how good}},\; \underbrace{\text{preserved}}_{\text{arrived intact}},\; \underbrace{\text{lost}}_{\text{left behind}},\; \underbrace{\text{status}}_{\text{epistemic label}},\; \underbrace{\text{evidence}}_{\text{code/proof}}\big)
+$$
 
 The **strength** field is a fixed vocabulary, strongest to weakest:
 
@@ -113,15 +121,19 @@ Three real rows, read straight off the atlas (grounding the vocabulary):
 
 **The bridge.** On the adeles $\mathbb{A} = \mathbb{A}_{\mathbb{Q}}$, adelic Poisson summation reads
 
-$$\sum_{q\in\mathbb{Q}} f(q) \;=\; \sum_{q\in\mathbb{Q}} \widehat{f}(q), \qquad f \in \mathcal{S}(\mathbb{A}) = \mathcal{S}(\mathbb{R}) \otimes_{\mathrm{alg}} \mathcal{S}(\mathbb{A}_f),$$
+$$
+\sum_{q\in\mathbb{Q}} f(q) \;=\; \sum_{q\in\mathbb{Q}} \widehat{f}(q), \qquad f \in \mathcal{S}(\mathbb{A}) = \mathcal{S}(\mathbb{R}) \otimes_{\mathrm{alg}} \mathcal{S}(\mathbb{A}_f),
+$$
 
 where $\widehat{f}$ is the adelic Fourier transform. Feeding the canonical Tate test function — a Gaussian at the real place times $\prod_p \mathbf{1}_{\mathbb{Z}_p}$ — through the idelic Mellin integral reproduces the completed zeta integrand,
 
-$$Z_{\mathbb{R}}\!\left(e^{-\pi x^2}, s\right) = \pi^{-s/2}\,\Gamma(s/2) =: \Gamma_{\mathbb{R}}(s), \qquad \Gamma_{\mathbb{R}}(s)\,\zeta(s) \ \text{ for } \operatorname{Re}(s) > 1.$$
+$$
+Z_{\mathbb{R}}\!\left(e^{-\pi x^2}, s\right) = \pi^{-s/2}\,\Gamma(s/2) =: \Gamma_{\mathbb{R}}(s), \qquad \Gamma_{\mathbb{R}}(s)\,\zeta(s) \ \text{ for } \mathrm{Re}(s) > 1.
+$$
 
 Each symbol is a reading on a carrier: the left-hand Mellin integral is taken on the real place, $\mathbf{1}_{\mathbb{Z}_p}$ is the unit-ball indicator on $\mathbb{Q}_p$, and the product assembles the archimedean and finite places into one adelic statement.
 
-**The precise statement.** Adelic Poisson is **CLASSICAL / PAPER PROVED, CONDITIONAL** on classical real Poisson / LCA duality (two independent routes, with explicit seminorm tail bounds); it is **not** a derivation of real Poisson from SUCC axioms, and it executes **no** infinite numeric $\omega$-sum. The Mellin/Gamma identification is **CLASSICAL / PAPER PROVED** on $\operatorname{Re}(s)>1$, then classical continuation and functional equation are *imported*, not re-proved. The correctly normalized archimedean factor is exactly $\Gamma_{\mathbb{R}}(s)=\pi^{-s/2}\Gamma(s/2)$ — **not** $\Gamma(s)$ and **not** $\Gamma_{\mathbb{R}}(s)/2$ (**Status: CLASSICAL / EXACT**). Evidence: [`observational_succ/tate_schwartz_functor.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/tate_schwartz_functor.py), [`observational_succ/tate_idelic_zeta.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/tate_idelic_zeta.py). These docks reach the water's edge of the Riemann problem — and stop there, which is the firewall.
+**The precise statement.** Adelic Poisson is **CLASSICAL / PAPER PROVED, CONDITIONAL** on classical real Poisson / LCA duality (two independent routes, with explicit seminorm tail bounds); it is **not** a derivation of real Poisson from SUCC axioms, and it executes **no** infinite numeric $\omega$-sum. The Mellin/Gamma identification is **CLASSICAL / PAPER PROVED** on $\mathrm{Re}(s)>1$, then classical continuation and functional equation are *imported*, not re-proved. The correctly normalized archimedean factor is exactly $\Gamma_{\mathbb{R}}(s)=\pi^{-s/2}\Gamma(s/2)$ — **not** $\Gamma(s)$ and **not** $\Gamma_{\mathbb{R}}(s)/2$ (**Status: CLASSICAL / EXACT**). Evidence: [`observational_succ/tate_schwartz_functor.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/tate_schwartz_functor.py), [`observational_succ/tate_idelic_zeta.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/tate_idelic_zeta.py). These docks reach the water's edge of the Riemann problem — and stop there, which is the firewall.
 
 ---
 
@@ -131,11 +143,17 @@ Each symbol is a reading on a carrier: the left-hand Mellin integral is taken on
 
 **The bridge.** Draw a line through the dependency chain:
 
-$$\underbrace{B(\mathbb{N}) \to \mathbb{Z} \to \mathbb{Q} \to \mathbb{Q}(i) \to \mathbb{C}, \quad \{\mathbb{Z}/n\mathbb{Z}\} \to \widehat{\mathbb{Z}} \to \mathbb{A}_f \to \mathbb{A}_{\mathbb{Q}}, \quad \widehat{\mathbb{Z}}^{\vee} \cong \mathbb{Q}/\mathbb{Z}}_{\textbf{CLOSED — classical theorems, realized as exact finite source charts}}$$
+$$
+\underbrace{B(\mathbb{N}) \to \mathbb{Z} \to \mathbb{Q} \to \mathbb{Q}(i) \to \mathbb{C}, \quad \{\mathbb{Z}/n\mathbb{Z}\} \to \widehat{\mathbb{Z}} \to \mathbb{A}_f \to \mathbb{A}_{\mathbb{Q}}, \quad \widehat{\mathbb{Z}}^{\vee} \cong \mathbb{Q}/\mathbb{Z}}_{\textbf{CLOSED — classical theorems, realized as exact finite source charts}}
+$$
 
-$$\Big\downarrow \ \textbf{[FIREWALL]}$$
+$$
+\Big\downarrow \ \textbf{[FIREWALL]}
+$$
 
-$$\underbrace{\text{carrier} \Rightarrow \text{source-derived PSD Weil form} \Rightarrow \text{RH}}_{\textbf{OPEN}}$$
+$$
+\underbrace{\text{carrier} \Rightarrow \text{source-derived PSD Weil form} \Rightarrow \text{RH}}_{\textbf{OPEN}}
+$$
 
 Everything above the line is **CLOSED** and realized exactly. SUCC's four genuine additions, all living *above* the firewall, are: (i) the **typed certificate schema** — the manifest format itself; (ii) the **proof-access taxonomy** — classifying a target's reachability as a property of the triple (Source, Target, Tools), see [[Proof Access and Method|Proof-Access-and-Method]]; (iii) the **no-ghost gluing** — a discipline that forbids stitching local charts into a global claim that no honest observer could have reached; and (iv) **exact finite source charts with preserved counterexamples** — code that keeps its own refuting cases rather than quietly deleting them.
 
@@ -149,15 +167,21 @@ Everything above the line is **CLOSED** and realized exactly. SUCC's four genuin
 
 **The bridge.** Write the quantity the whole number-theoretic program ultimately cares about. For every fixed nonzero integer $h$, form the signed Weyl sum over the source orbit $U_n$,
 
-$$S_N(h) \;=\; \sum_{n \le N} e\big(h\,U_n\big), \qquad e(x) := \exp(2\pi i x),$$
+$$
+S_N(h) \;=\; \sum_{n \le N} e\big(h\,U_n\big), \qquad e(x) := \exp(2\pi i x),
+$$
 
 and the central **gate** is the cancellation statement
 
-$$S_N(h) \;=\; o(N) \qquad \text{for every fixed } h \ne 0.$$
+$$
+S_N(h) \;=\; o(N) \qquad \text{for every fixed } h \ne 0.
+$$
 
 This gate is **UNPROVEN**. It is *not* the same as the absolute-modulus bound that *has* been proved,
 
-$$|S_N(h)| \;\le\; N - O(\log N) \quad\Longrightarrow\quad \frac{|S_N(h)|}{N} \le 1 - O\!\left(\tfrac{\log N}{N}\right) \to 1,$$
+$$
+|S_N(h)| \;\le\; N - O(\log N) \quad\Longrightarrow\quad \frac{|S_N(h)|}{N} \le 1 - O\!\left(\tfrac{\log N}{N}\right) \to 1,
+$$
 
 which normalizes to $1$, not to $0$. A bound that says "no bigger than almost-everything" is an **absolute-modulus bound** and gives you **no cancellation**; only $o(N)$ is cancellation. On the Weil side, the parallel refusal is sharp: the completed $\zeta$ Weil distribution is *negative* on an explicit test bump, with an exact certificate $W < -\tfrac{19}{75}$ (claim CTW-12, **REFUTED** as a positivity shortcut), and self-duality plus Euler factors plus normalized poles provably do **not** force positivity (CTW-13, **REFUTED**).
 

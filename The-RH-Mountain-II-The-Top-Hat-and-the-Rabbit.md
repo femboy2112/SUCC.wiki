@@ -24,17 +24,23 @@ Yes and no — and the "no" is the dangerous half. The word "spectrum" is doing 
 
 Start from the two faces of zeta:
 
-$$\zeta(s)=\sum_{n\ge 1} n^{-s}=\prod_{p}\frac{1}{1-p^{-s}}.$$
+$$
+\zeta(s)=\sum_{n\ge 1} n^{-s}=\prod_{p}\frac{1}{1-p^{-s}}.
+$$
 
-**Meaning A — "spectrum" as in *Spec*, the points of the object.** In the sense Grothendieck and Tate made precise, the "spectrum" of the integers, $\operatorname{Spec}(\mathbb{Z})$, is literally its set of *points* — one point per prime $p$ (the finite places). The adelic object assembles all of these at once and adjoins one more: the Archimedean place $\infty$ (our Gamma factor from Mountain I). So "the primes are the spectrum of the adelic object" — meaning *the primes are its points, its places* — is simply **true**, and it is the backbone of Tate's thesis (1950). This is the author's own Mountain I picture restated: the $p$-adic places where $-1$ gets locked in, plus the Archimedean place where the rotations live. The author is completely right. This wall exists.
+**Meaning A — "spectrum" as in *Spec*, the points of the object.** In the sense Grothendieck and Tate made precise, the "spectrum" of the integers, $\mathrm{Spec}(\mathbb{Z})$, is literally its set of *points* — one point per prime $p$ (the finite places). The adelic object assembles all of these at once and adjoins one more: the Archimedean place $\infty$ (our Gamma factor from Mountain I). So "the primes are the spectrum of the adelic object" — meaning *the primes are its points, its places* — is simply **true**, and it is the backbone of Tate's thesis (1950). This is the author's own Mountain I picture restated: the $p$-adic places where $-1$ gets locked in, plus the Archimedean place where the rotations live. The author is completely right. This wall exists.
 
 **Meaning B — "spectrum" as in the *eigenvalues of an operator*, with the zeros as those eigenvalues.** Now write a nontrivial zero as
 
-$$\rho=\tfrac12+i\gamma.$$
+$$
+\rho=\tfrac12+i\gamma.
+$$
 
 The dream — call it Hilbert–Pólya — is that there is a single **self-adjoint operator** $H$ whose eigenvalues are exactly the heights $\gamma$. If such an $H$ existed, self-adjointness would force every $\gamma$ to be *real*, which forces every zero onto the line $\mathrm{Re}(s)=\tfrac12$, which is RH. Alain Connes (1998–99) turned this dream into something concrete on the "adele class space," and proved a clean equivalence:
 
-$$\textbf{RH}\iff \textbf{a positivity} \quad(\text{Weil's explicit-formula criterion, as a trace positivity}).$$
+$$
+\textbf{RH}\iff \textbf{a positivity} \quad(\text{Weil's explicit-formula criterion, as a trace positivity}).
+$$
 
 ### What's actually true (and what isn't)
 
@@ -59,21 +65,29 @@ This is a wonderful exercise, and it is a firewall in disguise. The word "spectr
 
 **Description A — a single real wave crossing zero on a mirror.** The functional equation makes $s$ and $1-s$ interchangeable:
 
-$$\xi(s)=\xi(1-s).$$
+$$
+\xi(s)=\xi(1-s).
+$$
 
 The line $\mathrm{Re}(s)=\tfrac12$ is the *mirror* of this symmetry — the locus exactly halfway between every $s$ and its partner $1-s$. Now stand on that mirror, $s=\tfrac12+it$. There the complex conjugate and the functional-equation partner are the *same point*, because $\bar s = \tfrac12-it = 1-s$. So
 
-$$\xi(\bar s)=\xi(1-s)=\xi(s),$$
+$$
+\xi(\bar s)=\xi(1-s)=\xi(s),
+$$
 
 and since $\xi$ is real on the real axis (Schwarz reflection gives $\xi(\bar s)=\overline{\xi(s)}$), the two facts collide into $\overline{\xi(s)}=\xi(s)$ — meaning $\xi(\tfrac12+it)$ is a **real number**. On the mirror, the whole complex object collapses to one real, oscillating wave:
 
-$$Z(t)=\xi\!\left(\tfrac12+it\right)\in\mathbb{R}.$$
+$$
+Z(t)=\xi\!\left(\tfrac12+it\right)\in\mathbb{R}.
+$$
 
 The zeros *on the line* are just the places where this real wave crosses zero — its **sign changes**. No operator. No eigenvalue. A real function wiggling through the axis. (This is the author's Mountain I picture paying off: the functional equation is "rotate against itself," the critical line is where it folds exactly onto itself, and $Z(t)\in\mathbb{R}$ is "the collapse back to a readable value.")
 
 **Description B — the frequencies that correct the prime count.** The Riemann–von Mangoldt explicit formula writes the running count of prime powers as a smooth main term plus a sum over the zeros $\rho$:
 
-$$\psi(x)=x-\sum_{\rho}\frac{x^{\rho}}{\rho}-\log(2\pi)-\tfrac12\log\!\left(1-x^{-2}\right).$$
+$$
+\psi(x)=x-\sum_{\rho}\frac{x^{\rho}}{\rho}-\log(2\pi)-\tfrac12\log\!\left(1-x^{-2}\right).
+$$
 
 Write $\rho=\beta+i\gamma$. Then each term carries $x^{\rho}=x^{\beta}\,e^{\,i\gamma\log x}$ — an oscillation of **frequency** $\gamma$ and **amplitude** $x^{\beta}$. So the zeros are the *overtones* of the prime count: the pure tones whose sum bends the smooth curve $x$ into the real, jagged staircase of the primes. This is the "music of the primes" in the literal Fourier sense — not the spectrum of an operator, the frequency content of a fluctuation.
 
@@ -108,7 +122,9 @@ Two columns. One is free. One is unpaid.
 
 **Unpaid (a mechanism that forces the spectrum to be *real* — this is the rabbit):** either
 
-$$\exists\,H=H^{*}\ \text{self-adjoint with eigenvalues }\{\gamma\}\quad(\text{Hilbert–Pólya}),\qquad\text{or}\qquad \text{completed Weil/Connes positivity}.$$
+$$
+\exists\,H=H^{*}\ \text{self-adjoint with eigenvalues }\{\gamma\}\quad(\text{Hilbert–Pólya}),\qquad\text{or}\qquad \text{completed Weil/Connes positivity}.
+$$
 
 Self-adjoint would *force* $\gamma\in\mathbb{R}$; positivity would *force* the explicit-formula quadratic form to be nonnegative. Either one closes RH. Neither has been produced over the rationals.
 
@@ -116,17 +132,19 @@ Self-adjoint would *force* $\gamma\in\mathbb{R}$; positivity would *force* the e
 
 There is exactly one world where the magician really does pull a rabbit out of the hat — and it is the deepest reason to take the whole spectral instinct seriously. For a curve $C$ over a finite field $\mathbb{F}_q$, the analogue of RH is a **theorem** (Weil, 1940s; Deligne, 1974). Its zeta function is a ratio of polynomials,
 
-$$Z(C,T)=\frac{P(T)}{(1-T)(1-qT)},\qquad P(T)=\prod_{i=1}^{2g}\left(1-\alpha_i T\right),$$
+$$
+Z(C,T)=\frac{P(T)}{(1-T)(1-qT)},\qquad P(T)=\prod_{i=1}^{2g}\left(1-\alpha_i T\right),
+$$
 
 and the $\alpha_i$ are a **genuine spectrum**: the eigenvalues of the Frobenius operator acting on $\ell$-adic étale cohomology $H^1_{\text{ét}}(C)$. The Riemann Hypothesis here is the statement $|\alpha_i|=q^{1/2}$, and it is proved **precisely because the rabbit is real** — a true operator (Frobenius), forced onto that circle by a true positivity (the Hodge index theorem / intersection theory on the surface $C\times C$; Poincaré duality).
 
-So the author's top-hat instinct is not a mistake — it is **the theorem's own shape**: wherever RH is actually proven, it is proven by the zeros being a real spectrum of a real operator pinned by a real positivity. The costume is honest. The trouble over the ordinary integers, $\operatorname{Spec}(\mathbb{Z})$, is that **there is no Frobenius and no base geometry** to host the operator. The hat is present; the rabbit is absent.
+So the author's top-hat instinct is not a mistake — it is **the theorem's own shape**: wherever RH is actually proven, it is proven by the zeros being a real spectrum of a real operator pinned by a real positivity. The costume is honest. The trouble over the ordinary integers, $\mathrm{Spec}(\mathbb{Z})$, is that **there is no Frobenius and no base geometry** to host the operator. The hat is present; the rabbit is absent.
 
 ### What's actually true (and what isn't)
 
 - **Descriptive spectrality: ESTABLISHED and free.** The zeros look and behave spectral from every direction.
 - **A mechanism forcing them real: UNPAID.** The self-adjoint operator (Hilbert–Pólya) and the completed positivity (Weil/Connes) are both **OPEN**. Producing either *is* proving RH.
-- **Function-field RH: PROVEN** (Weil/Deligne). **Number-field RH: OPEN.** The analogy between the two worlds has **not transferred** — the missing ingredient is the geometry over $\operatorname{Spec}(\mathbb{Z})$. Deninger's conjectural cohomology, the "field with one element" $\mathbb{F}_1$ dream, and Connes' adele-class-space program all try to build that missing geometry. **None has succeeded.**
+- **Function-field RH: PROVEN** (Weil/Deligne). **Number-field RH: OPEN.** The analogy between the two worlds has **not transferred** — the missing ingredient is the geometry over $\mathrm{Spec}(\mathbb{Z})$. Deninger's conjectural cohomology, the "field with one element" $\mathbb{F}_1$ dream, and Connes' adele-class-space program all try to build that missing geometry. **None has succeeded.**
 
 **Boundary.** "Spectrum wearing a top hat" is, almost word for word, the repository's firewall stated as poetry: a positive physical / semantic / Gram / spectral look reproduces cheaply, but it is **not** completed Weil positivity. The author independently restated the exact discipline this project is built to enforce (see [docs/FOUNDATIONS.md](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) and [docs/METHOD.md](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md)). **RH: OPEN (RH proved: NO). No zero positions are used as inputs.**
 
@@ -134,7 +152,7 @@ So the author's top-hat instinct is not a mistake — it is **the theorem's own 
 
 ## Why this is the opposite of crankery
 
-Notice what just happened. We did not find a clever new way to prove RH. We found the *exact location of the hole* — and gave it a name you can't un-see. The spectrum is free; the operator-or-positivity that would force it real is the thing nobody has built; that one gap is the whole hypothesis. Knowing precisely which impossible object is missing — operator, positivity, or the geometry under $\operatorname{Spec}(\mathbb{Z})$ — is the opposite of thinking RH is one clever step away. It is why the author, seeing the gap in full, chooses to go forge equipment on a smaller, more honest peak first.
+Notice what just happened. We did not find a clever new way to prove RH. We found the *exact location of the hole* — and gave it a name you can't un-see. The spectrum is free; the operator-or-positivity that would force it real is the thing nobody has built; that one gap is the whole hypothesis. Knowing precisely which impossible object is missing — operator, positivity, or the geometry under $\mathrm{Spec}(\mathbb{Z})$ — is the opposite of thinking RH is one clever step away. It is why the author, seeing the gap in full, chooses to go forge equipment on a smaller, more honest peak first.
 
 That peak is π-normality — a mountain with a carrier you can actually hold. Where RH's "carrier" is the primes (the thing no one controls), π base-16 has an explicit, finite recurrence you can write down and poke. The cancellation you would need there and the cancellation RH needs rhyme, which is why it is the place to build the gear. That climb, and its own loud open status, is the subject of [[The Lower Peak — Why π Normality First|Why-Pi-The-Forge]].
 
