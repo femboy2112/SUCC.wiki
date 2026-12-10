@@ -10,6 +10,13 @@
 - [[5 · The Strategy — Yoneda Bricks|The-Strategy-Yoneda-Bricks]]
 - [[6 · The Brick Graph|The-Brick-Graph]]
 
+**The Principia Magna frontier** *(2026-12)*
+- [[What We Have & Have Not Proved|What-We-Have-and-Have-Not-Proved]] ⭐
+- [[Observational General Relativity|Observational-General-Relativity]]
+- [[The Gamma Operator & ER=EPR|The-Gamma-Operator-and-ER-EPR]]
+- [[The Talisman & the Epistemic Loop|The-Talisman-and-the-Epistemic-Loop]]
+- [[Diagrammatic Mathematics & Gedanken|Diagrammatic-Mathematics-and-Gedanken]]
+
 **Reference library**
 - [[What Is SUCC?|What-Is-SUCC]]
 - [[The Finite Observer|The-Finite-Observer]]

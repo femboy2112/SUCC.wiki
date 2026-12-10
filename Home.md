@@ -29,6 +29,21 @@ This is the spine of the whole framework, told as the path the author actually w
 
 ---
 
+## The Principia Magna frontier (2026-12)
+
+The project's research frontier now reaches past π-normality and RH into a wider
+program — observational relativity, the Gamma operator, ER=EPR, the epistemic
+loop, and diagrammatic mathematics. These pages explain that frontier in the same
+honest three-layer style. **Start with the scoreboard:**
+
+- **[[What We Have — and Have Not — Proved|What-We-Have-and-Have-Not-Proved]]** ⭐ — the honest status of *everything*: what is proved, what is only tested, and what is still an open mountain.
+- [[Observational General Relativity|Observational-General-Relativity]] — why a theory of observers grows a (classical) geometry; exact Einstein–matter solutions and a native Einstein–Rosen bridge.
+- [[The Gamma Operator and ER=EPR|The-Gamma-Operator-and-ER-EPR]] — the real successor/multiplier/factorial algebra, its mirror symmetry, and exactly where the ER=EPR analogy stops being proved.
+- [[The Talisman and the Epistemic Loop|The-Talisman-and-the-Epistemic-Loop]] — the newest π-normality moonshot: what survives an infinite observer loop, and why "it never nulls out" does not (yet) force normality.
+- [[Diagrammatic Mathematics and Gedanken|Diagrammatic-Mathematics-and-Gedanken]] — drawing the mathematics rigorously; three calculi kept apart; and why "Gedanken" is a future name, not a repository.
+
+---
+
 ## Reference library (deeper, topic by topic)
 
 The earlier topic-by-topic pages. They cover the same machinery more formally.
