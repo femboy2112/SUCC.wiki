@@ -1,57 +1,39 @@
-# Observational SUCC — the human-readable guide
+# Observational SUCC
 
-> *Status, kept honest on every page: **π base-16 and base-3 normality are OPEN**; the central cancellation gate is **UNPROVEN**; the **Riemann Hypothesis is OPEN — RH proved: NO.** Nothing here promotes any of those. This wiki explains the ideas and the program; it never claims a result the repository has not earned.*
+> *Status, kept honest on every page: **π base-16 (and base-3) normality is OPEN**; the central cancellation gate $`\sum_n e(h\,U_n)=o(N)`$ is **UNPROVEN**; the **Riemann Hypothesis is OPEN — RH proved: NO.** General physical **ER=EPR** and **quantum gravity** are **not claimed**. Nothing on this wiki promotes any result the repository has not earned.*
 
 ---
 
 ## What this is, in one breath
 
-**Observational SUCC** is a freestanding mathematical theory of **how a finite, embodied observer builds and justifies mathematical knowledge from lawful interactions with a *source*.** Two famous problems — **base-16 normality of $`\pi`$** (the working moonshot) and the **Riemann Hypothesis** — appear only as **downstream applications**, walled off from the core and both still open.
+**Observational SUCC** is a freestanding mathematical theory of **how a finite, embodied observer builds and justifies mathematical knowledge from lawful interactions with a *source*.** It is developed as mathematics in its own right. Two famous problems — **base-16 normality of $`\pi`$** (the working moonshot) and the **Riemann Hypothesis** — appear only as **downstream applications**, walled off from the core, and both remain open.
 
-This guide is built from the maintainer's **own words** — the actual intuitions, in order, that drive the project — with one rule enforced everywhere: the line between *a picture in the author's head* and *a thing that has been proved* stays bright. As the author puts it, *"I'm using math to describe the vibes I'm getting from staring at the actual math."* So every idea comes in **three layers**:
+Every idea on this wiki is presented in three layers kept strictly apart: the **plain-language picture**, the **bridge** to the actual mathematics, and the **precise statement** with an **honest status label** (CLASSICAL · PROVED-LOCAL · CONDITIONAL · TESTED · CONJECTURED · OPEN · REFUTED) and its boundary — what it does *not* establish. No amount of exposition strengthens a theorem beyond its proof.
 
-1. **In plain terms** — the picture.
-2. **The bridge** — the actual math, each symbol tied back to the picture.
-3. **The precise statement** — the rigorous version with an **honest status label** (CLASSICAL · PROVED · TESTED · OPEN · …) and its boundary: what it does *not* establish.
+This hub reflects the repository state **Main XXVIII (main `40a20286`)**.
 
 ---
 
-## The Journey (start here — the author's own path)
+## The eight entrances
 
-This is the spine of the whole framework, told as the path the author actually walked, from a teenager with self-taught algebra to a precise categorical attack plan. Read it in order.
+The wiki is organized around eight entrances. Each links its own landing page, which in turn leads to the detailed articles.
 
-1. **[[The Blind Men and the Ladder|The-Blind-Men-and-the-Ladder]]** — the origin. Feeling the great unsolved problems from different sides; the difficulty ladder (π-normality < RH < Collatz) as nested *toolsets*; "to prove it from scratch, first construct the cosmos."
-2. **[[The RH Mountain I — The Path and the Places|The-RH-Mountain-I-The-Path-and-the-Places]]** — characterizing infinity by the *path* you take to it; $`s=-1`$ and $`-1/12`$; primes as phases; the $`p`$-adic $`-1`$; the Gamma function as the "infinite prime."
-3. **[[The RH Mountain II — The Top Hat and the Rabbit|The-RH-Mountain-II-The-Top-Hat-and-the-Rabbit]]** — Tate (done) vs. Connes (open); describing the zeros without the loaded word "spectrum"; why the zeros *look* spectral for free but the operator that would prove RH is the rabbit nobody has.
-4. **[[Why π — The Forge|Why-Pi-The-Forge]]** — the mountain you can't afford the gear for, so you forge it on a lower peak; the circle cut to a line and $`\Omega=\varphi^{-1}-\gamma`$; the choice-free (constructive) stance; and why *"set theory is the uncle"* — genericity can never catch one specific number.
-5. **[[The Strategy — Yoneda Bricks|The-Strategy-Yoneda-Bricks]]** — the language the author believes the proof must be written in (a thing is known by all its probes), and the plan: decompose the problem into a *graph of small verified theorems* instead of one monolith.
-6. **[[The Brick Graph|The-Brick-Graph]]** — the technical frontier: the concrete candidate bricks, how they would glue, and the single predicted obstruction where the 117-year wall is cornered. *(Denser; the research companion to page 5.)*
-
----
-
-## The Principia Magna frontier (2026-12)
-
-The project's research frontier now reaches past π-normality and RH into a wider
-program — observational relativity, the Gamma operator, ER=EPR, the epistemic
-loop, and diagrammatic mathematics. These pages explain that frontier in the same
-honest three-layer style. **Start with the scoreboard:**
-
-- **[[What We Have — and Have Not — Proved|What-We-Have-and-Have-Not-Proved]]** ⭐ — the honest status of *everything*: what is proved, what is only tested, and what is still an open mountain.
-- [[Observational General Relativity|Observational-General-Relativity]] — why a theory of observers grows a (classical) geometry; exact Einstein–matter solutions and a native Einstein–Rosen bridge.
-- [[The Gamma Operator and ER=EPR|The-Gamma-Operator-and-ER-EPR]] — the real successor/multiplier/factorial algebra, its mirror symmetry, and exactly where the ER=EPR analogy stops being proved.
-- [[The Talisman and the Epistemic Loop|The-Talisman-and-the-Epistemic-Loop]] — the newest π-normality moonshot: what survives an infinite observer loop, and why "it never nulls out" does not (yet) force normality.
-- [[Diagrammatic Mathematics and Gedanken|Diagrammatic-Mathematics-and-Gedanken]] — drawing the mathematics rigorously; three calculi kept apart; and why "Gedanken" is a future name, not a repository.
+| # | Entrance | What you find there |
+|---|---|---|
+| 1 | **[[Start-Here-What-Is-Observational-SUCC]]** | The orientation landing: the one-breath definition, the author's own Journey, and the first reading path. Begin here if you are new. |
+| 2 | **[[Encyclopedia-of-Observational-SUCC]]** | Concept-first articles organized by our own ontology and epistemology, plus an A–Z and by-domain index. |
+| 3 | **[[The-Complete-PRINCIPIA-Bookset]]** | The manuscript-first lineage: the volumes, their reading paths, and the origin-to-chapter crosswalk. |
+| 4 | **[[Mathematical-Foundations-and-Prerequisites]]** | The machinery the theory is built on: the finite observer, carriers and lawful transport, proof-access, and the genesis picture. |
+| 5 | **[[Current-Research-Frontiers]]** | Where the work is live: the π-normality program, the Riemann connection, and the open frontier articles. |
+| 6 | **[[Theorem-Status-and-Open-Problems]]** | The per-claim status table — what is proved, tested, conditional, or open — keyed to the claim ledger. |
+| 7 | **[[Glossary-and-Notation]]** | Every load-bearing term defined in three layers, with a dedicated symbol and notation table. |
+| 8 | **[[Historical-and-Technical-References]]** | How to find and verify any result: the discovery layer, the canonical record, provenance, and the Main XXVIII snapshot. |
 
 ---
 
-## Reference library (deeper, topic by topic)
+## The scoreboard (read this before trusting any claim)
 
-The earlier topic-by-topic pages. They cover the same machinery more formally.
-
-- [[What Is SUCC?|What-Is-SUCC]] · [[The Finite Observer|The-Finite-Observer]]
-- [[Carriers and Lawful Transport|Carriers-and-Lawful-Transport]] · [[Proof Access and the Method|Proof-Access-and-Method]]
-- [[The Pi-Normality Program|The-Pi-Normality-Program]] · [[The Genesis Intuition|The-Genesis-Intuition]] · [[The Riemann Connection|The-Riemann-Connection]]
-- [[Navigating the Research|Navigating-the-Research]] · [[Glossary|Glossary]]
+**[[What-SUCC-Has-and-Has-Not-Proved]]** ⭐ is the canonical status instrument for the whole project: what is proved, what is only tested, and what remains an open mountain. Every article's status labels are required to agree with it. If an article ever appears to say more, the scoreboard — and behind it the repository — wins.
 
 ---
 

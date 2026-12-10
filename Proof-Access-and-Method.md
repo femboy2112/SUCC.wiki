@@ -32,9 +32,9 @@ This matters because it keeps the project honest. When we cannot settle somethin
 
 The classification is written as a function of three arguments, not one:
 
-$$
+```math
 \text{FieldClass}(\text{Source},\ \text{Target},\ \text{Tools})
-$$
+```
 
 - $`\text{Source}`$ is the lawful thing generating the data — the rule the universe (or the number theory) is actually following.
 - $`\text{Target}`$ is the global interface you are asking for — the coordinate, the value, the yes/no you want out.
@@ -112,9 +112,9 @@ It would be dramatic to announce that the Riemann Hypothesis is unreachable, und
 
 The classical bridge the project *does* have is the Weil criterion as a **conditional**, not a resolved sign. Writing $`K_\Psi`$ for Suzuki's even screw kernel,
 
-$$
+```math
 K_\Psi(t,u)=\Psi(t)+\Psi(u)-\Psi(t-u),\qquad \partial_t\partial_u K_\Psi=\Psi''(t-u)=W_{\mathrm{Weil}}(t-u),
-$$
+```
 
 the completed kernel being positive semidefinite (PSD) for every finite family is *equivalent* to RH. That is an "if and only if," with the sign on one side **unproved**. The arrow we are missing is the one that would certify that positivity — and nothing in this repository supplies it.
 
@@ -133,7 +133,7 @@ the completed kernel being positive semidefinite (PSD) for every finite family i
 [field_limit_compactness.py](https://github.com/femboy2112/SUCC/blob/main/observational_succ/field_limit_compactness.py),
 and
 [source_field_inverse_limits.py](https://github.com/femboy2112/SUCC/blob/main/observational_succ/source_field_inverse_limits.py)).
-**Boundary — stated plainly: RH PROVED: NO.** No SUCC construction in this repository yields Weil positivity or an RH proof, and no nontrivial zero of $`\zeta`$ is used as a construction input. "Toolkit-relative dark" is explicitly **not** an impossibility theorem. See [[The Riemann Connection|The-Riemann-Connection]] for the full account of what is and is not bridged.
+**Boundary — stated plainly: RH PROVED: NO.** No SUCC construction in this repository yields Weil positivity or an RH proof, and no nontrivial zero of $`\zeta`$ is used as a construction input. "Toolkit-relative dark" is explicitly **not** an impossibility theorem. See [[The-Riemann-Connection]] for the full account of what is and is not bridged.
 
 ---
 
@@ -176,9 +176,9 @@ certifies "a declared finite model, not authentication of a physical instrument.
 
 **The bridge.** The real
 
-$$
+```math
 \Omega_4 = \sum_{e} 4^{-(e+1)}\cdot \mathbf{1}\big[\varphi_e(e) \downarrow\big]
-$$
+```
 
 is provably noncomputable, yet it has exact rational enclosures at every finite precision. Here $`\mathbf{1}[\varphi_e(e) \downarrow]`$ is $`1`$ exactly when the $`e`$-th program halts on its own index.
 
@@ -199,9 +199,9 @@ SUCC grows from physical and semantic intuition — hunches, analogies, "it feel
 
 The method is a three-stage loop applied to every proposal $`p`$ — a hypothesis, an analogy, a proposed arrow between pipeline levels, a candidate theorem:
 
-$$
+```math
 p  \xrightarrow{\ \text{Steelman}\ }  \hat p  \xrightarrow{\ \text{Crucible}\ }  \lbrace \text{receipt or named wall}\rbrace   \xrightarrow{\ \text{Verdict}\ }  \text{(label, scope)}.
-$$
+```
 
 Read $`\hat p`$ as "the honest strongest version of the idea," the Crucible as the adversarial test, and the output as a status label together with an explicit *boundary* — what the surviving claim does not buy.
 
@@ -222,9 +222,9 @@ Before you test an idea, rebuild it in the strongest form its author would still
 
 The discipline is captured by a single distinction:
 
-$$
+```math
 \text{steelman} = \text{faithful-strong},\qquad \text{steelman} \neq \text{maximal-strong}.
-$$
+```
 
 "Faithful-strong" is the strongest reading *consistent with what was actually said*; "maximal-strong" is the strongest reading *imaginable*, which usually belongs to no one. The steelman must record the explicit objects, domains, hypotheses, and quantifiers it commits $`\hat p`$ to.
 
@@ -246,15 +246,15 @@ The positivity firewall guards against the project's most seductive mistake. Man
 
 Here is exactly where the cheap positivity comes from, and exactly why it is not enough. For a positive semantic evidence distribution with exponential-family normalizer
 
-$$
+```math
 Z(\theta)=\sum_n a(n) e^{\theta\cdot v(n)},\qquad \nabla^2 \log Z = \mathrm{Cov}(v,v)\succeq 0,
-$$
+```
 
 the Hessian of $`\log Z`$ is a covariance, so it is automatically positive semidefinite ($`\succeq 0`$). A square-root encoding turns that covariance into a Hilbert-space metric — genuinely positive, genuinely free. The firewall is the refusal to identify this $`\succeq 0`$ with completed-Weil positivity:
 
-$$
+```math
 \underbrace{\mathrm{Cov}(v,v)\succeq 0}_{\text{cheap; fakes have it too}}   \not\Longrightarrow   \underbrace{W_{\mathrm{Weil}}\succeq 0}_{\text{the hard, RH-equivalent fact}}.
-$$
+```
 
 The missing step is a genuine *source-sensitive* theorem; it cannot be a reused positivity of covariance, because the counterfeit arithmetic sources satisfy the left side without satisfying the right.
 
@@ -276,15 +276,15 @@ This rule cuts both ways and that is the point: it protects good ideas from lazy
 
 A refutation is admissible only if it carries one of four receipt types:
 
-$$
+```math
 \text{receipt} \in \lbrace \ \text{concrete counterexample},\ \text{cited classical theorem},\ \text{ledger REFUTED entry},\ \text{typed contradiction}\ \rbrace .
-$$
+```
 
 If no element of that set can be produced, the output is not "REFUTED" but
 
-$$
+```math
 \text{verdict} = \texttt{UNVERIFIED} + (\text{the precise wall that blocked the test}).
-$$
+```
 
 ### The precise statement
 
@@ -308,9 +308,9 @@ The three verdicts, and the invariant that no test promotes:
 
 The promotion invariant:
 
-$$
+```math
 \text{status upgrade} \iff \text{independent proof},\qquad \text{numerical agreement} \not\Rightarrow \text{promotion}.
-$$
+```
 
 ### The precise statement — the ledger's labels
 
@@ -339,9 +339,9 @@ Here is the whole method in one real case, and it is the cleanest illustration o
 
 Steelman the guess as: pointwise $`\Psi(t)\ge 0`$ and $`\Psi''(t)\ge 0`$ everywhere should force the two-time Gram matrix to be positive definite. Now take the honest test function $`\Psi(t)=t^4`$ (nonnegative value, nonnegative second derivative everywhere) and build the two-time Gram at the sample points $`t=\pm 1`$:
 
-$$
+```math
 G=\begin{pmatrix}2 & -14\cr -14 & 2\end{pmatrix},\qquad \det G = (2)(2)-(-14)(-14)=4-196=-192\lt 0.
-$$
+```
 
 A negative determinant means $`G`$ is **indefinite** — it has a negative eigenvalue — so it is not positive definite. The pointwise-positive function produced a sign-indefinite correlation. (The converse also fails, which pins the lesson down: $`\Psi(t)=1-\cos t`$ gives a *positive* Hilbert Gram while its pointwise curvature $`\Psi''`$ *changes sign*.) The Suzuki kernel these Grams come from is $`K_\Psi(t,u)=\Psi(t)+\Psi(u)-\Psi(t-u)`$ with $`\partial_t\partial_u K_\Psi=\Psi''(t-u)=W_{\mathrm{Weil}}(t-u)`$, which is why this toy calculation is a faithful rehearsal of the real Weil-positivity question — and why cheap pointwise positivity cannot stand in for it.
 
@@ -363,15 +363,15 @@ One more worked boundary, because it is the single most common way an onlooker c
 
 Write $`e(x):=\exp(2\pi i x)`$ and let $`U_n`$ be the authentic source history. The gate for base-$`16`$ normality of $`\pi`$ is a *cancellation* statement — a little-$`o`$:
 
-$$
+```math
 \pi \text{ is base-16 normal} \iff S_N(h)=\sum_{n\le N} e\big(h U_n\big)=o(N)\quad\text{for every fixed integer } h\neq 0.
-$$
+```
 
 What is proved is only an **absolute-modulus** bound of the frontier form
 
-$$
+```math
 |S_N(h)| \le N - O(\log N)  \xrightarrow[\text{normalize by } N]{}  1,\qquad\text{which is } \neq o(N).
-$$
+```
 
 A separate proved estimate controls how closely the carrier sum tracks the true $`\pi`$ sum — a difference bounded by a constant, so $`O_h(1/N)`$ after normalizing — but that too "does not assert $`S_N(h)=o(N)`$." Reaching $`o(N)`$ would require, for a growing band of frequencies $`H_N`$, that $`H_N (1-c_N)^2\to 0`$; merely $`c_N\to 1`$ is provably insufficient.
 
@@ -380,7 +380,7 @@ A separate proved estimate controls how closely the carrier sum tracks the true 
 **OPEN, with the boundary stated in code.** The gate, the modulus frontier, and the warning all live in the signed-pushforward module
 [signed_pushforward.py](https://github.com/femboy2112/SUCC/blob/main/observational_succ/signed_pushforward.py),
 whose header reads "NO new general categorical theorem and makes NO progress on $`S_N(h)=\sum_n e(hU_n)=o(N)`$," with explicit flags `pi_normality_proved = False` and `occupancy_baseline_is_the_gate = False`. The absolute-modulus bound and the "does not assert $`S_N(h)=o(N)`$" caveat are recorded against the related claim supplements in
-[CLAIM_LEDGER.md](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_LEDGER.md). **Boundary — firewall:** $`\pi`$ base-16 normality is OPEN, $`\pi`$ base-3 normality is OPEN, and the signed gate $`S_N(h)=o(N)`$ is UNPROVEN. $`\pi`$ is *not* known to be normal, probably-normal, or nearly-normal in any base. A proved absolute bound is not the cancellation the gate requires. The full program is [[The Pi-Normality Program|The-Pi-Normality-Program]].
+[CLAIM_LEDGER.md](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_LEDGER.md). **Boundary — firewall:** $`\pi`$ base-16 normality is OPEN, $`\pi`$ base-3 normality is OPEN, and the signed gate $`S_N(h)=o(N)`$ is UNPROVEN. $`\pi`$ is *not* known to be normal, probably-normal, or nearly-normal in any base. A proved absolute bound is not the cancellation the gate requires. The full program is [[The-Pi-Normality-Program]].
 
 ---
 
@@ -390,7 +390,7 @@ Proof access tells you, before you spend a year on a problem, *which kind of unr
 
 ## Where to go next
 
-- [[What Is SUCC?|What-Is-SUCC]] — the one-page orientation to the whole framework.
-- [[The Finite Observer|The-Finite-Observer]] — who is doing the observing, and why "finite" is load-bearing.
-- [[The Pi-Normality Program|The-Pi-Normality-Program]] — the $`o(N)`$ gate and exactly what is and is not proved.
-- [[The Riemann Connection|The-Riemann-Connection]] — the Weil criterion, the positivity firewall, and why RH stays OPEN.
+- [[What-Is-SUCC]] — the one-page orientation to the whole framework.
+- [[The-Finite-Observer]] — who is doing the observing, and why "finite" is load-bearing.
+- [[The-Pi-Normality-Program]] — the $`o(N)`$ gate and exactly what is and is not proved.
+- [[The-Riemann-Connection]] — the Weil criterion, the positivity firewall, and why RH stays OPEN.

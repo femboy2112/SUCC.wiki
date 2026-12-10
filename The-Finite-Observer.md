@@ -24,9 +24,9 @@ So SUCC refuses to treat "the knower" as a free-floating logical oracle. It trea
 
 To keep the physics and the mathematics from being silently glued together, SUCC separates five distinct *levels* that the slogan above collapses into one. Writing them as a chain of levels an observer works across:
 
-$$
+```math
 \textsf{Physical carrier}  \longrightarrow  \textsf{Causal record}  \longrightarrow  \textsf{Semantic representation}  \longrightarrow  \textsf{Mathematical structure}  \longrightarrow  \textsf{Global report}
-$$
+```
 
 Each arrow is a *kind of translation*, and each level is a different type of thing:
 
@@ -58,31 +58,31 @@ Then the world ticks forward by one step. Crucially, when SUCC takes that step i
 
 Write a single finite recorded stage as a tuple:
 
-$$
+```math
 O_n = (\text{events through } n,  \text{source journal},  \text{field context},  \text{admissible probes}).
-$$
+```
 
 Read each slot back into the plain-terms picture: *events through $`n`$* is the log so far; *source journal* is the provenance (where each datum came from); *field context* is the mathematical setting in use; *admissible probes* is the current menu of legal measurements. The index $`n`$ is just "how many realized steps have happened."
 
 The successor arrow is then
 
-$$
+```math
 O_n \longrightarrow O_{n+1},
-$$
+```
 
 and the rule attached to it is the entire ethic: this arrow **appends a realized event, not an expected one**. Transforming the representation may be invertible or lossy — but erasing a merely *derived* residual is not the same as erasing the original observed fact.
 
 A small arithmetic example makes "realized versus already-explained" concrete. Give a source normalized coefficients with $`a(1)=1`$, and define its *causal Dirichlet logarithm* $`b = \log_* a`$ (recoverable by $`a = \exp_* b`$). At two independent primes $`p, q`$:
 
-$$
+```math
 b(pq) = a(pq) - a(p) a(q).
-$$
+```
 
 Here $`b(pq)`$ measures the *new* information in the composite observation $`pq`$ beyond what its prime pieces $`p`$ and $`q`$ already told you. Genuine zeta data have every $`a(n)=1`$, so
 
-$$
+```math
 b(6) = a(6) - a(2) a(3) = 1 - 1\cdot 1 = 0,
-$$
+```
 
 **even though $`a(6)=1`$ is perfectly real.** The composite $`6`$ carried no surprise — it was fully explained by the earlier prime channels, not invalidated. A deliberate counterfeit with $`a(6)=2`$ instead gives $`b(6) = 2 - 1 = 1`$: a genuine, nonzero residual that flags the source as something other than zeta.
 
@@ -106,15 +106,15 @@ The slogan is: **zero is typed.** It carries an index saying "zero with respect 
 
 Model the observer's current uncertainty as a set $`B`$ of positions it still considers possible, living inside the coordinate ring $`R`$ of a finite declared source. The relations that are *currently justified as zero* form the **vanishing ideal**
 
-$$
+```math
 I(B) = \lbrace   f \in R : f(s) = 0 \text{ for every } s \in B  \rbrace .
-$$
+```
 
 In words: $`f`$ counts as "zero here" exactly when it vanishes at *every* position the observer has not yet ruled out. Now watch what an observation does. If a realized observation shrinks the possibilities from $`B`$ down to a smaller set $`B' \subseteq B`$, then
 
-$$
+```math
 B' \subseteq B \quad\Longrightarrow\quad I(B) \subseteq I(B').
-$$
+```
 
 Read the arrow back into the picture: a *smaller* world of possibilities permits a *larger* set of justified zeros. Learning narrows $`B`$, which can only *add* present-tense identities — never silently delete the ones you already earned. (A lawful *move* to a different frame is the separate operation that can invalidate a purely *local* identity without erasing the fact that it once held where it was witnessed.)
 
@@ -140,15 +140,15 @@ Suppose your physical instrument produces an outcome in a finite alphabet, distr
 
 Measure "how tellable-apart are two laws $`p`$ and $`q`$" by total-variation distance
 
-$$
+```math
 \mathrm{TV}(p,q) = \tfrac12 \sum_i \lvert p_i - q_i \rvert.
-$$
+```
 
 Think of $`\mathrm{TV}`$ as the best chance any test has of distinguishing the two. The theorem is the clean inequality
 
-$$
+```math
 \mathrm{TV}(Cp, Cq)  \le  \mathrm{TV}(p,q).
-$$
+```
 
 Every symbol earns its place: $`C`$ is the meaning-making step, $`p`$ and $`q`$ are two rival realities, and the $`\le`$ says *the readout can shrink your discriminating power but never grow it*. The proof is one honest line — with $`\delta_i = p_i - q_i`$, positivity and row-normalization give $`2 \mathrm{TV}(Cp,Cq) = \sum_j \lvert \sum_i C_{ij}\delta_i \rvert \le \sum_{i,j} C_{ij}\lvert\delta_i\rvert = \sum_i \lvert\delta_i\rvert = 2 \mathrm{TV}(p,q)`$.
 
@@ -172,9 +172,9 @@ What happens "at the end" of an unending sequence of observations? SUCC is very 
 
 Lay the three operations side by side:
 
-$$
+```math
 O_0 \to O_1 \to \cdots, \qquad O_\omega = \mathrm{colim}_{n \lt  \omega} O_n, \qquad R_{\omega+1} = \mathsf{Report}(O_\omega).
-$$
+```
 
 The first expression is the familiar chain of *successor* steps — each arrow adds one observed finite fact (that is §2 again). The middle expression, $`O_\omega`$ as a **colimit**, glues all the mutually compatible finite records into one ideal object; the symbol $`\omega`$ is the first infinite ordinal, standing in for "all finite stages at once." The third, $`R_{\omega+1}`$, is a *new typed operation* — writing an invariant out of $`O_\omega`$ — and the subscript $`\omega+1`$ marks that it lives one level past the limit.
 
@@ -182,9 +182,9 @@ The warning lives in the symbols: $`\mathrm{colim}`$ is an **ideal** limit, not 
 
 There is a hard classical result that keeps the ladder honest. For an increasing chain of first-order theories $`T_n`$:
 
-$$
+```math
 \left(\bigcup_{n\lt \omega} T_n\right) \vdash_{\mathrm{finite}} \varphi \quad\Longleftrightarrow\quad \exists  n \lt  \omega :  T_n \vdash_{\mathrm{finite}} \varphi.
-$$
+```
 
 Read it plainly: *any finite proof from the whole infinite union already uses finitely many axioms, so it already lived at some single finite stage $`n`$.* The $`\Longleftrightarrow`$ is the punchline — **a formal limit manufactures no new finitary proofs.** Taking $`\omega`$ of your theories buys you nothing a finite stage did not already have.
 
@@ -232,29 +232,29 @@ Two concrete places where "it looks positive, so it must be proved" is explicitl
 
 **Positivity is cheap.** For a positive semantic evidence distribution, the exponential-family normalizer
 
-$$
+```math
 Z(\theta) = \sum_n a(n)  e^{\theta \cdot v(n)}, \qquad \nabla^2 \log Z = \mathrm{Cov}(v,v) \succeq 0,
-$$
+```
 
 has a positive-semidefinite covariance Hessian — a genuine Hilbert metric. But the symbol $`a(n)`$ can be a **fake arithmetic source**, and *it still produces this positivity*. So $`\succeq 0`$ here carries no information about whether a particular arithmetic Weil form is positive; that identification "requires its own source-sensitive theorem" and must never be asserted silently.
 
 **A bound is not cancellation.** The central downstream gate concerns the signed exponential sum. With $`e(x) := \exp(2\pi i x)`$ and the authenticated base-16 orbit phases $`U_n`$ (where $`U_0 = 0`$, $`U_{n+1} = 16U_n + r(n+1)`$), define for each fixed nonzero integer $`h`$:
 
-$$
+```math
 S_N(h) = \sum_{n \le N} e(h U_n).
-$$
+```
 
 By Weyl's criterion, base-16 normality of $`\pi`$ is **equivalent** to the cancellation statement
 
-$$
+```math
 S_N(h) = o(N) \quad\text{for every fixed } h \ne 0.
-$$
+```
 
 What *is* proved is only an absolute-modulus bound with a logarithmic saving,
 
-$$
+```math
 \lvert S_N(h) \rvert  \le  N - \tfrac{1}{14}\log_8 N + O_h(1),
-$$
+```
 
 a fixed per-block $`1/14`$ saving over roughly $`\log_8 N`$ blocks. Divide by $`N`$ and this normalizes to $`1`$, not $`0`$ — so **it is an absolute-modulus bound, and it does NOT give $`o(N)`$.** Cancellation requires driving the normalized sum to zero; shaving a logarithm off the trivial bound $`\lvert S_N(h)\rvert \le N`$ does not do that. The module [`observational_succ/signed_pushforward.py`](https://github.com/femboy2112/SUCC/blob/main/observational_succ/signed_pushforward.py) is explicitly a *negative* result on this front: it is "gate-conservative" and *positivity-blind*, making no progress on $`o(N)`$.
 
@@ -283,7 +283,7 @@ The finite observer, in other words, is not a weakness to be apologized for. It 
 
 ## Where to go next
 
-- [[What SUCC is|What-Is-SUCC]] — the one-paragraph-up view of the whole framework and how these foundations fit.
-- [[Carriers and lawful transport|Carriers-and-Lawful-Transport]] — what it means to move an observation between frames without forging its provenance.
-- [[Proof access and method|Proof-Access-and-Method]] — the steelman–crucible–verdict discipline and the status labels used throughout.
-- [[The Riemann connection|The-Riemann-Connection]] — exactly how, and how far, the finite-observer picture reaches toward RH (and where it stops).
+- [[What-Is-SUCC]] — the one-paragraph-up view of the whole framework and how these foundations fit.
+- [[Carriers-and-Lawful-Transport]] — what it means to move an observation between frames without forging its provenance.
+- [[Proof-Access-and-Method]] — the steelman–crucible–verdict discipline and the status labels used throughout.
+- [[The-Riemann-Connection]] — exactly how, and how far, the finite-observer picture reaches toward RH (and where it stops).

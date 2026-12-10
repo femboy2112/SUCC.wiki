@@ -2,7 +2,7 @@
 
 *Status: this page tells the origin story of the SUCC framework as an **intuition / conjecture (UNVERIFIED)**, not a proof. It touches π and the Riemann Hypothesis only to say, loudly, that both are **OPEN**. Nothing here establishes π normality or Weil positivity.*
 
-Every research program starts with a picture in someone's head. This page is about the picture that started [[Observational SUCC|What-Is-SUCC]]: a point on a circle, a cut, and a recursive way of cutting the resulting line into triangles. It is a beautiful image, and it points at something real. The discipline of this project is to say *exactly* how much of the beauty we have actually earned as mathematics, and to keep the rest clearly labelled as hope.
+Every research program starts with a picture in someone's head. This page is about the picture that started [[What-Is-SUCC]]: a point on a circle, a cut, and a recursive way of cutting the resulting line into triangles. It is a beautiful image, and it points at something real. The discipline of this project is to say *exactly* how much of the beauty we have actually earned as mathematics, and to keep the rest clearly labelled as hope.
 
 So this page does two jobs at once. It tells the story warmly, because the story is genuinely the reason the program exists. And it stops, at each step, to put an honest status label on what we have — because the single worst thing we could do to a reader is let a good analogy quietly inflate into a theorem. If you leave this page believing we have proved more than we have, the page has failed.
 
@@ -22,9 +22,9 @@ The status labels you will see are the project's standard ones: **CLASSICAL** (k
 
 **The bridge.** A circle is the one-dimensional object $`S^1`$. Removing a single point leaves something that can be straightened into the real line: $`S^1 \setminus \lbrace \text{pt}\rbrace  \cong \mathbb{R}`$. Completing the cut carefully gives a closed interval with *two* boundary copies of the mark — a "seam." Writing the recursive subdivision down means choosing a concrete rule. The rule SUCC uses is the **Farey triangulation** of the upper half-plane: start from the ideal triangle whose corners are the boundary points $`0`$, $`1`$, and $`\infty`$, and generate all the others by the group $`\mathrm{PSL}_2(\mathbb{Z})`$ of integer Möbius maps. Two neighbouring reduced fractions $`\tfrac{a}{b} \lt  \tfrac{c}{d}`$ in this picture always satisfy
 
-$$
+```math
 bc - ad = 1,
-$$
+```
 
 and their **mediant** $`\tfrac{a+c}{b+d}`$ lands exactly between them, again with determinant $`\pm 1`$ against each neighbour. That determinant-one condition is the "arithmetic" in "recursive arithmetic triangulation": each new triangle is forced by integer arithmetic, not drawn by hand.
 
@@ -36,9 +36,9 @@ and their **mediant** $`\tfrac{a+c}{b+d}`$ lands exactly between them, again wit
 
 **In plain terms.** The original intuition cast two famous numbers as characters in a play. The first is the **golden ratio's reciprocal**, $`\varphi^{-1}\approx 0.618`$, imagined as the *ideal coherent path* — the cleanest, most self-similar way to walk through the recursive triangulation. The second is the **Euler–Mascheroni constant**, $`\gamma\approx 0.577`$, imagined as the *realized, logarithmic counterpart* — what you actually get when a finite, logarithmic process tries to walk that same path. The hope was that the gap between them,
 
-$$
+```math
 \Omega = \varphi^{-1} - \gamma \approx 0.041,
-$$
+```
 
 measures a kind of "defect" between the ideal and the realized — between the path mathematics would walk if it were frictionless, and the path a finite observer actually walks.
 
@@ -54,15 +54,15 @@ measures a kind of "defect" between the ideal and the realized — between the p
 
 **The bridge.** Define the map $`f(x) = \tfrac{1}{1+x}`$ and iterate it from $`x_0 = 0`$:
 
-$$
+```math
 x_{n+1} = \frac{1}{1+x_n}, \qquad x_n = \frac{F_n}{F_{n+1}},
-$$
+```
 
 where $`F_n`$ are the Fibonacci numbers. Consecutive terms $`x_n, x_{n+1}`$ are Farey neighbours (determinant $`\pm1`$), so this is literally a walk through the triangulation of §1. The iteration converges to the unique fixed point in $`(0,1)`$:
 
-$$
+```math
 \lambda = \frac{1}{1+\lambda} = \frac{\sqrt5 - 1}{2} = \varphi^{-1}.
-$$
+```
 
 This $`\lambda`$ is a fixed point of the **Gauss map** $`T(x) = \tfrac1x - \lfloor \tfrac1x\rfloor`$, corresponding to the continued fraction $`[0;1,1,1,\dots]`$. The Fibonacci-ratio interval around $`\lambda`$ has width $`\tfrac{1}{F_{n+1}F_{n+2}}`$, which shrinks fast — so we can bracket the golden path to any precision with exact fractions.
 
@@ -76,33 +76,33 @@ This $`\lambda`$ is a fixed point of the **Gauss map** $`T(x) = \tfrac1x - \lflo
 
 **The bridge.** The Gauss map has an invariant probability density (the long-run distribution of where a random continued fraction spends its time):
 
-$$
+```math
 d\mu_G(x) = \frac{dx}{(1+x)\log 2}.
-$$
+```
 
 For the first continued-fraction digit $`A(x) = \lfloor 1/x\rfloor`$, the event $`A \ge k`$ is exactly $`x \le \tfrac1k`$, and integrating the density gives the exact **digit-tail law**
 
-$$
+```math
 (\log 2) \mu_G(A \ge k) = \log \Big(1 + \frac1k\Big).
-$$
+```
 
 Now compare that tail against the plain harmonic term $`\tfrac1k`$ and sum the gap:
 
-$$
+```math
 E_N = \sum_{k=1}^{N}\left[\frac1k - (\log 2) \mu_G(A \ge k)\right] = \sum_{k=1}^N\left[\frac1k - \log \Big(1+\frac1k\Big)\right] = H_N - \log(N+1).
-$$
+```
 
 Because $`\gamma = \lim_N (H_N - \log N)`$, we get $`E_N \to \gamma`$. Each summand is positive — it is the exact area
 
-$$
+```math
 \frac1k - \log \Big(1+\frac1k\Big) = \int_0^1 \frac{t}{k(k+t)} dt  \gt  0,
-$$
+```
 
 and the tail of the sum is controlled to the end:
 
-$$
+```math
 0 \lt  \gamma - E_N \lt  \frac{1}{2N}.
-$$
+```
 
 Every symbol here lives in the continued-fraction machine: $`\mu_G`$ is its own invariant law, $`\log(1+1/k)`$ is its own digit statistic, and $`\tfrac1k`$ is the "realized" harmonic tally it is compared against. $`\gamma`$ is the accumulated discrepancy between them.
 
@@ -116,15 +116,15 @@ Every symbol here lives in the continued-fraction machine: $`\mu_G`$ is its own 
 
 **The bridge.** Define the ideal-versus-realized contrast and its finite-stage approximant:
 
-$$
+```math
 \Omega = \lambda - \gamma = \varphi^{-1} - \gamma, \qquad \Omega_N = x_N - E_N,
-$$
+```
 
 where $`x_N = F_N/F_{N+1}`$ is the finite Fibonacci bracket for the golden path (§3) and $`E_N = H_N - \log(N+1)`$ is the finite Gauss discrepancy (§4). Combining the Fibonacci bracketing width with the Euler tail bound gives a fully rigorous error on the approximation:
 
-$$
+```math
 \big|\Omega_N - \Omega\big| \lt  \frac{1}{F_{N+1}F_{N+2}} + \frac{1}{2N}.
-$$
+```
 
 Running this with Python's exact `Fraction` arithmetic at $`N=64`$ already certifies $`\Omega \gt  0`$, with a certified rational enclosure of approximately $`[0.04071785,  0.04853036]`$ (the true value is $`\varphi^{-1}-\gamma \approx 0.0408`$).
 
@@ -138,21 +138,21 @@ Running this with Python's exact `Fraction` arithmetic at $`N=64`$ already certi
 
 **The bridge.** The Oily packet is a positive binary "source grammar" whose probability generating function is
 
-$$
+```math
 G(z) = \frac{1}{(2-z)^2},
-$$
+```
 
 and whose minimal fixed point is
 
-$$
+```math
 q^{*} = \varphi^{-2} \quad(\neq \lambda = \varphi^{-1}).
-$$
+```
 
 Separately, a third-order, golden-centered log-covariance in that grammar carries the coefficient $`-\tfrac{8}{27}\big(\varphi^{-1} - \gamma\big)`$ — the same $`\Omega`$ value as §5. But — and this is the crux — that coefficient only appears when you center the log observable at the *externally chosen* point $`q^{*}`$. For a general real center $`c`$, the coefficient is
 
-$$
+```math
 2 [ 1 - \gamma - c ] H_q(z),
-$$
+```
 
 so if you instead center the observable at its **own mean** $`c = 1-\gamma`$, the coefficient collapses to **zero**. The appearance of $`\Omega`$ is thus a *gauge choice*, not a forced feature.
 
@@ -168,27 +168,27 @@ Why dwell on this? Because "the same constant appeared" is precisely the kind of
 
 **The bridge.** For any real $`x\gt 0`$, the additive successor costs $`(x+1)-x = 1`$, while in the natural-log chart the same successor costs $`\log(x+1)-\log(x) = \log(1+\tfrac1x)`$, which is *not* $`1`$. Define the **finite chart defect**
 
-$$
+```math
 \delta(x) = \frac1x - \log \Big(1 + \frac1x\Big) \gt  0,
-$$
+```
 
 the gap between the linearized additive unit $`\tfrac1x`$ and the exact logarithmic increment. Accumulate it over all integer successors to build the **translated Euler field**
 
-$$
+```math
 E_1(x) = \sum_{k=0}^{\infty}\delta(x+k) = \log x - \psi(x),
-$$
+```
 
 where $`\psi`$ is the digamma function. This field satisfies the exact successor cocycle and anchors at the origin of the integers:
 
-$$
+```math
 E_1(x) - E_1(x+1) = \delta(x), \qquad E_1(1) = \gamma.
-$$
+```
 
 The cocycle alone would permit any arbitrary 1-periodic "gauge" to be added; imposing the single normalizing condition $`E_1(x) \to 0`$ as $`x \to \infty`$ kills that freedom and selects $`E_1`$ uniquely. Finally, differentiating the tower ($`E_r' = -rE_{r+1}`$) lands an exact bridge to the Basel value at the unit point:
 
-$$
+```math
 -E_1'(1) = \zeta(2) - 1 = \frac{\pi^2}{6} - 1.
-$$
+```
 
 Here $`\delta(x)`$ is the "cost difference" of one step, $`E_1(x)`$ is the running total of those costs, $`\gamma`$ is the total starting from $`x=1`$, and the derivative identity threads the *same carrier* through to $`\pi^2/6`$.
 
@@ -202,15 +202,15 @@ Here $`\delta(x)`$ is the "cost difference" of one step, $`E_1(x)`$ is the runni
 
 **The bridge.** Building positive-moment Gram matrices $`H_d^G`$ (from the Gamma defect) and $`H_d^B`$ (from the authentic BBP $`\pi`$ forcing) side by side, the dossier proves the two-sided operator sandwich, for every finite Gram dimension $`d`$:
 
-$$
+```math
 4 H_d^{G} \preceq H_d^{B} \preceq 30 H_d^{G} \qquad (d \ge 1),
-$$
+```
 
 where $`\preceq`$ is the positive-semidefinite (Loewner) order, and the endpoint constants $`4`$ and $`30`$ are sharp over the full positive carrier. The source that defines the BBP side is the authentic four-pole $`\pi`$ recurrence
 
-$$
+```math
 r(n) = \frac{4}{8n-7} - \frac{2}{8n-4} - \frac{1}{8n-3} - \frac{1}{8n-2}, \qquad U_0 = 0,\quad U_{n+1} = 16 U_n + r(n+1),
-$$
+```
 
 which is held fixed and never edited. The catch: an exact positive **polynomial counterfeit** can reproduce *any fixed finite prefix* of the BBP moments and any finite endpoint jet, stay positive, and yet carry a genuinely different resolvent — so finite agreement inside the container cannot single out $`\pi`$.
 
@@ -224,9 +224,9 @@ which is held fixed and never edited. The catch: an exact positive **polynomial 
 
 **The bridge.** The program's actual central gate is a *cancellation* statement about the $`\pi`$ source. For every fixed nonzero integer $`h`$, writing $`e(x) := \exp(2\pi i x)`$, the signed Weyl sum over the base-16 orbit $`U_n`$ is required to be small:
 
-$$
+```math
 S_N(h) = \sum_{n \le N} e\big(h U_n\big) = o(N).
-$$
+```
 
 This $`o(N)`$ gate is **UNPROVEN**. The best *proven* result points the other way in strength: an absolute-modulus ceiling of the shape $`|S_N(h)| \le N - O(\log N)`$, which — crucially — normalizes to $`1`$ and is **not** an $`o(N)`$ cancellation at all. A bound on the size of the sum is not a statement that the sum cancels.
 
@@ -244,9 +244,9 @@ So the Genesis Intuition earns its keep as a source of structure, examples, and 
 
 ## Where to go next
 
-- [[The π-Normality Program|The-Pi-Normality-Program]] — the central $`S_N(h)=o(N)`$ gate, the proven moat, and why it does not close.
-- [[Carriers and Lawful Transport|Carriers-and-Lawful-Transport]] — what "same-carrier comparison" and "source-typed" mean precisely, and when a transport is lawful.
-- [[The Riemann Connection|The-Riemann-Connection]] — how (and how little) this program touches RH; Weil positivity is not established.
-- [[Glossary|Glossary]] — $`\varphi^{-1}`$, $`\gamma`$, $`\Omega`$, Gauss map, Farey tessellation, BBP source, status labels, and the firewall terms used above.
+- [[The-Pi-Normality-Program]] — the central $`S_N(h)=o(N)`$ gate, the proven moat, and why it does not close.
+- [[Carriers-and-Lawful-Transport]] — what "same-carrier comparison" and "source-typed" mean precisely, and when a transport is lawful.
+- [[The-Riemann-Connection]] — how (and how little) this program touches RH; Weil positivity is not established.
+- [[Glossary]] — $`\varphi^{-1}`$, $`\gamma`$, $`\Omega`$, Gauss map, Farey tessellation, BBP source, status labels, and the firewall terms used above.
 
 ---

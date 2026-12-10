@@ -22,9 +22,9 @@ Status labels used throughout: **CLASSICAL**, **PROVED (LOCAL)**, **TESTED MODEL
 
 **The bridge.** The proven result has the shape
 
-$$
+```math
 \Big\lvert \sum_{n\le N} e(hU_n)\Big\rvert  \le  N - \frac{1}{c} \big(\text{a term that grows like }\log N\big).
-$$
+```
 
 Here $`N`$ is the number of terms, and the subtracted piece grows only logarithmically. Divide by $`N`$: the right side tends to $`1`$. So even at best the normalized sum is pushed *just barely* under its ceiling.
 
@@ -44,13 +44,13 @@ Here $`N`$ is the number of terms, and the subtracted piece grows only logarithm
 
 **The bridge.** Typical carriers form a chain,
 
-$$
+```math
 \mathbb{N} \to \mathbb{Z} \to \mathbb{Q} \to \mathbb{Q}(i) \to \mathbb{C}, \qquad \lbrace \mathbb{Z}/n\mathbb{Z}\rbrace  \to \widehat{\mathbb{Z}} \to \mathbb{A}_f \to \mathbb{A}_{\mathbb{Q}},
-$$
+```
 
 each arrow a specific admissible construction (group completion, localization, quotient, completion, product). The arrows are typed: a proper embedding is **not** an isomorphism, a dense inclusion is **not** an equality.
 
-**The precise statement.** Every row of the carrier atlas is a construction with an explicit record of what is *preserved* and what is *lost*. **Status: CLASSICAL** for the arrows themselves (realized as exact finite charts). Boundary: a finite executable chart is not the full (often uncountable) carrier, and **no** carrier equivalence yields Weil positivity or bears on RH. See [CARRIER_ATLAS.md](https://github.com/femboy2112/SUCC/blob/main/docs/CARRIER_ATLAS.md) and [[Carriers and Lawful Transport|Carriers-and-Lawful-Transport]].
+**The precise statement.** Every row of the carrier atlas is a construction with an explicit record of what is *preserved* and what is *lost*. **Status: CLASSICAL** for the arrows themselves (realized as exact finite charts). Boundary: a finite executable chart is not the full (often uncountable) carrier, and **no** carrier equivalence yields Weil positivity or bears on RH. See [CARRIER_ATLAS.md](https://github.com/femboy2112/SUCC/blob/main/docs/CARRIER_ATLAS.md) and [[Carriers-and-Lawful-Transport]].
 
 ### Carrier reconstruction certificate
 
@@ -66,13 +66,13 @@ each arrow a specific admissible construction (group completion, localization, q
 
 **The bridge.**
 
-$$
+```math
 O_0\to O_1\to\cdots,\qquad O_\omega=\mathrm{colim}_{n\lt \omega}O_n,\qquad R_{\omega+1}=\mathsf{Report}(O_\omega).
-$$
+```
 
 Each arrow adds one realized fact. $`O_\omega`$ glues all compatible records. The subscript $`\omega+1`$ marks that the report is a *new typed operation* sitting past the limit.
 
-**The precise statement.** The colimit is an **ideal** colimit; it is **NOT** physical infinite elapsed computation. A matching classical fact: a finite proof from $`\bigcup_n T_n`$ already lives at some finite stage $`n`$ — a formal limit manufactures no new finitary proofs. **Status: CLASSICAL** (compactness). Boundary: the word "report" supplies no positivity and no theorem by itself; the $`\omega+1`$ report may require its own independently justified axioms, topology, or theorem. See [FOUNDATIONS.md §5](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) and [[The Finite Observer|The-Finite-Observer]].
+**The precise statement.** The colimit is an **ideal** colimit; it is **NOT** physical infinite elapsed computation. A matching classical fact: a finite proof from $`\bigcup_n T_n`$ already lives at some finite stage $`n`$ — a formal limit manufactures no new finitary proofs. **Status: CLASSICAL** (compactness). Boundary: the word "report" supplies no positivity and no theorem by itself; the $`\omega+1`$ report may require its own independently justified axioms, topology, or theorem. See [FOUNDATIONS.md §5](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) and [[The-Finite-Observer]].
 
 ### CRT Plancherel energy $`E_{N,M}`$
 
@@ -88,9 +88,9 @@ Each arrow adds one realized fact. $`O_\omega`$ glues all compatible records. Th
 
 **The bridge.** For a finite stochastic readout $`C`$ and two distributions $`p,q`$,
 
-$$
+```math
 \mathrm{TV}(Cp,Cq) \le \mathrm{TV}(p,q),
-$$
+```
 
 where $`\mathrm{TV}`$ is total-variation distinguishability. The channel $`C`$ is the "processing"; the inequality says it never increases separability.
 
@@ -102,9 +102,9 @@ where $`\mathrm{TV}`$ is total-variation distinguishability. The channel $`C`$ i
 
 **The bridge.**
 
-$$
+```math
 e(x):=\exp(2\pi i x).
-$$
+```
 
 So $`e(x)`$ has modulus $`1`$, and $`e(\text{integer})=1`$: only the fractional part of $`x`$ matters, exactly the part that carries a base-16 digit.
 
@@ -116,9 +116,9 @@ So $`e(x)`$ has modulus $`1`$, and $`e(\text{integer})=1`$: only the fractional 
 
 **The bridge.**
 
-$$
+```math
 \delta(x)=\frac1x-\log \Big(1+\frac1x\Big) \gt  0.
-$$
+```
 
 The $`1/x`$ is the harmonic (plain-ruler) increment; the $`\log(1+1/x)`$ is the log-ruler increment; $`\delta(x)`$ is the source-typed discrepancy between them.
 
@@ -138,16 +138,16 @@ The $`1/x`$ is the harmonic (plain-ruler) increment; the $`\log(1+1/x)`$ is the 
 
 **The bridge.**
 
-$$
+```math
 \mathrm{FieldClass}(\text{Source},\text{Target},\text{Tools})\in\lbrace \text{Simple},\ \text{IdealHard},\ \text{Fucked},\ \text{Unresolved}\rbrace .
-$$
+```
 
 - **SimpleField** — a verified finite program returns any requested finite coordinate.
 - **IdealHardField** — provably exists/true, yet *provably* no computable selector for a witness (slowness alone does not count).
 - **FuckedField** — a proved impossibility or non-identifiable fiber (nonexistence; toolkit non-identifiability; or a phantom source-map, quantifier order $`\forall N \exists z`$, not $`\exists z \forall N`$).
 - **Unresolved** — none of the above is *proved*; "we currently cannot decide within this toolkit."
 
-**The precise statement.** Definitions live in `field_limit_compactness.py`, with calibration examples for each class. **Status: PROVED** for the calibration examples; **Unresolved** is explicitly *not* a theorem of impossibility. Boundary: **RH is NOT classified** here — it is recorded `UNVERIFIED`, never labeled IdealHard/undecidable/Fucked. See [OBSERVER_PROOF_ACCESS.md](https://github.com/femboy2112/SUCC/blob/main/docs/OBSERVER_PROOF_ACCESS.md) and [[Proof Access and Method|Proof-Access-and-Method]].
+**The precise statement.** Definitions live in `field_limit_compactness.py`, with calibration examples for each class. **Status: PROVED** for the calibration examples; **Unresolved** is explicitly *not* a theorem of impossibility. Boundary: **RH is NOT classified** here — it is recorded `UNVERIFIED`, never labeled IdealHard/undecidable/Fucked. See [OBSERVER_PROOF_ACCESS.md](https://github.com/femboy2112/SUCC/blob/main/docs/OBSERVER_PROOF_ACCESS.md) and [[Proof-Access-and-Method]].
 
 ### Firewall (the positivity firewall)
 
@@ -155,9 +155,9 @@ $$
 
 **The bridge.** An exponential-family normalizer $`Z(\theta)=\sum_n a(n)e^{\theta\cdot v(n)}`$ has Hessian
 
-$$
+```math
 \nabla^2\log Z=\mathrm{Cov}(v,v)\succeq 0,
-$$
+```
 
 automatically positive semidefinite — for authentic *and* counterfeit $`a(n)`$ alike. So $`\succeq 0`$ here carries no arithmetic news.
 
@@ -169,9 +169,9 @@ automatically positive semidefinite — for authentic *and* counterfeit $`a(n)`$
 
 **The bridge.**
 
-$$
+```math
 r(n)=\frac{4}{8n-7}-\frac{2}{8n-4}-\frac{1}{8n-3}-\frac{1}{8n-2},\qquad U_0=0,\qquad U_{n+1}=16U_n+r(n+1).
-$$
+```
 
 The four fractions are the poles; $`U_{n+1}=16U_n+r(n+1)`$ is the $`\times 16`$ shift (one hex digit) plus the fresh source term; $`U_0=0`$ is the zero anchor. Unwrapped, $`U_n=16^{n-1}\pi - T_n`$, with $`T_n`$ the accumulated rational carry, so the fractional part $`x_n=\lbrace U_n\rbrace `$ holds the digits.
 
@@ -183,9 +183,9 @@ The four fractions are the poles; $`U_{n+1}=16U_n+r(n+1)`$ is the $`\times 16`$ 
 
 **The bridge.** In the core frame, the successor is `succ` ($`x\mapsto x+\text{step}`$) and the dilation is `scale` ($`x\mapsto a x`$), which rejects a zero multiplier (`"FUCC multiplier must be nonzero"`), i.e.
 
-$$
+```math
 \text{SUCC}:x\mapsto x+1,\qquad \text{FUCC}:x\mapsto a x,\ a\neq 0.
-$$
+```
 
 In modular carriers, an *inverse* FUCC needs $`\gcd(a,\text{modulus})=1`$ — a non-unit dilation has no single-valued inverse.
 
@@ -197,19 +197,19 @@ In modular carriers, an *inverse* FUCC needs $`\gcd(a,\text{modulus})=1`$ — a 
 
 **The bridge.** The gate is the signed Weyl sum
 
-$$
+```math
 \widehat S_N(h)=\sum_{n\le N} e(hU_n),
-$$
+```
 
 one complex number per frequency $`h`$. A proved transport step bounds the distance from the clean version by a constant,
 
-$$
+```math
 \Big\lvert \sum_{n\le N} e(h 16^{n-1}\pi)-\sum_{n\le N} e(hU_n)\Big\rvert \lt  \frac{119}{648} \lvert h\rvert,
-$$
+```
 
 so the carrier is normality-neutral and the orbit $`U_n`$ decides everything.
 
-**The precise statement.** π is base-16 normal **iff** $`\widehat S_N(h)=o(N)`$ for every fixed nonzero integer $`h`$ (reduction proved, #293 / SGO-09). **Status of the reduction: PROVED (equivalence only).** **Status of the gate $`S_N(h)=o(N)`$: OPEN** — an *unproven required cancellation, not an existing bound*. Boundary: never say the gate is proved, likely, or nearly proved; the only estimate in hand for the signed sum is the absolute-modulus bound $`N-O(\log N)`$, which is not $`o(N)`$. See [PI_SELECTED_CATEGORICAL_FRONTIER.md §2](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md) and [[The Pi-Normality Program|The-Pi-Normality-Program]].
+**The precise statement.** π is base-16 normal **iff** $`\widehat S_N(h)=o(N)`$ for every fixed nonzero integer $`h`$ (reduction proved, #293 / SGO-09). **Status of the reduction: PROVED (equivalence only).** **Status of the gate $`S_N(h)=o(N)`$: OPEN** — an *unproven required cancellation, not an existing bound*. Boundary: never say the gate is proved, likely, or nearly proved; the only estimate in hand for the signed sum is the absolute-modulus bound $`N-O(\log N)`$, which is not $`o(N)`$. See [PI_SELECTED_CATEGORICAL_FRONTIER.md §2](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md) and [[The-Pi-Normality-Program]].
 
 ### Golden lineages: $`\varphi^{-1}`$ vs $`\varphi^{-2}`$
 
@@ -227,9 +227,9 @@ so the carrier is normality-neutral and the orbit $`U_n`$ decides everything.
 
 **The bridge.** For a commuting Beck–Chevalley square, amplitude base change
 
-$$
+```math
 g^\ast(q_! z)=q'_! (g'^\ast z) \quad\text{holds for \emph{every} amplitude } z \iff \text{the square is cartesian.}
-$$
+```
 
 "Cartesian" (a genuine pullback) is the exact condition; ghost/realization-faithfulness is only necessary.
 
@@ -249,7 +249,7 @@ $$
 
 **The bridge.** Base-$`b`$ normality of $`x`$ is equidistribution of $`\lbrace b^{n}x\rbrace `$; by the reduction it is equivalent, for base 16, to the gate $`\widehat S_N(h)=o(N)`$ for all fixed $`h\neq 0`$.
 
-**The precise statement.** **Status: OPEN** for π in base 16 and in base 3. Boundary: never say π is normal, probably normal, or nearly-normal in any base. Known certified-digit *computations* and the $`N-O(\log N)`$ modulus bound are not normality. See [TOPIC_ATLAS.md](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/TOPIC_ATLAS.md) and [[The Pi-Normality Program|The-Pi-Normality-Program]].
+**The precise statement.** **Status: OPEN** for π in base 16 and in base 3. Boundary: never say π is normal, probably normal, or nearly-normal in any base. Known certified-digit *computations* and the $`N-O(\log N)`$ modulus bound are not normality. See [TOPIC_ATLAS.md](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/TOPIC_ATLAS.md) and [[The-Pi-Normality-Program]].
 
 ### Observational SUCC (ObsSUCC)
 
@@ -257,7 +257,7 @@ $$
 
 **The bridge.** The objects are source-labelled observation stages $`O_n`$, successor/FUCC dynamics on carriers, and typed morphisms between physical carrier, causal record, semantic representation, mathematical structure, and global report. The theory asks which morphisms are *faithful, causal, regular, computable and justified*.
 
-**The precise statement.** **Status: HYPOTHESIS / research proposal** — "a proposal plus cited/classified mathematics, not a complete theory of cognition or a proof of RH." Boundary: it does **not** claim Hilbert space is "greater than" the integers, that human brains perform these computations, or that finite observations entail universal proofs. See [FOUNDATIONS.md](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) and [[What Is SUCC?|What-Is-SUCC]].
+**The precise statement.** **Status: HYPOTHESIS / research proposal** — "a proposal plus cited/classified mathematics, not a complete theory of cognition or a proof of RH." Boundary: it does **not** claim Hilbert space is "greater than" the integers, that human brains perform these computations, or that finite observations entail universal proofs. See [FOUNDATIONS.md](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) and [[What-Is-SUCC]].
 
 ### Observer stage $`O_n`$
 
@@ -265,13 +265,13 @@ $$
 
 **The bridge.**
 
-$$
+```math
 O_n=(\text{events through }n,\ \text{source journal},\ \text{field context},\ \text{admissible probes}).
-$$
+```
 
 The SUCC arrow $`O_n\to O_{n+1}`$ appends a realized event; representation changes may be invertible or lossy.
 
-**The precise statement.** **Status: definitional (research frame).** Boundary: erasing a residual is not erasing the original observed fact; a source label or ideal membership is **not** evidence that an external physical process has occurred. See [FOUNDATIONS.md §2](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) and [[The Finite Observer|The-Finite-Observer]].
+**The precise statement.** **Status: definitional (research frame).** Boundary: erasing a residual is not erasing the original observed fact; a source label or ideal membership is **not** evidence that an external physical process has occurred. See [FOUNDATIONS.md §2](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) and [[The-Finite-Observer]].
 
 ### Omega, $`\Omega=\varphi^{-1}-\gamma`$
 
@@ -279,13 +279,13 @@ The SUCC arrow $`O_n\to O_{n+1}`$ appends a realized event; representation chang
 
 **The bridge.**
 
-$$
+```math
 \Omega=\varphi^{-1}-\gamma,
-$$
+```
 
 where $`\varphi^{-1}`$ is the all-ones continued-fraction fixed point (ideal path) and $`\gamma`$ is the accumulated harmonic-vs-log discrepancy (realized shadow).
 
-**The precise statement.** $`\Omega`$ is a **declared same-dynamical-system comparison**, pinned to the Farey–Gauss realization. **Status: PROVED (LOCAL)** as a scalar identity within that system; the *interpretation* as an ideal/realized defect is **UNVERIFIED** (the genesis-intuition claim stays unverified). Boundary: $`\Omega`$ is **not** a canonical invariant of the bare circle, and sharing its value across lineages is not a common source. See [TOPIC_ATLAS.md §Genesis](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/TOPIC_ATLAS.md) and [[The Genesis Intuition|The-Genesis-Intuition]].
+**The precise statement.** $`\Omega`$ is a **declared same-dynamical-system comparison**, pinned to the Farey–Gauss realization. **Status: PROVED (LOCAL)** as a scalar identity within that system; the *interpretation* as an ideal/realized defect is **UNVERIFIED** (the genesis-intuition claim stays unverified). Boundary: $`\Omega`$ is **not** a canonical invariant of the bare circle, and sharing its value across lineages is not a common source. See [TOPIC_ATLAS.md §Genesis](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/TOPIC_ATLAS.md) and [[The-Genesis-Intuition]].
 
 ### Receipt rule
 
@@ -301,7 +301,7 @@ where $`\varphi^{-1}`$ is the all-ones continued-fraction fixed point (ideal pat
 
 **The bridge.** Weil's criterion recasts RH as positive-definiteness of a completed signed distribution $`W_{\mathrm{Weil}}=\Psi''`$ (see *Suzuki screw function*). The one conditional on record is the classical "if every anchored Gram is PSD, then RH follows" — a restatement, not a proof.
 
-**The precise statement.** **Status: OPEN.** No SUCC construction in this repository yields Weil positivity or an RH proof; RH is never labeled IdealHard/undecidable/Fucked (`"RH_is_mathematically_unprovable": "NOT_ESTABLISHED"`). Boundary: **no nontrivial zero positions of ζ are used as construction inputs**; positivity without the original source plus completed Γ/pole/Weil domains does not count. See [OBSERVER_PROOF_ACCESS.md §4](https://github.com/femboy2112/SUCC/blob/main/docs/OBSERVER_PROOF_ACCESS.md), [CARRIER_ATLAS.md §5](https://github.com/femboy2112/SUCC/blob/main/docs/CARRIER_ATLAS.md), and [[The Riemann Connection|The-Riemann-Connection]].
+**The precise statement.** **Status: OPEN.** No SUCC construction in this repository yields Weil positivity or an RH proof; RH is never labeled IdealHard/undecidable/Fucked (`"RH_is_mathematically_unprovable": "NOT_ESTABLISHED"`). Boundary: **no nontrivial zero positions of ζ are used as construction inputs**; positivity without the original source plus completed Γ/pole/Weil domains does not count. See [OBSERVER_PROOF_ACCESS.md §4](https://github.com/femboy2112/SUCC/blob/main/docs/OBSERVER_PROOF_ACCESS.md), [CARRIER_ATLAS.md §5](https://github.com/femboy2112/SUCC/blob/main/docs/CARRIER_ATLAS.md), and [[The-Riemann-Connection]].
 
 ### Source
 
@@ -317,9 +317,9 @@ where $`\varphi^{-1}`$ is the all-ones continued-fraction fixed point (ideal pat
 
 **The bridge.** The arrow $`O_n\to O_{n+1}`$ appends a realized event. The arithmetic illustration uses the causal Dirichlet logarithm $`b=\log_\ast a`$: at independent primes $`p,q`$,
 
-$$
+```math
 b(pq)=a(pq)-a(p)a(q).
-$$
+```
 
 Genuine zeta data give $`b(6)=0`$ though $`a(6)=1`$ (explained by earlier channels); a counterfeit $`a(6)=2`$ gives $`b(6)=1`$.
 
@@ -339,7 +339,7 @@ Genuine zeta data give $`b(6)=0`$ though $`a(6)=1`$ (explained by earlier channe
 
 **The bridge.** steelman (strongest faithful reading, with explicit objects/domains/hypotheses/quantifiers) $`\to`$ crucible (adversarial test + receipt) $`\to`$ verdict $`\in\lbrace `$SURVIVES at a label, FAILS with receipt$`\rbrace `$.
 
-**The precise statement.** **Status: enforced methodology.** Boundary: a verdict of SURVIVES states what the claim buys, at what label, and what it does *not* establish; it is not a promotion. See [METHOD.md](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md) and [[Proof Access and Method|Proof-Access-and-Method]].
+**The precise statement.** **Status: enforced methodology.** Boundary: a verdict of SURVIVES states what the claim buys, at what label, and what it does *not* establish; it is not a promotion. See [METHOD.md](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md) and [[Proof-Access-and-Method]].
 
 ### Suzuki screw function $`K_\Psi`$ and $`W_{\mathrm{Weil}}`$
 
@@ -347,19 +347,19 @@ Genuine zeta data give $`b(6)=0`$ though $`a(6)=1`$ (explained by earlier channe
 
 **The bridge.**
 
-$$
+```math
 K_\Psi(t,u)=\Psi(t)+\Psi(u)-\Psi(t-u),\qquad \partial_t\partial_u K_\Psi=\Psi''(t-u)=W_{\mathrm{Weil}}(t-u)
-$$
+```
 
 as a distribution. The single-observer terms $`\Psi(t),\Psi(u)`$ cancel under the mixed difference, leaving the relational term $`\Psi(t-u)`$.
 
-**The precise statement.** **Status: CLASSICAL** (the identity itself). Boundary: global positive-definiteness of the completed kernel is RH-equivalent and **not established**; do not confuse pointwise positive curvature with positive-definite correlations ($`\Psi(t)=t^4`$ has $`\Psi''\ge 0`$ yet an indefinite two-time Gram, determinant $`-192`$). See [FOUNDATIONS.md §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) and [[The Riemann Connection|The-Riemann-Connection]].
+**The precise statement.** **Status: CLASSICAL** (the identity itself). Boundary: global positive-definiteness of the completed kernel is RH-equivalent and **not established**; do not confuse pointwise positive curvature with positive-definite correlations ($`\Psi(t)=t^4`$ has $`\Psi''\ge 0`$ yet an indefinite two-time Gram, determinant $`-192`$). See [FOUNDATIONS.md §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) and [[The-Riemann-Connection]].
 
 ---
 
 ## Where to go next
 
-- [[What Is SUCC?|What-Is-SUCC]] — the theory these terms belong to, in one pass.
-- [[The Pi-Normality Program|The-Pi-Normality-Program]] — the gate, the orbit, and the single open estimate.
-- [[Proof Access and Method|Proof-Access-and-Method]] — FieldClass, steelman–crucible–verdict, and the receipt rule in action.
-- [[Navigating the Research|Navigating-the-Research]] — how the claim ledger, catalog, and dossiers fit together.
+- [[What-Is-SUCC]] — the theory these terms belong to, in one pass.
+- [[The-Pi-Normality-Program]] — the gate, the orbit, and the single open estimate.
+- [[Proof-Access-and-Method]] — FieldClass, steelman–crucible–verdict, and the receipt rule in action.
+- [[Navigating-the-Research]] — how the claim ledger, catalog, and dossiers fit together.

@@ -2,7 +2,7 @@
 
 > **π base-16/base-3 normality: OPEN · RH: OPEN (RH proved: NO).** This page explains the author's intuition; it promotes nothing the repository has not earned.
 
-The companion pages end on a hard truth: the Riemann Hypothesis *looks* solved from every angle and is proved from none. You can see that the nontrivial zeros behave like a spectrum — like the eigenvalues of some operator, or the frequencies the primes are built from — but nobody has built the operator, and nobody has earned the positivity that would nail the zeros to the line. That missing machine is the whole of RH. (For the climb up to this gap, see [[The Mountain — Riemann|The-RH-Mountain-I-The-Path-and-the-Places]].)
+The companion pages end on a hard truth: the Riemann Hypothesis *looks* solved from every angle and is proved from none. You can see that the nontrivial zeros behave like a spectrum — like the eigenvalues of some operator, or the frequencies the primes are built from — but nobody has built the operator, and nobody has earned the positivity that would nail the zeros to the line. That missing machine is the whole of RH. (For the climb up to this gap, see [[The-Riemann-Connection|The-RH-Mountain-I-The-Path-and-the-Places]].)
 
 So here is the obvious, honest question a person in that spot asks: *if I can't afford the machine for the big mountain, where can I go to build one?* This page is four of the author's own mental pictures that answer it. Throughout, $`e(x) := \exp(2\pi i x)`$ — the function that wraps a number onto the unit circle, and the one that turns up in every cancellation question below.
 
@@ -24,17 +24,17 @@ That smaller peak is the **normality of π**. Picking apart whether the digits o
 
 Both questions boil down to one shape: *does a signed wave, built term by term out of a sequence, cancel itself out?* This is Weyl's equidistribution criterion. For π's base-16 digits the wave is built from a carrier sequence $`U_n`$, and the question — the **gate** — is
 
-$$
+```math
 \text{for every integer } h \neq 0: \qquad \sum_{n \le N} e(h \cdot U_n) = o(N).
-$$
+```
 
 The phrase $`o(N)`$ means the sum grows *strictly slower* than $`N`$ — the terms genuinely interfere and cancel, rather than marching in step.
 
 The payoff of choosing π is the **carrier**. For π it is explicit and finite — an adding machine you can write down:
 
-$$
+```math
 U_0 = 0, \qquad U_{n+1} = 16 U_n + r(n+1),
-$$
+```
 
 coming straight from the BBP $`16^n`$ structure of π. You can compute $`U_n`$ for as long as you like. RH asks the *same* cancellation question, but its carrier **is the primes** — the one sequence you do not get to control. So π is, in the author's framing, "RH with a carrier you can actually hold," and the machinery for turning a finite, controlled, cancelling sum into a statement about an infinite limit can be designed here, on the tractable example.
 
@@ -63,9 +63,9 @@ Take a circle. Mark one point. Cut it there and straighten it into a line — ca
 
 And when you try to lay it down by the most "ideal" recursive rule, there's a tiny, stubborn leftover between the ideal path and the one you can actually realize. The author names that leftover **"oily-macaroni"** — his affectionate mishearing of *Euler–Mascheroni* — and he pins it to a number:
 
-$$
+```math
 \Omega = \varphi^{-1} - \gamma \approx 0.04081832384836.
-$$
+```
 
 The golden ratio's inverse $`\varphi^{-1}`$ is the "ideal" recursive path; Euler's constant $`\gamma`$ is the "realized, logarithmically corrected" one; the gap between them is his candidate measure of the *ideal-versus-actual defect*.
 
@@ -74,9 +74,9 @@ The golden ratio's inverse $`\varphi^{-1}`$ is the "ideal" recursive path; Euler
 - **"A circle is a self-adjoint line."** The line and the circle are two faces of one object — and the bridge between them is exactly $`e(x) = e^{2\pi i x}`$, which wraps the real line onto the circle. That is the same $`e(\cdot)`$ sitting inside the normality gate above. (There is also a clean operator-theoretic version, the Cayley transform, pairing a self-adjoint line-object with a unitary circle-object. The word "self-adjoint" is used loosely here — it is the right instinct wearing slightly loose clothing.)
 - **The defect, numerically.** With $`\varphi^{-1} = \tfrac{\sqrt 5 - 1}{2} \approx 0.6180339887`$ and $`\gamma \approx 0.5772156649`$, the difference is $`\approx 0.04081832384836`$. A small, exact algebraic twist makes it prettier: since $`\varphi^{-2} = 1 - \varphi^{-1}`$,
 
-$$
+```math
 \Omega = \varphi^{-1} - \gamma = (1 - \gamma) - \varphi^{-2},
-$$
+```
 
 and because $`\Gamma(2) = 1`$ this is $`(\Gamma(2) - \gamma) - \varphi^{-2}`$ — the same shape the repository reaches independently through a $`\Gamma(2)`$ reference.
 - **Why golden, why γ.** $`\varphi^{-1}`$ is the fixed point of the continued-fraction / Gauss map, $`\lambda = \tfrac{1}{1+\lambda}`$ — the "most ideal" recursive path. The very same continued-fraction setting also produces $`\gamma`$, as a harmonic-versus-Gauss-tail discrepancy. One environment, two readings: the ideal path and its logarithmic correction.
@@ -111,9 +111,9 @@ He also floats a bigger, newer picture: a "virtual field" whose entire dynamics 
 
 The orbit he means already lives in the repo as a countable, constructive object — an **adic clock**. Its seam, the adding machine $`z \mapsto z+1`$ on the base-16 integers, is the choice-free move he actually needs: no well-order of the circle anywhere in sight. π's *own* path *along* that clock is the explicit **BBP carrier**, a different (source-selected) recursion riding on it:
 
-$$
+```math
 U_0 = 0, \qquad U_{n+1} = 16 U_n + r(n+1), \qquad x_n = \lbrace U_n\rbrace .
-$$
+```
 
 Both the seam and the carrier are countable, constructive, **choice-free** — see [POINTED_CIRCLE_SOLENOID_TWO_ADIC_CLOCK.md](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-27/POINTED_CIRCLE_SOLENOID_TWO_ADIC_CLOCK.md). The author's family of cut-charts $`(0,1)`$, $`(-1,1)`$, $`(-\infty,\infty)`$ are exactly this object's charts; the "integer winding forgotten when you pass from the line to the circle" is his seam, made precise.
 
@@ -171,4 +171,4 @@ Four pictures, one arc. The mountain (**RH, OPEN — RH proved: NO**) needs gear
 
 Everything on this page is intuition dressed in real, classical mathematics — the brush, not the claim. The seam between the picture and the earned result is kept visible on purpose, because that is what makes the intuition safe to publish. Nothing here has been promoted past what the repository has earned.
 
-*See also: [[The Mountain — Riemann|The-RH-Mountain-I-The-Path-and-the-Places]] · [[Yoneda — The Escape Language|The-Strategy-Yoneda-Bricks]] · [[Home]]*
+*See also: [[The-Riemann-Connection|The-RH-Mountain-I-The-Path-and-the-Places]] · [[The-Strategy-Yoneda-Bricks]] · [[Home]]*

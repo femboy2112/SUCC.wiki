@@ -2,7 +2,7 @@
 
 *Status: RH is OPEN. RH PROVED: NO. No construction in this repository yields Weil positivity or a proof of the Riemann Hypothesis. This page explains where SUCC touches RH, and — just as importantly — the firewall that keeps the two apart.*
 
-The Riemann Hypothesis (RH) is the most demanding place the Observational SUCC program reaches toward. It is a **downstream application**, not the reason the theory exists — the mission ([[What Is SUCC?|What-Is-SUCC]]) is how a finite, embodied observer builds mathematical knowledge from causal interactions, and RH is one brutally hard test case that keeps the whole framework honest.
+The Riemann Hypothesis (RH) is the most demanding place the Observational SUCC program reaches toward. It is a **downstream application**, not the reason the theory exists — the mission ([[What-Is-SUCC]]) is how a finite, embodied observer builds mathematical knowledge from causal interactions, and RH is one brutally hard test case that keeps the whole framework honest.
 
 This page does two jobs at once. It shows the genuine mathematical bridge: a single intuition about SUCC — *the meaningful comparison is a second-order one* — lands, through classical theorems, exactly on an object whose positivity is equivalent to RH. And it shows the **firewall**: a disciplined list of the specific ways one could *fool oneself* into thinking the bridge had been crossed, each one blocked. If you take away one sentence, take this: everything on the right side of the bridge is classical or honestly open, nothing here proves RH, and the places where a careless reader would overclaim are exactly the places this repository marks REFUTED or OPEN.
 
@@ -22,15 +22,15 @@ The clean way to capture "the relationship between two readings" is a two-input 
 
 Let $`K(t,u)`$ be a **two-time kernel** — a report indexed by two observation times $`t`$ and $`u`$. Nudge the first time by a small step $`h`$ and the second by a small step $`k`$. The finite relational second difference is
 
-$$
+```math
 \Delta_t^{h} \Delta_u^{k} K = K(t+h, u+k) - K(t+h, u) - K(t, u+k) + K(t, u).
-$$
+```
 
 Read the four terms as a story. $`K(t+h,u+k)`$ is "both readings moved." The two middle terms, $`K(t+h,u)`$ and $`K(t,u+k)`$, are "only one reading moved" — these are the *single-observer* contributions. The last term $`K(t,u)`$ is "nothing moved." The alternating signs make the two single-observer terms **cancel against the corners**: what is left is purely the part that depends on *both* nudges at once — the genuinely relational signal. When $`K`$ is smooth enough and we normalize by $`hk`$ and shrink the steps, this becomes the mixed partial derivative
 
-$$
+```math
 \partial_t \partial_u K .
-$$
+```
 
 So $`\partial_t\partial_u K`$ is the infinitesimal version of "how the relationship between two readings responds when both readings move" — the formal skeleton of the plain-terms picture. The symbol $`\partial_t\partial_u`$ *is* the "relational second derivative."
 
@@ -38,7 +38,7 @@ So $`\partial_t\partial_u K`$ is the infinitesimal version of "how the relations
 
 For a continuously indexed two-time kernel $`K(t,u)`$, the finite mixed second difference $`\Delta_t^h\Delta_u^k K`$ is defined exactly as above, both single-observer contributions cancel, and its normalized limit, where it exists, is $`\partial_t\partial_u K`$ ([FOUNDATIONS §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)). **Status: this is elementary classical finite-difference calculus.**
 
-**Boundary.** The identification of this mixed difference with *comparative cognition* is an explicitly declared research model of how an observer compares relations — **it is not a measured neurophysiological mechanism**, and FOUNDATIONS says so in the same breath. The mathematics here commits you to nothing about brains; it only fixes what "relational second derivative" will mean when we feed it a specific kernel. The deeper "second derivative is relational" motivation is developed in [[The Genesis Intuition|The-Genesis-Intuition]].
+**Boundary.** The identification of this mixed difference with *comparative cognition* is an explicitly declared research model of how an observer compares relations — **it is not a measured neurophysiological mechanism**, and FOUNDATIONS says so in the same breath. The mathematics here commits you to nothing about brains; it only fixes what "relational second derivative" will mean when we feed it a specific kernel. The deeper "second derivative is relational" motivation is developed in [[The-Genesis-Intuition]].
 
 ---
 
@@ -54,23 +54,23 @@ The catch — and this is the whole game — is that nobody has shown the positi
 
 Suzuki's **even screw function** builds the two-time kernel from one function $`\Psi`$:
 
-$$
+```math
 K_\Psi(t,u) = \Psi(t)+\Psi(u)-\Psi(t-u).
-$$
+```
 
 Notice the shape. The $`\Psi(t)`$ and $`\Psi(u)`$ pieces are the "each reading on its own" terms; the $`-\Psi(t-u)`$ piece is what couples them, and it depends only on the *gap* $`t-u`$ between the two observation times. Run the relational second derivative from §1 on this kernel and the self terms die (they have no $`u`$, respectively no $`t`$, to differentiate), leaving only the coupling term:
 
-$$
+```math
 \partial_t \partial_u K_\Psi = \Psi''(t-u) = W_{\mathrm{Weil}}(t-u),
-$$
+```
 
 **as a distribution**. In words: the relational second derivative of the screw kernel *is* the second derivative of the generating function evaluated on the time-gap, and — for the arithmetically correct choice of $`\Psi`$ — that second derivative is exactly $`W_{\mathrm{Weil}}`$, the **Weil distribution** attached to $`\zeta`$. The intuition from §1 ("the surviving signal is the pure two-body coupling") is literally the reason only the $`\Psi(t-u)`$ term contributes.
 
 The RH-relevant question is about **positive-definiteness of the completed kernel**: do all the finite correlation matrices $`\big(K_\Psi(t_i,t_j)\big)_{i,j}`$ come out positive (no negative eigenvalues), for every finite choice of times $`t_1,\dots,t_m`$? Call that property $`K_\Psi \succeq 0`$ globally. The classical fact is:
 
-$$
+```math
 K_\Psi \text{ globally positive-definite (completed kernel)} \quad\Longleftrightarrow\quad \text{RH.}
-$$
+```
 
 ### The precise statement
 
@@ -92,17 +92,17 @@ Here is the first and most seductive mistake, and the firewall's first wall. You
 
 Take $`\Psi(t)=t^4`$. Its values are nonnegative everywhere ($`t^4\ge0`$) and its curvature is nonnegative everywhere ($`\Psi''(t)=12t^2\ge 0`$). By the tempting intuition, its correlations should be positive. Build the two-time Gram matrix from $`K_\Psi(t,u)=\Psi(t)+\Psi(u)-\Psi(t-u)`$ at the two times $`t=+1`$ and $`t=-1`$:
 
-$$
+```math
 G  = \begin{pmatrix} K_\Psi(1,1) & K_\Psi(1,-1)\cr K_\Psi(-1,1) & K_\Psi(-1,-1) \end{pmatrix} = \begin{pmatrix} 2 & -14\cr -14 & 2 \end{pmatrix}, \qquad \det G  =  2\cdot 2-(-14)(-14) = -192.
-$$
+```
 
 A negative determinant means $`G`$ has a negative eigenvalue: the "correlations" are **indefinite**, not positive — even though $`\Psi`$ and $`\Psi''`$ were nonnegative at every single point. (You can check the entries by hand: $`K_\Psi(1,1)=1+1-0=2`$, and $`K_\Psi(1,-1)=1+1-2^4=1+1-16=-14`$.)
 
 Now the converse, to show curvature-positivity is not even *necessary*. Take $`\Psi(t)=1-\cos t`$. Its curvature $`\Psi''(t)=\cos t`$ **changes sign** — positive here, negative there. Yet the corresponding Hilbert Gram is positive. So: a sign-changing pointwise curvature can still give genuinely positive correlations.
 
-$$
+```math
 \underbrace{\Psi(t)=t^4}_{\Psi''\ge 0 \text{ everywhere}}\ \Rightarrow\ \text{Gram indefinite}, \qquad \underbrace{\Psi(t)=1-\cos t}_{\Psi'' \text{ sign-changing}}\ \Rightarrow\ \text{Gram positive}.
-$$
+```
 
 The two arrows point opposite ways on purpose: they sever the link between "bends upward" and "correlates positively" in both directions.
 
@@ -110,9 +110,9 @@ The two arrows point opposite ways on purpose: they sever the link between "bend
 
 Both examples are stated in [FOUNDATIONS §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md): for $`\Psi(t)=t^4`$ the two-time Gram at $`t=\pm1`$ is
 
-$$
+```math
 \left(\begin{smallmatrix}2&-14\cr -14&2\end{smallmatrix}\right)
-$$
+```
 
 with determinant $`-192`$; for $`\Psi(t)=1-\cos t`$ the Hilbert Gram is positive while the pointwise curvature changes sign. **Status: CLASSICAL (elementary, exactly computable).**
 
@@ -132,23 +132,23 @@ There is also a more delicate trap right on the critical line, where one's finit
 
 The "cheap positivity" comes from the **exponential-family normalizer**. For a positive semantic evidence distribution built from source coefficients $`a(n)`$ and feature vectors $`v(n)`$,
 
-$$
+```math
 Z(\theta) = \sum_n a(n) e^{ \theta\cdot v(n)}, \qquad \nabla^2 \log Z  =  \mathrm{Cov}(v,v) \succeq 0 .
-$$
+```
 
 The Hessian of $`\log Z`$ is a **covariance matrix**, and covariance matrices are *automatically* positive semidefinite (the $`\succeq 0`$). That is where the free positivity comes from — it is a structural fact about $`\log`$-partition functions, true for *any* coefficients $`a(n)`$. In particular, feed in a counterfeit $`a(n)`$ (not the real arithmetic source) and you still get $`\mathrm{Cov}(v,v)\succeq 0`$. Hence:
 
-$$
+```math
 \underbrace{\mathrm{Cov}(v,v)\succeq 0}_{\text{positive, from } \log Z} \quad\not\Longrightarrow\quad \underbrace{K_\Psi \succeq 0 \text{ for the completed Weil form}}_{\text{the RH-equivalent statement}} .
-$$
+```
 
 The missing arrow is exactly the **source-sensitive identification theorem**: a proof that *this* positive covariance *is* the completed Weil form of *the* zeta data, not of some impostor.
 
 The critical-line trap is a statement about limits and topology. On the critical half-density, you can build normalized finite arithmetic Hilbert vectors $`\xi_N`$ with $`\lVert \xi_N\rVert = 1`$ for every $`N`$, yet
 
-$$
+```math
 \xi_N \rightharpoonup 0 \quad(\text{weakly}), \qquad \text{while } \lVert\xi_N\rVert = 1,
-$$
+```
 
 i.e. each vector keeps full length but the sequence drifts, in the weak sense, to the zero vector — its positive phase correlations can even converge to a *discontinuous* limit. This is a **representation/topology countermodel**, not a pathology of RH or of observers.
 
@@ -170,17 +170,17 @@ If positivity is so easy to fake, how does the program make *any* rigorous, hone
 
 The certified object is the prime-source screw contribution. For a fully integrated finite arithmetic source $`a(1),\dots,a(N)`$ normalized by $`a(1)=1`$, with finite Dirichlet-convolution logarithm $`b=\log_* a`$,
 
-$$
+```math
 \Psi_{\mathrm{prime},a}(t) = -\sum_{n\ge 2} b(n) \frac{\log n}{\sqrt n} \big(\lvert t\rvert-\log n\big)_+ ,
-$$
+```
 
 where $`(x)_+=\max(x,0)`$ is the "ramp," active only once $`\lvert t\rvert`$ exceeds $`\log n`$. For genuine zeta, $`a(n)\equiv 1`$ forces $`b(p^k)=1/k`$ and $`b(n)=0`$ off prime powers, so $`b(n)\log n = \Lambda(n)`$ (the von Mangoldt weight): the interval encloses exactly the **prime part** of Suzuki's source-defined screw function. The module evaluates this in **exact `Fraction` interval arithmetic**: logarithms via a positive $`\mathrm{atanh}`$ series with a *proved* geometric remainder, inverse square roots via exact integer square-root bounds, the ramp enclosed without guessing which side is active.
 
 The firewall discipline shows up as a *working control*, not a slogan. Swap in a counterfeit composite, $`a(6)=2`$ (the real source has $`a(6)=1`$). Then the new connected coefficient is $`b(6)=a(6)-a(2)a(3)=1`$, and on the first exposed window $`\log 6 \lt  t \lt  \log 12`$,
 
-$$
+```math
 \delta\Psi_{\mathrm{prime}}(t) = -\frac{\log 6}{\sqrt 6} \big(t-\log 6\big) \lt  0 ,
-$$
+```
 
 a strictly negative difference whose sign the implementation certifies with rational upper bounds. The fake source is *detectable* and its effect is *signed* — which is exactly what a source-faithful instrument must be able to do.
 
@@ -233,11 +233,11 @@ The RH gate is the §2 positivity: $`K_\Psi \succeq 0`$ globally for the complet
 
 The $`\pi`$-normality gate is a *different* object. Writing $`e(x):=e^{2\pi i x}`$ and letting $`U_n`$ be the authentic base-$`16`$ orbit of the program's $`\pi`$ source, base-$`16`$ normality of $`\pi`$ is equivalent to the signed Weyl-sum cancellation
 
-$$
+```math
 S_N(h) = \sum_{n\le N} e\big(h U_n\big) = o(N)\qquad\text{for every fixed nonzero integer }h .
-$$
+```
 
-This gate is **UNPROVEN**. What *is* proved is only an absolute **modulus** bound of the shape $`\lvert S_N(h)\rvert \le N - O(\log N)`$ — and this must not be mistaken for the gate: a modulus bound normalizes to $`1`$, not to $`0`$, so it gives **no cancellation and is not an $`o(N)`$ result**. Different object, different page: the full story is [[The π-Normality Program|The-Pi-Normality-Program]].
+This gate is **UNPROVEN**. What *is* proved is only an absolute **modulus** bound of the shape $`\lvert S_N(h)\rvert \le N - O(\log N)`$ — and this must not be mistaken for the gate: a modulus bound normalizes to $`1`$, not to $`0`$, so it gives **no cancellation and is not an $`o(N)`$ result**. Different object, different page: the full story is [[The-Pi-Normality-Program]].
 
 Keep the two gates apart: proving $`S_N(h)=o(N)`$ would be a statement about $`\pi`$'s digits, **not** a proof of RH; proving $`K_\Psi\succeq 0`$ would be RH, **not** a statement about $`\pi`$. No construction in this repository yields Weil positivity, and no carrier equivalence here produces it either.
 
@@ -253,7 +253,7 @@ Keep the two gates apart: proving $`S_N(h)=o(N)`$ would be a statement about $`\
 
 ## Where to go next
 
-- [[The Genesis Intuition|The-Genesis-Intuition]] — the "second derivative is relational" idea in full, before it meets number theory.
-- [[The π-Normality Program|The-Pi-Normality-Program]] — the other hard downstream application and its own open $`o(N)`$ gate.
-- [[Proof Access and Method|Proof-Access-and-Method]] — the steelman–crucible–verdict discipline and status labels that keep every claim honest.
-- [[Navigating the Research|Navigating-the-Research]] — how the claim ledger, handoffs, and dossiers fit together.
+- [[The-Genesis-Intuition]] — the "second derivative is relational" idea in full, before it meets number theory.
+- [[The-Pi-Normality-Program]] — the other hard downstream application and its own open $`o(N)`$ gate.
+- [[Proof-Access-and-Method]] — the steelman–crucible–verdict discipline and status labels that keep every claim honest.
+- [[Navigating-the-Research]] — how the claim ledger, handoffs, and dossiers fit together.

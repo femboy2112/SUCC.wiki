@@ -4,7 +4,7 @@
 
 This is the central mathematical machinery of Observational SUCC. If you read only one technical page, read this one: almost everything else is either a worked example of what follows, or a honest account of where it stops.
 
-The big idea in one breath: a finite observer cannot hold an infinite object in its hand, but it can **build a lawful interface to a larger object out of smaller objects it does control** — and, crucially, it can keep an exact receipt of what survived the trip and what did not. The objects are called *carriers*; the trips are *lawful operations*; the receipts are *carrier reconstruction certificates*, collected in the *Carrier Atlas*. See [[What Is SUCC|What-Is-SUCC]] and [[The Finite Observer|The-Finite-Observer]] for the surrounding story; this page is the engine room.
+The big idea in one breath: a finite observer cannot hold an infinite object in its hand, but it can **build a lawful interface to a larger object out of smaller objects it does control** — and, crucially, it can keep an exact receipt of what survived the trip and what did not. The objects are called *carriers*; the trips are *lawful operations*; the receipts are *carrier reconstruction certificates*, collected in the *Carrier Atlas*. See [[What-Is-SUCC]] and [[The-Finite-Observer]] for the surrounding story; this page is the engine room.
 
 ---
 
@@ -14,9 +14,9 @@ The big idea in one breath: a finite observer cannot hold an infinite object in 
 
 **The bridge.** SUCC works with an explicit roster of carriers:
 
-$$
+```math
 \mathbb{N},\quad \mathbb{Z},\quad \mathbb{Q},\quad \mathbb{R},\quad \mathbb{C},\quad \widehat{\mathbb{Z}},\quad \mathbb{Q}_p,\quad \mathbb{A}_f,\quad \mathbb{A}_{\mathbb{Q}}
-$$
+```
 
 Read left to right, each symbol is a place to stand. $`\mathbb{N}`$ is the counting numbers; $`\mathbb{Z}`$ the integers; $`\mathbb{Q}`$ the fractions; $`\mathbb{R}`$ the real line; $`\mathbb{C}`$ the complex plane. Then $`\widehat{\mathbb{Z}}`$ is the *profinite integers* (all compatible remainders at once), $`\mathbb{Q}_p`$ the *$`p`$-adic numbers* for a prime $`p`$, $`\mathbb{A}_f`$ the *finite adeles* (all the $`\mathbb{Q}_p`$ bundled together with a restriction), and $`\mathbb{A}_{\mathbb{Q}}`$ the *full adeles* (the finite ones together with $`\mathbb{R}`$). A carrier is never just the underlying set: it always comes wearing a structure — it is a **group, ring, field, topological space, or category** — and the only maps between carriers that count are the ones that respect that structure, the *structure-preserving morphisms*.
 
@@ -71,15 +71,15 @@ Notice how 3, 4, 5, 6 each use a different arrow ($`\hookrightarrow`$, $`\twohea
 
 **The bridge.** Take the cleanest example from the atlas. Start from the free one-object category on one looping arrow, call it $`B(\mathbb{N})`$, whose arrows are just "apply the loop $`k`$ times" for $`k \in \mathbb{N}`$. Group-complete it — formally invert the loop $`s`$ — and you land on $`B(\mathbb{Z})`$:
 
-$$
+```math
 \mathrm{Gr}\big(B(\mathbb{N})\big)  \cong  B(\mathbb{Z}).
-$$
+```
 
 That $`\cong`$ is a true isomorphism — **of the group completion**. But the source inclusion is only a **proper embedding**,
 
-$$
+```math
 \mathbb{N} \hookrightarrow \mathbb{Z},
-$$
+```
 
 and as plain categories $`B(\mathbb{N}) \not\simeq B(\mathbb{Z})`$: the monoid $`\mathbb{N}`$ is *not* the group $`\mathbb{Z}`$ (you cannot subtract in $`\mathbb{N}`$). The completed objects coincide; the originals do not. Nothing was lost in the embedding itself ($`\mathbb{N}`$ is cancellative, so $`\mathbb{N}\hookrightarrow\mathbb{Z}`$ is injective) — and still the upstream carriers are different worlds.
 
@@ -93,9 +93,9 @@ and as plain categories $`B(\mathbb{N}) \not\simeq B(\mathbb{Z})`$: the monoid $
 
 **The bridge.** A *carrier reconstruction certificate* is one atlas row. Its fields are:
 
-$$
+```math
 \big(\underbrace{\text{source}}_{\text{where you stand}},  \underbrace{\text{construction}}_{\text{the move}},  \underbrace{\text{target}}_{\text{far shore}},  \underbrace{\text{comparison map}}_{\text{the dock}},  \underbrace{\text{strength}}_{\text{how good}},  \underbrace{\text{preserved}}_{\text{arrived intact}},  \underbrace{\text{lost}}_{\text{left behind}},  \underbrace{\text{status}}_{\text{epistemic label}},  \underbrace{\text{evidence}}_{\text{code/proof}}\big)
-$$
+```
 
 The **strength** field is a fixed vocabulary, strongest to weakest:
 
@@ -121,15 +121,15 @@ Three real rows, read straight off the atlas (grounding the vocabulary):
 
 **The bridge.** On the adeles $`\mathbb{A} = \mathbb{A}_{\mathbb{Q}}`$, adelic Poisson summation reads
 
-$$
+```math
 \sum_{q\in\mathbb{Q}} f(q)  =  \sum_{q\in\mathbb{Q}} \widehat{f}(q), \qquad f \in \mathcal{S}(\mathbb{A}) = \mathcal{S}(\mathbb{R}) \otimes_{\mathrm{alg}} \mathcal{S}(\mathbb{A}_f),
-$$
+```
 
 where $`\widehat{f}`$ is the adelic Fourier transform. Feeding the canonical Tate test function — a Gaussian at the real place times $`\prod_p \mathbf{1}_{\mathbb{Z}_p}`$ — through the idelic Mellin integral reproduces the completed zeta integrand,
 
-$$
+```math
 Z_{\mathbb{R}} \left(e^{-\pi x^2}, s\right) = \pi^{-s/2} \Gamma(s/2) =: \Gamma_{\mathbb{R}}(s), \qquad \Gamma_{\mathbb{R}}(s) \zeta(s) \ \text{ for } \mathrm{Re}(s) \gt  1.
-$$
+```
 
 Each symbol is a reading on a carrier: the left-hand Mellin integral is taken on the real place, $`\mathbf{1}_{\mathbb{Z}_p}`$ is the unit-ball indicator on $`\mathbb{Q}_p`$, and the product assembles the archimedean and finite places into one adelic statement.
 
@@ -143,19 +143,19 @@ Each symbol is a reading on a carrier: the left-hand Mellin integral is taken on
 
 **The bridge.** Draw a line through the dependency chain:
 
-$$
+```math
 \underbrace{B(\mathbb{N}) \to \mathbb{Z} \to \mathbb{Q} \to \mathbb{Q}(i) \to \mathbb{C}, \quad \lbrace \mathbb{Z}/n\mathbb{Z}\rbrace  \to \widehat{\mathbb{Z}} \to \mathbb{A}_f \to \mathbb{A}_{\mathbb{Q}}, \quad \widehat{\mathbb{Z}}^{\vee} \cong \mathbb{Q}/\mathbb{Z}}_{\textbf{CLOSED — classical theorems, realized as exact finite source charts}}
-$$
+```
 
-$$
+```math
 \Big\downarrow \ \textbf{[FIREWALL]}
-$$
+```
 
-$$
+```math
 \underbrace{\text{carrier} \Rightarrow \text{source-derived PSD Weil form} \Rightarrow \text{RH}}_{\textbf{OPEN}}
-$$
+```
 
-Everything above the line is **CLOSED** and realized exactly. SUCC's four genuine additions, all living *above* the firewall, are: (i) the **typed certificate schema** — the manifest format itself; (ii) the **proof-access taxonomy** — classifying a target's reachability as a property of the triple (Source, Target, Tools), see [[Proof Access and Method|Proof-Access-and-Method]]; (iii) the **no-ghost gluing** — a discipline that forbids stitching local charts into a global claim that no honest observer could have reached; and (iv) **exact finite source charts with preserved counterexamples** — code that keeps its own refuting cases rather than quietly deleting them.
+Everything above the line is **CLOSED** and realized exactly. SUCC's four genuine additions, all living *above* the firewall, are: (i) the **typed certificate schema** — the manifest format itself; (ii) the **proof-access taxonomy** — classifying a target's reachability as a property of the triple (Source, Target, Tools), see [[Proof-Access-and-Method]]; (iii) the **no-ghost gluing** — a discipline that forbids stitching local charts into a global claim that no honest observer could have reached; and (iv) **exact finite source charts with preserved counterexamples** — code that keeps its own refuting cases rather than quietly deleting them.
 
 **The precise statement.** From the [README](https://github.com/femboy2112/SUCC/blob/main/README.md): *Classical reconstructions … are closed and realized exactly. SUCC's own contributions are the typed certificate schema, the proof-access taxonomy, the no-ghost gluing, and the exact finite source charts with preserved counterexamples.* **Status: the classical layer is CLASSICAL; the four contributions are SUCC's organizational/finite-exact work, not new classical theorems.** The downstream Tate/Weil/RH application has only *scoped* high-subspace and short-window positivity results; the low Schur sign, the low/high resolvent coupling, the $`\lambda \downarrow 0`$ behaviour, and the source $`\to`$ Weil typed morphism all remain **OPEN**.
 
@@ -167,21 +167,21 @@ Everything above the line is **CLOSED** and realized exactly. SUCC's four genuin
 
 **The bridge.** Write the quantity the whole number-theoretic program ultimately cares about. For every fixed nonzero integer $`h`$, form the signed Weyl sum over the source orbit $`U_n`$,
 
-$$
+```math
 S_N(h)  =  \sum_{n \le N} e\big(h U_n\big), \qquad e(x) := \exp(2\pi i x),
-$$
+```
 
 and the central **gate** is the cancellation statement
 
-$$
+```math
 S_N(h)  =  o(N) \qquad \text{for every fixed } h \ne 0.
-$$
+```
 
 This gate is **UNPROVEN**. It is *not* the same as the absolute-modulus bound that *has* been proved,
 
-$$
+```math
 |S_N(h)|  \le  N - O(\log N) \quad\Longrightarrow\quad \frac{|S_N(h)|}{N} \le 1 - O \left(\tfrac{\log N}{N}\right) \to 1,
-$$
+```
 
 which normalizes to $`1`$, not to $`0`$. A bound that says "no bigger than almost-everything" is an **absolute-modulus bound** and gives you **no cancellation**; only $`o(N)`$ is cancellation. On the Weil side, the parallel refusal is sharp: the completed $`\zeta`$ Weil distribution is *negative* on an explicit test bump, with an exact certificate $`W \lt  -\tfrac{19}{75}`$ (claim CTW-12, **REFUTED** as a positivity shortcut), and self-duality plus Euler factors plus normalized poles provably do **not** force positivity (CTW-13, **REFUTED**).
 
@@ -192,13 +192,13 @@ which normalizes to $`1`$, not to $`0`$. A bound that says "no bigger than almos
 - **RH PROVED: NO.** The Riemann Hypothesis is **OPEN**. No construction in this repository yields completed Weil positivity or an RH proof, and *no nontrivial zero positions of $`\zeta`$ are used as construction inputs* anywhere.
 - Finite numerical agreement, however precise, is **never** a proof certificate; a colimit or $`\omega`$-limit is an ideal limit, **not** completed infinite computation; and a positive Hilbert/measure/Gram covariance is **never** identified with the signed completed Weil form.
 
-The analogy is kept faithful on purpose: the dock reaches the Weil island, but the last bridge is not built, and a positive-looking reading at the dock is cargo that counterfeits carry too. See [[The Riemann Connection|The-Riemann-Connection]] for why this border is exactly where it is, and [[The Pi Normality Program|The-Pi-Normality-Program]] for the gate in its own setting.
+The analogy is kept faithful on purpose: the dock reaches the Weil island, but the last bridge is not built, and a positive-looking reading at the dock is cargo that counterfeits carry too. See [[The-Riemann-Connection]] for why this border is exactly where it is, and [[The-Pi-Normality-Program]] for the gate in its own setting.
 
 ---
 
 ## Where to go next
 
-- [[Proof Access and Method|Proof-Access-and-Method]] — the (Source, Target, Tools) taxonomy and the steelman–crucible–verdict discipline that labels every claim above.
-- [[The Riemann Connection|The-Riemann-Connection]] — the downstream application, and a closer look at the firewall between positivity and RH.
-- [[The Pi Normality Program|The-Pi-Normality-Program]] — the signed Weyl-sum gate $`S_N(h)=o(N)`$ in the setting where it is studied.
-- [[Navigating the Research|Navigating-the-Research]] and the [[Glossary|Glossary]] — the map of the repository and the exact definitions of every term used here.
+- [[Proof-Access-and-Method]] — the (Source, Target, Tools) taxonomy and the steelman–crucible–verdict discipline that labels every claim above.
+- [[The-Riemann-Connection]] — the downstream application, and a closer look at the firewall between positivity and RH.
+- [[The-Pi-Normality-Program]] — the signed Weyl-sum gate $`S_N(h)=o(N)`$ in the setting where it is studied.
+- [[Navigating-the-Research]] and the [[Glossary]] — the map of the repository and the exact definitions of every term used here.

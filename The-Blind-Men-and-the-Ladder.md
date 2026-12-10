@@ -42,9 +42,9 @@ The two touches point at two real mathematical objects.
 
 **RH, finitely.** The Riemann zeta function starts life as
 
-$$
+```math
 \zeta(s)  =  \sum_{n=1}^{\infty} \frac{1}{n^{s}},
-$$
+```
 
 a sum that only converges when $`\mathrm{Re}(s) \gt  1`$. For $`\mathrm{Re}(s) \le 1`$ the series diverges — and yet analytic continuation extends $`\zeta(s)`$ to a single well-defined function on the whole plane, with just one puncture (a simple pole at $`s = 1`$). That is exactly the tension the author felt: the written-down object blows up, but a coherent finite reading exists. The "line others miss" is, literally, $`\mathrm{Re}(s) = \tfrac12`$ — and, figuratively, the argument that would pin the zeros to it.
 
@@ -78,9 +78,9 @@ The claim is not that solving the bottom rung hands you the top. It is that the 
 
 Writing the felt difficulties as exponents of one notional "RH unit" of hardness:
 
-$$
+```math
 \underbrace{\sqrt{\text{RH}}}_{\text{π-normality}}   \lt    \underbrace{\text{RH}}_{\text{RH}}   \lt    \underbrace{\text{RH}^{2}}_{\text{Collatz}}.
-$$
+```
 
 Read it as a ladder where each rung *squares* the hardness of the one below. The exponents $`\tfrac12, 1, 2`$ are a **feeling about relative difficulty**, not measured quantities — the author is reporting a sense of scale, not a theorem about complexity classes. What the picture buys you is a *priority*: forge at the bottom. And that priority is where the repository's real, active frontier sits — the π program. The felt ordering and the actual research focus agree, which is a consistency check, not a proof.
 
@@ -115,9 +115,9 @@ Write $`x`$ for the starting odd number and $`y`$ for the odd number you eventua
 
 Then the trajectory satisfies exactly:
 
-$$
-\boxed{ y\cdot 2^{m}  =  x\cdot 3^{ n+1}  +  3^{ n}  +  \sum_{k=0}^{n-1} 3^{ n-1-k} 2^{ F(k)} }
-$$
+```math
+y\cdot 2^{m}  =  x\cdot 3^{ n+1}  +  3^{ n}  +  \sum_{k=0}^{n-1} 3^{ n-1-k} 2^{ F(k)}
+```
 
 Every symbol ties back to the picture:
 
@@ -130,15 +130,15 @@ Every symbol ties back to the picture:
 
 - $`x = 3`$: the run $`3 \to 5 \to 1`$ has $`2`$ odd-steps, so $`n = 1`$, with signal $`f=[1]`$ (so $`F(0)=1`$), $`m=5`$, $`y=1`$.
 
-$$
+```math
 3\cdot 3^{2} + 3^{1} + \big(3^{0}\cdot 2^{1}\big)  =  27 + 3 + 2  =  32  =  2^{5}. \checkmark
-$$
+```
 
 - $`x = 7`$: the run $`7 \to 11 \to 17 \to 13 \to 5 \to 1`$ has $`5`$ odd-steps, so $`n = 4`$, with signal $`f=[1,1,2,3]`$ — its partial sums $`1,\ 1+1,\ 1+1+2,\ 1+1+2+3`$ are the exponents $`F=[1,2,4,7]`$ — and $`m = 1+1+2+3+4 = 11`$ (the signal, plus the final step's valuation $`4`$), $`y=1`$.
 
-$$
+```math
 7\cdot 3^{5} + 3^{4} + \big(3^{3}2^{1} + 3^{2}2^{2} + 3^{1}2^{4} + 3^{0}2^{7}\big)  =  1701 + 81 + 266  =  2048  =  2^{11}. \checkmark
-$$
+```
 
 ### The precise statement and its status
 
@@ -146,9 +146,9 @@ $$
 
 The entries $`f_k`$ of the signal are **not free parameters you get to choose.** Each one is *forced* by arithmetic: at the $`k`$-th odd number $`n_k`$ in the trajectory, the number of twos you divide out is
 
-$$
+```math
 v_2\big(3n_k + 1\big)  =  \text{the exact power of } 2 \text{ dividing } 3n_k+1,
-$$
+```
 
 and $`n_k`$ itself is determined by everything that came before. You don't pick the exponents; the number does. That forced, nonlinear coupling between the valuations and the trajectory **is the entire elephant** — it is exactly why Collatz sits at the top of the ladder ("RH-squared"): the coupling is more violent than anything in the zeta story.
 
@@ -160,14 +160,14 @@ and $`n_k`$ itself is determined by everything that came before. You don't pick 
 
 The three touches on this page set up everything that follows. The RH tension (the divergent-but-meaningful series) is picked up and taken apart carefully in the RH pages; the "lowest rung" — why π-normality is the deliberate current focus, and exactly what its still-**unproven** gate says — is the subject of the π pages. For reference, that gate asks, with $`e(x) := \exp(2\pi i x)`$, whether
 
-$$
+```math
 \sum_{n \le N} e\big(h U_n\big) = o(N) \quad \text{for every } h \neq 0,
-$$
+```
 
 and it is **OPEN** — nothing here, and nothing in the repository, has proved it. (A modulus-size bound such as $`N - O(\log N)`$, which normalizes to $`1`$, is *not* a cancellation result of this kind and must never be mistaken for one.)
 
 - Back to [[Home]]
-- Next (the middle rung): [[The Top Hat and the Rabbit — RH|The-RH-Mountain-II-The-Top-Hat-and-the-Rabbit]]
-- The lowest rung, where the tools get forged: [[Boots and Jacket — π-normality|Why-Pi-The-Forge]]
+- Next (the middle rung): [[The-RH-Mountain-II-The-Top-Hat-and-the-Rabbit]]
+- The lowest rung, where the tools get forged: [[Why-Pi-The-Forge]]
 
 *This page renders the author's own words and mental pictures (Concepts 00–02 of the analogy provenance ledger). The math is the brush describing the vibe, except in Concept 02, which is a verified classical identity. It promotes nothing the repository has not earned: π-normality OPEN, RH OPEN (RH proved: NO), Collatz OPEN.*

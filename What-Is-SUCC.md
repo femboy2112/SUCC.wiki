@@ -10,14 +10,14 @@ A word about how this wiki reads every concept. The project's single strongest c
 
 ### The rest of this wiki
 
-- [[The Finite Observer|The-Finite-Observer]] — the observer, the observation stage, and the successor dynamics.
-- [[Carriers and Lawful Transport|Carriers-and-Lawful-Transport]] — how a lawful interface to a larger number system is built from smaller ones.
-- [[Proof Access and Method|Proof-Access-and-Method]] — what a finite observer can reach, and how claims are graded.
-- [[The Pi Normality Program|The-Pi-Normality-Program]] — the working moonshot, its one open gate, and the next probe.
-- [[The Genesis Intuition|The-Genesis-Intuition]] — the circle → line → triangle / φ⁻¹ / γ motivating picture.
-- [[The Riemann Connection|The-Riemann-Connection]] — the firewalled downstream application to RH.
-- [[Navigating the Research|Navigating-the-Research]] — how to find any result in the repository.
-- [[Glossary|Glossary]] — the jargon, defined once and gently.
+- [[The-Finite-Observer]] — the observer, the observation stage, and the successor dynamics.
+- [[Carriers-and-Lawful-Transport]] — how a lawful interface to a larger number system is built from smaller ones.
+- [[Proof-Access-and-Method]] — what a finite observer can reach, and how claims are graded.
+- [[The-Pi-Normality-Program]] — the working moonshot, its one open gate, and the next probe.
+- [[The-Genesis-Intuition]] — the circle → line → triangle / φ⁻¹ / γ motivating picture.
+- [[The-Riemann-Connection]] — the firewalled downstream application to RH.
+- [[Navigating-the-Research]] — how to find any result in the repository.
+- [[Glossary]] — the jargon, defined once and gently.
 
 ---
 
@@ -27,9 +27,9 @@ A word about how this wiki reads every concept. The project's single strongest c
 
 **The bridge.** The framework separates five *levels*, and asks which maps between them are faithful:
 
-$$
+```math
 \text{physical carrier} \longrightarrow \text{causal record} \longrightarrow \text{semantic representation} \longrightarrow \text{mathematical structure} \longrightarrow \text{global report}.
-$$
+```
 
 Each arrow is a different *kind* of thing. A **physical carrier** is a system with dynamics and a measuring instrument. A **causal record** is the ordered, provenance-tagged list of outcomes — not the same object as the observer's physical state. A **semantic representation** is a revisable model. A **mathematical structure** is formally defined objects and proofs. A **global report** is an invariant extracted from a *completed* history, with explicit axioms and domains. The theory's central question is literally: *which of these arrows are faithful, causal, regular, computable, and justified?* ([FOUNDATIONS §1](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)).
 
@@ -43,33 +43,33 @@ Each arrow is a different *kind* of thing. A **physical carrier** is a system wi
 
 **The bridge.** A finite recorded stage is written
 
-$$
+```math
 O_n = (\text{events through } n,\ \text{source journal},\ \text{field context},\ \text{admissible probes}),
-$$
+```
 
 and the observation **successor** arrow is
 
-$$
+```math
 O_n \longrightarrow O_{n+1},
-$$
+```
 
 which *appends a realized event*. Read the tuple as the notebook: the first slot is what you have seen, the second is the provenance of each sighting, the third is the world you are currently measuring in, the fourth is what you are still permitted to do. The arrow is the pen moving one line down. Transformations of the representation may be invertible or lossy, but **erasing a derived residual is not erasing the original observed fact** ([FOUNDATIONS §2](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)). This additive successor has a multiplicative/dilation companion the project calls **FUCC**; the two appear together as the "successor/FUCC dynamics" and are related along prime powers by $`V_p S_d = S_{pd} V_p`$ ([ARCHITECTURE](https://github.com/femboy2112/SUCC/blob/main/docs/ARCHITECTURE.md)).
 
 What happens "at the end of time"? The theory is scrupulous here. The *ideal* limit of the growing notebook, and a *report* read off that limit, are two different operations:
 
-$$
+```math
 O_\omega = \mathrm{colim}_{n\lt \omega} O_n, \qquad R_{\omega+1} = \mathsf{Report}(O_\omega).
-$$
+```
 
 $`O_\omega`$ is a colimit of compatible records; $`R_{\omega+1}`$ is a *new typed operation* that may need its own axioms, topology, or theorem to mean anything.
 
 **The precise statement.** **STATUS: CLASSICAL (for the limit theorem) / proposed typed structure (for the stages).** A colimit $`O_\omega`$ is an **ideal** limit; it is **NOT** physical infinite elapsed computation, and the word "report" supplies no positive sign and no theorem by itself ([FOUNDATIONS §5](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)). The one sharp theorem in the neighborhood is classical compactness for an increasing chain of first-order theories $`T_n`$:
 
-$$
+```math
 \Big(\bigcup_{n\lt \omega} T_n\Big) \vdash_{\mathrm{finite}} \varphi \iff \exists  n\lt \omega:\ T_n \vdash_{\mathrm{finite}} \varphi.
-$$
+```
 
-**Boundary:** every finite proof uses finitely many axioms, all already present at some finite stage — a *formal limit manufactures no new finitary proofs*. See [[The Finite Observer|The-Finite-Observer]].
+**Boundary:** every finite proof uses finitely many axioms, all already present at some finite stage — a *formal limit manufactures no new finitary proofs*. See [[The-Finite-Observer]].
 
 ---
 
@@ -79,15 +79,15 @@ $$
 
 **The bridge.** Start with an arithmetic source — a sequence $`a(n)`$ normalized so $`a(1)=1`$ — and form its *causal Dirichlet logarithm* $`b = \log_* a`$ (reconstructible by $`a = \exp_* b`$). At two independent primes $`p, q`$,
 
-$$
+```math
 b(pq) = a(pq) - a(p) a(q).
-$$
+```
 
 Read $`b`$ as "the genuinely *new* information at this index, beyond what the primes already explained." For real zeta-like data, $`b(6) = 0`$ **but** $`a(6) = 1`$: the value at $`6`$ is nonzero, yet there is nothing new there — the composite $`6`$ was fully explained by the primitive channels at $`2`$ and $`3`$. Now feed in a deliberate counterfeit, $`a(6) = 2`$. It gives $`b(6) = 1`$: the forgery announces itself as spurious "new" structure exactly where none should exist ([FOUNDATIONS §2](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)). The same instinct appears geometrically: for a finite source with coordinate ring $`R`$ and a set $`B`$ of still-possible states, the *currently justified* zeros are
 
-$$
+```math
 I(B) = \lbrace   f \in R : f(s) = 0 \text{ for every } s \in B  \rbrace ,
-$$
+```
 
 and shrinking the possibilities ($`B' \subseteq B`$) can only *add* justified identities ($`I(B) \subseteq I(B')`$) — learning narrows the world ([FOUNDATIONS §0](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)).
 
@@ -101,17 +101,17 @@ and shrinking the possibilities ($`B' \subseteq B`$) can only *add* justified id
 
 **The bridge.** The central carriers are
 
-$$
+```math
 \mathbb{N},\ \mathbb{Z},\ \mathbb{Q},\ \mathbb{R},\ \mathbb{C},\ \widehat{\mathbb{Z}},\ \mathbb{Q}_p,\ \mathbb{A}_f,\ \mathbb{A}_{\mathbb{Q}},
-$$
+```
 
 together with groups, rings, fields, topological spaces, categories, and their structure-preserving maps. Read this list as a progression of "places," each reached from earlier ones by an *explicitly justified* operation: group completion, localization, quotients and gluing, Cauchy and topological completion, inverse and direct limits, Yoneda reconstruction, Pontryagin duality, and Fourier / Mellin / Poisson transport ([README, "central mathematical objects"](https://github.com/femboy2112/SUCC/blob/main/README.md)). The discipline is to never blur the original smaller carrier, its completion, a proper embedding, a quotient, a categorical equivalence, an isomorphism of one structure, and a finite executable representation of a single point:
 
-$$
+```math
 \textbf{An equivalence between completed objects} \ \neq\ \textbf{the original smaller carriers were already equivalent.}
-$$
+```
 
-**The precise statement.** **STATUS: CLASSICAL reconstructions are CLOSED and realized exactly.** Group completion, localization, profinite/CRT limits, completion, adeles, Pontryagin duality, adelic Poisson, and idelic Mellin are settled classical mathematics, implemented as exact finite *source charts* ([README, "Established vs. open"](https://github.com/femboy2112/SUCC/blob/main/README.md)). SUCC's own contribution is the bookkeeping around them: a typed *carrier reconstruction certificate* recording construction, comparison map, strength, what is preserved, what is lost, status, and evidence. **Boundary:** this is honest classical algebra plus a disciplined interface layer — it does not, by itself, yield any arithmetic theorem downstream. Full detail: [[Carriers and Lawful Transport|Carriers-and-Lawful-Transport]] and the [Carrier Atlas](https://github.com/femboy2112/SUCC/blob/main/docs/CARRIER_ATLAS.md).
+**The precise statement.** **STATUS: CLASSICAL reconstructions are CLOSED and realized exactly.** Group completion, localization, profinite/CRT limits, completion, adeles, Pontryagin duality, adelic Poisson, and idelic Mellin are settled classical mathematics, implemented as exact finite *source charts* ([README, "Established vs. open"](https://github.com/femboy2112/SUCC/blob/main/README.md)). SUCC's own contribution is the bookkeeping around them: a typed *carrier reconstruction certificate* recording construction, comparison map, strength, what is preserved, what is lost, status, and evidence. **Boundary:** this is honest classical algebra plus a disciplined interface layer — it does not, by itself, yield any arithmetic theorem downstream. Full detail: [[Carriers-and-Lawful-Transport]] and the [Carrier Atlas](https://github.com/femboy2112/SUCC/blob/main/docs/CARRIER_ATLAS.md).
 
 ---
 
@@ -121,13 +121,13 @@ $$
 
 **The bridge.** Reachability is a property of a **triple**
 
-$$
+```math
 (\text{Source},\ \text{Target},\ \text{Tools}),
-$$
+```
 
 sorted into four classes: **SimpleField**, **IdealHardField**, **FuckedField**, and **Unresolved**. Read them as "straightforward with these tools," "reachable only in an idealized/limiting sense," "provably blocked for this specific source/tool contract," and "not yet decided." The taxonomy comes with calibration examples (a Kleene-tree IdealHard case, a noncompact Fucked case, phantom source-maps) and a no-ghost discipline that refuses to mark a *merely possible* path as a *performed* one ([Observer & Proof-Access Foundations](https://github.com/femboy2112/SUCC/blob/main/docs/OBSERVER_PROOF_ACCESS.md)).
 
-**The precise statement.** **STATUS: the four-class taxonomy and its fidelity criterion are exact (PROVED LOCAL / TESTED MODEL at the stated finite scope).** **Boundary:** "toolkit-relative dark" is explicitly *not* an impossibility theorem, and — read this twice — **RH is left Unresolved, not Fucked, pending a theorem** ([README](https://github.com/femboy2112/SUCC/blob/main/README.md)). Observer-reachability detects *invented* endpoints; it supplies no elapsed-time, cost, probability, or visit-frequency count. See [[Proof Access and Method|Proof-Access-and-Method]].
+**The precise statement.** **STATUS: the four-class taxonomy and its fidelity criterion are exact (PROVED LOCAL / TESTED MODEL at the stated finite scope).** **Boundary:** "toolkit-relative dark" is explicitly *not* an impossibility theorem, and — read this twice — **RH is left Unresolved, not Fucked, pending a theorem** ([README](https://github.com/femboy2112/SUCC/blob/main/README.md)). Observer-reachability detects *invented* endpoints; it supplies no elapsed-time, cost, probability, or visit-frequency count. See [[Proof-Access-and-Method]].
 
 ---
 
@@ -137,21 +137,21 @@ sorted into four classes: **SimpleField**, **IdealHardField**, **FuckedField**, 
 
 **The bridge.** Fix the convention $`e(x) := \exp(2\pi i x)`$ — a point running around the unit circle. The engine is one authentic BBP recurrence that spells out π's base-16 digits:
 
-$$
+```math
 r(n) = \frac{4}{8n-7} - \frac{2}{8n-4} - \frac{1}{8n-3} - \frac{1}{8n-2}, \qquad U_0 = 0, \qquad U_{n+1} = 16 U_n + r(n+1),
-$$
+```
 
 where the $`U_n`$ are exact unwrapped rationals and the observations are their fractional parts $`\lbrace U_n\rbrace `$. For a fixed nonzero integer $`h`$, form the **signed Weyl sum**
 
-$$
+```math
 S_N(h) := \sum_{n \le N} e(h U_n) \qquad (\text{written } \widehat S_N(h) \text{ in the frontier doc}).
-$$
+```
 
 Think of $`S_N(h)`$ as $`N`$ little arrows on the circle, one per digit-step: if the digits are genuinely uniform the arrows point every which way and *cancel*, so the sum stays much smaller than $`N`$. The whole program rests on one equivalence:
 
-$$
+```math
 \pi \text{ is base-16 normal} \iff S_N(h) = o(N) \ \text{ for every fixed nonzero integer } h.
-$$
+```
 
 This "the arrows cancel" condition, $`S_N(h) = o(N)`$, is **the gate** ([π selected-categorical frontier](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md)).
 
@@ -163,7 +163,7 @@ This "the arrows cancel" condition, $`S_N(h) = o(N)`$, is **the gate** ([π sele
   **Read the firewall carefully:** this is a *modulus upper bound*, its normalized value tends to $`1`$, and it is explicitly **NOT** $`S_N(h)=o(N)`$. The onset constant $`J_0`$ is proved to exist but is **not effective** (no number is extracted). A later integer-branch argument improves the coefficient $`1/1250`$ to $`1/29`$ — still a constant improvement only, still not $`o(N)`$.
 - **The gate is OPEN.** $`S_N(h) = o(N)`$ is **UNPROVEN.** It is not proved, not "likely," not "nearly proved." The narrowest sufficient target on record is a *selected-source* collision estimate — whether $`K_p(1) = p^{o(1)}`$ holds on all sufficiently large good primes at scale $`c = 2/5`$ (SCE-07) — and that is itself **OPEN and UNVERIFIED** ([README](https://github.com/femboy2112/SUCC/blob/main/README.md); [frontier](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md)).
 
-**Boundary:** **π base-16 normality is OPEN, π base-3 normality is OPEN**, and nothing here touches the *independence* of π-normality from PA/ZFC. Finite numerical agreement is **never** a proof certificate. Full story: [[The Pi Normality Program|The-Pi-Normality-Program]].
+**Boundary:** **π base-16 normality is OPEN, π base-3 normality is OPEN**, and nothing here touches the *independence* of π-normality from PA/ZFC. Finite numerical agreement is **never** a proof certificate. Full story: [[The-Pi-Normality-Program]].
 
 ---
 
@@ -183,25 +183,25 @@ This "the arrows cancel" condition, $`S_N(h) = o(N)`$, is **the gate** ([π sele
 
 **The bridge.** The sharp classical object is Suzuki's even screw function, whose mixed second derivative is the Weil distribution:
 
-$$
+```math
 K_\Psi(t,u) = \Psi(t) + \Psi(u) - \Psi(t-u), \qquad \partial_t\partial_u K_\Psi = \Psi''(t-u) = W_{\mathrm{Weil}}(t-u).
-$$
+```
 
 Separately, any positive semantic evidence law has an exponential-family normalizer $`Z(\theta) = \sum_n a(n) e^{\theta \cdot v(n)}`$ whose Hessian is a covariance, hence positive semidefinite:
 
-$$
+```math
 \nabla^2 \log Z = \mathrm{Cov}(v,v) \succeq 0.
-$$
+```
 
 Here is the trap, made explicit. **Pointwise positive curvature is not positive-definite correlation.** Take $`\Psi(t) = t^4`$: nonnegative, convex, yet its two-time Gram at $`t = \pm 1`$ is
 
-$$
+```math
 \begin{pmatrix} 2 & -14 \cr -14 & 2 \end{pmatrix}
-$$
+```
 
 , with determinant $`-192 \lt  0`$ — *not* positive-definite ([FOUNDATIONS §3](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)).
 
-**The precise statement.** **STATUS: the screw-function identity is CLASSICAL; the RH-equivalent positivity is NOT established.** Global positive-definiteness of the completed kernel is RH-equivalent and remains an *independent missing theorem* ([FOUNDATIONS §3, §7](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)). **Boundary, stated as plainly as the repository does: the Riemann Hypothesis is OPEN — RH PROVED: NO.** No carrier equivalence in this repository produces Weil positivity; **fake arithmetic sources reproduce the cheap positive covariance**, so a positive physical/semantic/Gram covariance is *never silently identified* with the signed completed Weil form; and **no nontrivial zero positions of ζ are used as construction inputs** ([README, Status](https://github.com/femboy2112/SUCC/blob/main/README.md)). See [[The Riemann Connection|The-Riemann-Connection]].
+**The precise statement.** **STATUS: the screw-function identity is CLASSICAL; the RH-equivalent positivity is NOT established.** Global positive-definiteness of the completed kernel is RH-equivalent and remains an *independent missing theorem* ([FOUNDATIONS §3, §7](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)). **Boundary, stated as plainly as the repository does: the Riemann Hypothesis is OPEN — RH PROVED: NO.** No carrier equivalence in this repository produces Weil positivity; **fake arithmetic sources reproduce the cheap positive covariance**, so a positive physical/semantic/Gram covariance is *never silently identified* with the signed completed Weil form; and **no nontrivial zero positions of ζ are used as construction inputs** ([README, Status](https://github.com/femboy2112/SUCC/blob/main/README.md)). See [[The-Riemann-Connection]].
 
 ---
 
@@ -211,20 +211,20 @@ $$
 
 **The bridge.** Claims are graded with labels including **CLASSICAL**, **PROVED (LOCAL)**, **TESTED MODEL** (finite-tested only), **HYPOTHESIS**, **CONDITIONAL**, **UNVERIFIED**, **OPEN**, and **REFUTED** ([ARCHITECTURE](https://github.com/femboy2112/SUCC/blob/main/docs/ARCHITECTURE.md); [CLAIM_LEDGER](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_LEDGER.md)). Proposals earn their label through the **steelman → crucible → verdict** loop: reconstruct the strongest faithful reading, attack it adversarially *with a receipt* (a counterexample, a cited theorem, a ledger REFUTED entry, or a typed contradiction), and only then record a labeled verdict ([METHOD](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md)). A genuine example of a clean **PROVED** result, independent of RH, is the data-processing inequality the project realizes as an exact finite module: for any stochastic readout $`C`$ and any two evidence laws $`p, q`$,
 
-$$
+```math
 \mathrm{TV}(Cp, Cq) \le \mathrm{TV}(p, q),
-$$
+```
 
 i.e. post-processing can only *lose* distinguishability, never create it ([FOUNDATIONS §4](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md)).
 
-**The precise statement.** **STATUS: this is the project's standing method, not a result.** **Boundary:** a label is a promise about *scope*. "Lean kernel authority" covers only the finite lemmas explicitly formalized and does **not** propagate to a neighboring unformalized theorem; finite numerical precision is not a proof certificate unless backed by rigorous error bounds or sound interval arithmetic. To look anything up by name, use the [mathematical memory index](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/INDEX.md) and the [Claim Index](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_INDEX.md); see [[Navigating the Research|Navigating-the-Research]].
+**The precise statement.** **STATUS: this is the project's standing method, not a result.** **Boundary:** a label is a promise about *scope*. "Lean kernel authority" covers only the finite lemmas explicitly formalized and does **not** propagate to a neighboring unformalized theorem; finite numerical precision is not a proof certificate unless backed by rigorous error bounds or sound interval arithmetic. To look anything up by name, use the [mathematical memory index](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/INDEX.md) and the [Claim Index](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_INDEX.md); see [[Navigating-the-Research]].
 
 ---
 
 ## Where to go next
 
-- [[The Finite Observer|The-Finite-Observer]] — meet the observer, the stage $`O_n`$, and the successor/FUCC dynamics up close.
-- [[The Pi Normality Program|The-Pi-Normality-Program]] — the gate $`S_N(h)=o(N)`$, what is proved around it, and why it is still open.
-- [[Proof Access and Method|Proof-Access-and-Method]] — the reachability taxonomy and the steelman–crucible–verdict discipline.
-- [[Glossary|Glossary]] — every term on this page, defined once and gently.
+- [[The-Finite-Observer]] — meet the observer, the stage $`O_n`$, and the successor/FUCC dynamics up close.
+- [[The-Pi-Normality-Program]] — the gate $`S_N(h)=o(N)`$, what is proved around it, and why it is still open.
+- [[Proof-Access-and-Method]] — the reachability taxonomy and the steelman–crucible–verdict discipline.
+- [[Glossary]] — every term on this page, defined once and gently.
 ---
