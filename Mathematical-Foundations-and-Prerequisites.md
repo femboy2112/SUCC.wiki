@@ -2,7 +2,7 @@
 
 *Status: π base-16 normality is OPEN and the Riemann Hypothesis is OPEN; nothing on this page or the pages it indexes changes that. This is an orientation and a reading guide to the foundational articles of Observational SUCC — the part of the theory that stands on its own, before any downstream application to prime numbers.*
 
-This is the fourth of the wiki's main entrances. It collects the articles that build Observational SUCC from the ground up: what a knower is, what a carrier is, how claims earn their status labels, and how the author's physical and semantic intuitions are kept rigorously separate from the mathematics they motivate. If the [[Current-Research-Frontiers]] entrance is about the open problems the theory reaches toward, this entrance is about the floor those problems stand on.
+This is one of the wiki's main landing pages. It collects the articles that build Observational SUCC from the ground up: what a knower is, what a carrier is, how claims earn their status labels, and how the author's physical and semantic intuitions are kept rigorously separate from the mathematics they motivate. If the [[Current-Research-Frontiers]] entrance is about the open problems the theory reaches toward, this entrance is about the floor those problems stand on.
 
 A single discipline runs through every article below, and it is worth stating once at the top: **a motivating picture may never promise more certainty than its status label allows.** The foundations are mostly classical mathematics, reorganized around a finite observer; where a construction is only a declared model or an unproved proposal, it says so in plain terms.
 
@@ -66,7 +66,7 @@ When you are ready for the downstream applications — the π-normality program,
 
 ## Where to go next
 
-- [[Home]] — the hub and the eight entrances.
+- [[Home]] — the hub and the starting points.
 - [[Encyclopedia-of-Observational-SUCC]] — the full A–Z and by-domain index of concept articles.
-- [[Current-Research-Frontiers]] — the live, open problems (entrance 5).
+- [[Current-Research-Frontiers]] — the live, open problems.
 - [[Glossary-and-Notation]] — definitions and the symbol table.

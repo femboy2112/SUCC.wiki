@@ -1,6 +1,6 @@
 # Bookset Origin Crosswalk
 
-**Navigation:** previous — [[Supplement: Physics-Metaphor Bodies|Bookset-Supplement-Physics-Metaphor-Bodies]] · parent — [[The-Complete-PRINCIPIA-Bookset]] · see also — [[Theorem-Status-and-Open-Problems]]
+*PRINCIPIA reading path — Part 6 of 6 (appendix). ← Previous: [[Part 5 · Physics-Metaphor Bodies|Bookset-Supplement-Physics-Metaphor-Bodies]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: end of path · See also: [[Theorem-Status-and-Open-Problems]]*
 
 This page is the **acceptance instrument** for the PRINCIPIA bookset. The bookset is a human-readable library assembled from a registry of donor origins (one origin per contributing pull request, plus one non-PR research reference). The registry of record is `docs/principia/SOURCES.tsv`, which lists **209 numbered origins** and the `FQR` research reference. A bookset is complete only if *every* registry origin is accounted for — routed to exactly one volume, chapter group, or supplement row. This table performs that routing and nothing more: it is a coverage ledger, not an argument. No origin is promoted, merged away, or dropped.
 
@@ -265,3 +265,7 @@ Every registry origin in `docs/principia/SOURCES.tsv` is accounted for: **209 nu
 - [[The-Frontier-Ladder-R0-R1-and-TARGET-PS]] — the open arithmetic obligations the proof-spine origins feed.
 
 **Exact repository references:** `docs/principia/SOURCES.tsv` (210 registry rows: 209 numbered origins + FQR); `docs/principia/README.md` (the canonical later-works narrative, which opens at Genesis and stops at the Talisman quintet); `docs/principia/PACKETS.md` (per-origin packet descriptions, lines 134–215 for the Dec-9 bodies); `docs/principia/PROOF_SPINE.md` (TARGET PS, Step 6 equivalence, SP3, R0/R1).
+
+---
+
+*PRINCIPIA reading path — Part 6 of 6 (appendix). ← Previous: [[Part 5 · Physics-Metaphor Bodies|Bookset-Supplement-Physics-Metaphor-Bodies]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: end of path*

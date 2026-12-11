@@ -52,12 +52,12 @@ After the Journey, **[[Navigating-the-Research]]** teaches you how to find and c
 
 ---
 
-## The other entrances
+## Where else to go
 
-This wiki has eight top-level entrances. You are at the first. The others:
+The main starting points, besides this one — the PRINCIPIA first:
 
+- **[[The-Complete-PRINCIPIA-Bookset]]** — the manuscript-first PRINCIPIA, as one reading path: a contents page and six parts (Ancestral Root → Observatoris → Genesis-to-Proof-Spine → Gamma-Coupled Program → Physics-Metaphor supplement → Origin crosswalk), each with previous/next links.
 - **[[Encyclopedia-of-Observational-SUCC]]** — concept-first articles, organized by the theory's own ontology, each readable on its own, with an A–Z index.
-- **[[The-Complete-PRINCIPIA-Bookset]]** — the manuscript-first lineage: the volumes, their reading paths, and the origin-to-chapter crosswalk.
 - **[[Mathematical-Foundations-and-Prerequisites]]** — the finite observer, carriers, proof-access, and the Genesis picture, gathered as a foundations index.
 - **[[Current-Research-Frontiers]]** — the active, open edge: the π-normality program, the firewalled Riemann connection, and the open ladder of rungs.
 - **[[Theorem-Status-and-Open-Problems]]** — the per-claim scoreboard: exact status label and primary reference, row by row.

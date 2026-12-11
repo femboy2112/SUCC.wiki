@@ -2,7 +2,7 @@
 
 *Status: every item on this page is an OPEN research crucible. Base-16 normality of π, the Riemann Hypothesis, a general physical ER=EPR identification, and quantum gravity are all OPEN as of the Main XXVIII integration, and nothing indexed here changes that. The honest one-line status of each frontier is quoted verbatim from the project's authoritative status table below.*
 
-This is the fifth of the wiki's main entrances. It collects the live frontiers of Observational SUCC — the places where the theory is actively reaching toward hard problems and has not arrived. These are not finished results waiting to be written up. They are *crucibles*: proposals that have been steelmanned, attacked, and left with their surviving boundaries recorded in the open. The value of each frontier article is a sharp, honest map of exactly what has been proved, exactly what remains open, and exactly which tempting shortcuts have been closed off.
+This is one of the wiki's main landing pages. It collects the live frontiers of Observational SUCC — the places where the theory is actively reaching toward hard problems and has not arrived. These are not finished results waiting to be written up. They are *crucibles*: proposals that have been steelmanned, attacked, and left with their surviving boundaries recorded in the open. The value of each frontier article is a sharp, honest map of exactly what has been proved, exactly what remains open, and exactly which tempting shortcuts have been closed off.
 
 Two cautions apply to the whole entrance, and they are not disclaimers tacked on at the end — they are the discipline the pages are built to protect:
 
@@ -83,7 +83,7 @@ For the per-claim scoreboard these articles must agree with, see [[What-SUCC-Has
 
 ## Where to go next
 
-- [[Home]] — the hub and the eight entrances.
-- [[Mathematical-Foundations-and-Prerequisites]] — the foundations these frontiers stand on (entrance 4).
+- [[Home]] — the hub and the starting points.
+- [[Mathematical-Foundations-and-Prerequisites]] — the foundations these frontiers stand on.
 - [[Theorem-Status-and-Open-Problems]] — the full per-claim status table.
 - [[Glossary-and-Notation]] — definitions, the symbol table, and the canonical gate statement.

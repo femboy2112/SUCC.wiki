@@ -1,6 +1,6 @@
 # Bookset Vol. 0 — The Ancestral Root
 
-*PRINCIPIA Bookset, Volume 0. Previous: none (this is the oldest layer) · Next: [[Vol. I — Principia Observatoris|Bookset-Vol-I-Principia-Observatoris]] · Index: [[The-Complete-PRINCIPIA-Bookset]] · Hub: [[Home]]*
+*PRINCIPIA reading path — Part 1 of 6. ← Previous: start of path · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 2 · Principia Observatoris|Bookset-Vol-I-Principia-Observatoris]] →*
 
 This volume is the root of the manuscript lineage: the layer the later books inherit from and never replace. It has two parts that are deliberately kept apart. The first is the project's **name** — the hedged homage to Whitehead and Russell's *Principia Mathematica*, carried by exactly one imported classical tool, the ancestral (hereditary-predicate) reachability criterion (origin #263), together with the exact counterexample that explains why the *original* source must stay attached. The second is the project's **substrate** — a handful of pre-Observatoris carrier bridges (#306, #309, #310, #417, #499, #504) that build the zero-seeded four-pole BBP recurrence, the universal successor carrier, the prime-Frobenius tap, and the virtual-gauge circle on which the entire later program runs.
 
@@ -182,4 +182,4 @@ The counterexample converts into a research program: once an observer quotient i
 
 **Related concepts:** [[Proof-Access-and-Method]] · [[Carriers-and-Lawful-Transport]] · [[Reality-Carriers-and-the-Vacuum-Hierarchy]] · [[The-Law-of-Inferential-Dichotomies]] · [[SUCC-FUCC-Duality-and-the-Gamma-Seed]] · [[Authenticated-BBP-and-Selected-Winding]] · [[Source-Authentication-and-Adversarial-Controls]] · [[The-Oily-Macaroni-Principle]]
 
-*Bookset navigation: Previous: none · Next: [[Vol. I — Principia Observatoris|Bookset-Vol-I-Principia-Observatoris]] · Index: [[The-Complete-PRINCIPIA-Bookset]] · Scoreboard: [[What-SUCC-Has-and-Has-Not-Proved]] · [[Glossary-and-Notation]] · [[Home]]*
+*PRINCIPIA reading path — Part 1 of 6. ← Previous: start of path · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 2 · Principia Observatoris|Bookset-Vol-I-Principia-Observatoris]] → · Scoreboard: [[What-SUCC-Has-and-Has-Not-Proved]]*

@@ -14,20 +14,17 @@ This hub reflects the repository state **Main XXVIII (main `40a20286`)**.
 
 ---
 
-## The eight entrances
+## Start here
 
-The wiki is organized around eight entrances. Each links its own landing page, which in turn leads to the detailed articles.
+A few doors in — the **PRINCIPIA first**, because it is the main body of the work:
 
-| # | Entrance | What you find there |
-|---|---|---|
-| 1 | **[[Start-Here-What-Is-Observational-SUCC]]** | The orientation landing: the one-breath definition, the author's own Journey, and the first reading path. Begin here if you are new. |
-| 2 | **[[Encyclopedia-of-Observational-SUCC]]** | Concept-first articles organized by our own ontology and epistemology, plus an A–Z and by-domain index. |
-| 3 | **[[The-Complete-PRINCIPIA-Bookset]]** | The manuscript-first lineage: the volumes, their reading paths, and the origin-to-chapter crosswalk. |
-| 4 | **[[Mathematical-Foundations-and-Prerequisites]]** | The machinery the theory is built on: the finite observer, carriers and lawful transport, proof-access, and the genesis picture. |
-| 5 | **[[Current-Research-Frontiers]]** | Where the work is live: the π-normality program, the Riemann connection, and the open frontier articles. |
-| 6 | **[[Theorem-Status-and-Open-Problems]]** | The per-claim status table — what is proved, tested, conditional, or open — keyed to the claim ledger. |
-| 7 | **[[Glossary-and-Notation]]** | Every load-bearing term defined in three layers, with a dedicated symbol and notation table. |
-| 8 | **[[Historical-and-Technical-References]]** | How to find and verify any result: the discovery layer, the canonical record, provenance, and the Main XXVIII snapshot. |
+- **▶ [[The PRINCIPIA — read it in order|The-Complete-PRINCIPIA-Bookset]]** — the manuscript as one reading path: a contents page and six parts (Ancestral Root → Principia Observatoris → Genesis-to-Proof-Spine → the Gamma-Coupled Program → the Physics-Metaphor supplement → the Origin crosswalk), each with previous/next links.
+- **⭐ [[What SUCC Has and Has Not Proved|What-SUCC-Has-and-Has-Not-Proved]]** — the scoreboard. Read it before trusting any claim; every page defers to it.
+- **[[New here? The one-breath orientation|Start-Here-What-Is-Observational-SUCC]]** — the plain-language entry and the author's own Journey.
+- **[[Encyclopedia of Observational SUCC|Encyclopedia-of-Observational-SUCC]]** — the same theory organized concept-first, with an A–Z and by-domain index.
+- **[[Glossary and Notation|Glossary-and-Notation]]** — every load-bearing term and symbol, in three layers.
+
+The study and reference pages — [[Mathematical Foundations|Mathematical-Foundations-and-Prerequisites]], [[Current Research Frontiers|Current-Research-Frontiers]], [[Theorem Status and Open Problems|Theorem-Status-and-Open-Problems]], and [[Historical and Technical References|Historical-and-Technical-References]] — are in the sidebar.
 
 ---
 

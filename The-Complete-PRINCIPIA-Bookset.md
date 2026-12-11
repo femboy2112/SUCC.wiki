@@ -1,8 +1,8 @@
 # The Complete PRINCIPIA Bookset
 
-*Entrance 3 of 8. Previous: [[Encyclopedia-of-Observational-SUCC]] · Next: [[Mathematical-Foundations-and-Prerequisites]] · Hub: [[Home]]*
+*Contents page of the PRINCIPIA reading path. Read the six parts in order, or jump from the table below; each part carries **← Previous / Next →** links. Hub: [[Home]] · Scoreboard: [[What-SUCC-Has-and-Has-Not-Proved]]*
 
-This page is the entrance to the **PRINCIPIA Bookset** — the manuscript-first side of the project. Where the [[Encyclopedia|Encyclopedia-of-Observational-SUCC]] organizes the theory by *concept*, the bookset preserves the actual historical *lineage*: who wrote what, in what order, inheriting which problem from which earlier manuscript. This is an index and a lineage map. It does **not** contain the chapters themselves; each chapter is a separate page linked below and written in a later tranche.
+This is the **contents page** for the **PRINCIPIA Bookset** — the manuscript-first side of the project. Where the [[Encyclopedia|Encyclopedia-of-Observational-SUCC]] organizes the theory by *concept*, the bookset preserves the actual historical *lineage*: who wrote what, in what order, inheriting which problem from which earlier manuscript. This is the index and lineage map. The six parts themselves are separate pages, listed in reading order below; each carries **← Previous / Next →** links so the whole Principia can be read straight through.
 
 ---
 
@@ -54,22 +54,24 @@ The bookset has a clear chronological spine. Each stage inherits a problem from 
 
 ---
 
-## Volume table of contents
+## The reading path, in order
 
-| Volume | Scope |
-|---|---|
-| [[Bookset-Vol-0-The-Ancestral-Root]] | The *Principia Mathematica* connection, the ancestral-reachability criterion (#263) and its attach-the-source counterexample, and the pre-Observatoris carrier bridges. |
-| [[Bookset-Vol-I-Principia-Observatoris]] | Leah's founding note (#618), the six Astra books (#619), Fable's Second Forge (#620), the Tenacious D synthesis (#622); the target-descent theorem. |
-| [[Bookset-Vol-II-Genesis-to-Proof-Spine]] | Genesis (#690), Intermedia (#691–692), Reflexiva + Abiogenesis (#693–694), Curvatura I–IV (#696–701), Interferentia (#702–744), the Talisman quintet (#745–749) → PROOF_SPINE. |
-| [[Bookset-Vol-III-The-Gamma-Coupled-Program]] | Operatoris, Virtualis, Sufficientia/Quanta/Selector, the six sibling-variant families, the Coniunctionis → Luminis Gamma-coupled arc, and the diagrammatic/compression strand. |
-| [[Bookset-Supplement-Physics-Metaphor-Bodies]] | The ~40 December-9 single-packet physical-metaphor dossiers (Casimir, holography, Noether/Ward, Lorentz, thermal/KMS), each a labelled supplement — every one a **MODEL/analogy**, not a physics result. |
-| [[Bookset-Origin-Crosswalk]] | The full 210-origin → volume / chapter / supplement table — the coverage acceptance instrument. |
+Read the parts top to bottom; each page carries **← Previous / Next →** links, so you can move through the whole Principia without returning here. **▶ Begin: [[Part 1 · The Ancestral Root|Bookset-Vol-0-The-Ancestral-Root]].**
+
+| # | Part | Scope |
+|---|---|---|
+| 1 | [[The Ancestral Root|Bookset-Vol-0-The-Ancestral-Root]] | The *Principia Mathematica* connection, the ancestral-reachability criterion (#263) and its attach-the-source counterexample, and the pre-Observatoris carrier bridges. |
+| 2 | [[Principia Observatoris|Bookset-Vol-I-Principia-Observatoris]] | Leah's founding note (#618), the six Astra books (#619), Fable's Second Forge (#620), the Tenacious D synthesis (#622); the target-descent theorem. |
+| 3 | [[Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] | Genesis (#690), Intermedia (#691–692), Reflexiva + Abiogenesis (#693–694), Curvatura I–IV (#696–701), Interferentia (#702–744), the Talisman quintet (#745–749) → PROOF_SPINE, ending at the OPEN TARGET PS. |
+| 4 | [[The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]] | Operatoris, Virtualis, Sufficientia/Quanta/Selector, the six sibling-variant families, the Coniunctionis → Luminis Gamma-coupled arc, and the diagrammatic/compression strand. |
+| 5 | [[Physics-Metaphor Bodies — supplement|Bookset-Supplement-Physics-Metaphor-Bodies]] | The ~40 December-9 single-packet physical-metaphor dossiers (Casimir, holography, Noether/Ward, Lorentz, thermal/KMS), each a labelled supplement — every one a **MODEL/analogy**, not a physics result. |
+| 6 | [[Origin Crosswalk — appendix|Bookset-Origin-Crosswalk]] | The full 210-origin → part / chapter / supplement table — the coverage acceptance instrument. |
 
 ---
 
-## Reading paths
+## Alternate reading routes
 
-The volumes do not have to be read in catalogue order. Three dependency-aware routes:
+Beyond the straight-through order above, three dependency-aware routes:
 
 - **Foundations first (recommended default).** [[Bookset-Vol-0-The-Ancestral-Root]] → [[Bookset-Vol-I-Principia-Observatoris]] → [[Bookset-Vol-II-Genesis-to-Proof-Spine]]. This follows the logical spine: the classical ancestral tool, then the finite-observer kernel, then the arithmetic program that builds on it. Pair it with [[Mathematical-Foundations-and-Prerequisites]].
 - **π-frontier first.** Start from the open arithmetic obligation and read backward for its machinery: [[The-Pi-Normality-Program]] and [[The-Frontier-Ladder-R0-R1-and-TARGET-PS]], then the Talisman quintet and PROOF_SPINE sections of [[Bookset-Vol-II-Genesis-to-Proof-Spine]], then the carrier bridges in [[Bookset-Vol-0-The-Ancestral-Root]]. See also [[Current-Research-Frontiers]].

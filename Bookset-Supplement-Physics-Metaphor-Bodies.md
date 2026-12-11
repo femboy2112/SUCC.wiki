@@ -1,6 +1,6 @@
 # Bookset Supplement — The Physics-Metaphor Bodies
 
-*Part of [[The-Complete-PRINCIPIA-Bookset]]. Previous: [[Volume III — The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]]. Next: [[Origin → Chapter Crosswalk|Bookset-Origin-Crosswalk]].*
+*PRINCIPIA reading path — Part 5 of 6. ← Previous: [[Part 4 · The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Appendix · Origin Crosswalk|Bookset-Origin-Crosswalk]] →*
 
 ---
 
@@ -144,3 +144,7 @@ A criterion of this kind restates *what would have to be shown*; it does not sho
 - Recorded failed attempt preserved: `research/2026-12-08/operatoris_critical_scale/initial_invalid_receipt.txt` (`#764`).
 - Bookset framing and homage hedge: `docs/principia/README.md`, `docs/PRINCIPIA_CONNECTION.md`.
 - Truth boundary and open obligations: `docs/principia/PROOF_SPINE.md` (TARGET PS Step 5/6, R0/R1 line 114, SP3 lines 118–124), `docs/CLAIM_LEDGER.md`.
+
+---
+
+*PRINCIPIA reading path — Part 5 of 6. ← Previous: [[Part 4 · The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Appendix · Origin Crosswalk|Bookset-Origin-Crosswalk]] →*

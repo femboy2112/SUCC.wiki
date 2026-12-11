@@ -1,7 +1,7 @@
 # Bookset Volume III — The Gamma-Coupled Program
 
-> *Previous:* [[Bookset-Vol-II-Genesis-to-Proof-Spine]]  ·  *Next:* [[Bookset-Supplement-Physics-Metaphor-Bodies]]
->
+*PRINCIPIA reading path — Part 4 of 6. ← Previous: [[Part 3 · Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 5 · Physics-Metaphor Bodies|Bookset-Supplement-Physics-Metaphor-Bodies]] →*
+
 > *Status banner.* Everything in this volume is **research-dossier work** (additive children of draft pull requests, committed to `main` as research notes, none promoted to the canonical claim ledger). The operator algebra, the finite spectral and sieve estimates, the entanglement-geometry constructions and the classical Einstein–matter solutions are **real mathematics with explicit status labels**; the arithmetic payoff is not. **TARGET PS, base-16 π normality, RH, general physical ER=EPR, and quantum gravity remain OPEN.** The Demonis focusing argument is **CONDITIONAL** on four unproven hypotheses. Every physics-named manuscript here is a physically-**motivated MODEL**, never a physics result. The authoritative scoreboard is [[What-SUCC-Has-and-Has-Not-Proved]].
 
 ---
@@ -274,4 +274,4 @@ Volume III converts a vague "prove the inequality" into a specific menu of *sour
 
 ### Navigation
 
-*Previous:* [[Bookset-Vol-II-Genesis-to-Proof-Spine]] · *Next:* [[Bookset-Supplement-Physics-Metaphor-Bodies]] · *Up:* [[The-Complete-PRINCIPIA-Bookset]] · *Crosswalk:* [[Bookset-Origin-Crosswalk]] · *Status:* [[What-SUCC-Has-and-Has-Not-Proved]]
+*PRINCIPIA reading path — Part 4 of 6. ← Previous: [[Part 3 · Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 5 · Physics-Metaphor Bodies|Bookset-Supplement-Physics-Metaphor-Bodies]] → · Crosswalk: [[Bookset-Origin-Crosswalk]] · Scoreboard: [[What-SUCC-Has-and-Has-Not-Proved]]*

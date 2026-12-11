@@ -1,6 +1,6 @@
 # Bookset Volume I — Principia Observatoris
 
-*PRINCIPIA Bookset, Volume I. Previous: [[Volume 0 — The Ancestral Root|Bookset-Vol-0-The-Ancestral-Root]] · Next: [[Volume II — Genesis to Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] · Index: [[The-Complete-PRINCIPIA-Bookset]] · Hub: [[Home]]*
+*PRINCIPIA reading path — Part 2 of 6. ← Previous: [[Part 1 · The Ancestral Root|Bookset-Vol-0-The-Ancestral-Root]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 3 · Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] →*
 
 This volume reconstructs the founding layer of the PRINCIPIA lineage: the manuscripts that first answer the question of what a finite, embodied observer can infer about a source it acts on. Its subtitle, as recorded in the repository, is *De Causis, Observatione et Cognitione* — "On causes, observation, and knowledge." Dated 2026-11-13, it is labelled in its own source as a *first foundational milestone* and a *working mathematical kernel for source-relative observation*, not a completed foundation of mathematics or a theory of physical ontology ([`docs/principia_observatoris/README.md`](https://github.com/femboy2112/SUCC/blob/main/docs/principia_observatoris/README.md)).
 
@@ -244,4 +244,4 @@ Volume I converts "what can a finite observer know?" into an exact representatio
 
 **Related concepts:** [[The-Finite-Observer]] · [[The-Observer-and-the-Act-of-Observation]] · [[Knowledge-Volume-and-Identification]] · [[Causality-Horizons-and-Causal-Proximity]] · [[The-Law-of-Inferential-Dichotomies]] · [[Carriers-and-Lawful-Transport]] · [[Proof-Access-and-Method]] · [[Authenticated-BBP-and-Selected-Winding]] · [[The-Frontier-Ladder-R0-R1-and-TARGET-PS]] · [[Theorem-Status-and-Open-Problems]] · [[What-SUCC-Has-and-Has-Not-Proved]]
 
-*Previous: [[Volume 0 — The Ancestral Root|Bookset-Vol-0-The-Ancestral-Root]] · Next: [[Volume II — Genesis to Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]]*
+*PRINCIPIA reading path — Part 2 of 6. ← Previous: [[Part 1 · The Ancestral Root|Bookset-Vol-0-The-Ancestral-Root]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 3 · Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] →*

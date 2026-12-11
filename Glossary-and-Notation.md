@@ -8,7 +8,7 @@ This is the combined quick-reference entrance to the project. It has three parts
 2. **[Part 2 — Symbol and notation table](#part-2--symbol-and-notation-table)** is a dedicated two-column reference for every symbol used in the technical pages, each with its status.
 3. **[Part 3 — Canonical name box: TARGET PS](#part-3--canonical-name-box-target-ps)** reconciles the three names the corpus uses for the single smallest open π obligation.
 
-Navigation: previous entrance [[Theorem-Status-and-Open-Problems]] · next entrance [[Historical-and-Technical-References]]. The authoritative scoreboard for every status claim on this page is [[What-SUCC-Has-and-Has-Not-Proved]].
+See also: [[Theorem-Status-and-Open-Problems]] (the per-claim scoreboard) · [[Historical-and-Technical-References]] (provenance and primary sources). The authoritative scoreboard for every status claim on this page is [[What-SUCC-Has-and-Has-Not-Proved]].
 
 ---
 
@@ -435,8 +435,8 @@ This table pins every symbol used across the technical pages, in the exact form 
 
 ## Where to go next
 
-- [[Theorem-Status-and-Open-Problems]] — the per-claim status scoreboard (previous entrance).
-- [[Historical-and-Technical-References]] — provenance, the research record, and primary sources (next entrance).
+- [[Theorem-Status-and-Open-Problems]] — the per-claim status scoreboard.
+- [[Historical-and-Technical-References]] — provenance, the research record, and primary sources.
 - [[What-SUCC-Has-and-Has-Not-Proved]] — the keystone scoreboard every status claim must agree with.
 - [[What-Is-SUCC]] — the theory these terms belong to, in one pass.
 - [[The-Pi-Normality-Program]] — the gate, the orbit, and the single open estimate.
