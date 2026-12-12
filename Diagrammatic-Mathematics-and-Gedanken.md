@@ -24,7 +24,7 @@ String-diagram and tensor-network notation in physics is often used *compact-clo
 **(a) Finite tensor contraction (DG-01) — PROVED-LOCAL (sound, not complete).** A marked diagram has ordered boundary ports, typed wires with finite bases, and a tensor at each vertex over a commutative scalar ring. For fixed boundary labels $`b`$,
 
 ```math
-[[D]](b) = \sum_{\text{internal labels}} \ \prod_{\text{vertices } v} T_v(\text{incident labels}).
+\left[\left[D\right]\right](b) = \sum_{\text{internal labels}} \ \prod_{\text{vertices } v} T_v(\text{incident labels}).
 ```
 
 Finite distributivity proves that gluing is contraction, disjoint union is tensor product, alternatives are sums, and replacing a subdiagram by an equal boundary tensor preserves every surrounding contraction. The executable `v0.1` checks dimensions, sorts, multiplicities and integer contraction; rational coefficients and character exponents are checked exactly. This is **PROVED-LOCAL** for the calculus and **TESTED** for the integer sublanguage. Full variance, complex and provenance typing are *proposed, not implemented*.

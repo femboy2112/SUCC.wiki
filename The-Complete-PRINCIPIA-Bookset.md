@@ -1,8 +1,8 @@
 # The Complete PRINCIPIA Bookset
 
-*Contents page of the PRINCIPIA reading path. Read the six parts in order, or jump from the table below; each part carries **← Previous / Next →** links. Hub: [[Home]] · Scoreboard: [[What-SUCC-Has-and-Has-Not-Proved]]*
+*Contents page of the PRINCIPIA reading path. Read the ten parts in order, or jump from the table below; each part carries **← Previous / Next →** links. Hub: [[Home]] · Scoreboard: [[What-SUCC-Has-and-Has-Not-Proved]]*
 
-This is the **contents page** for the **PRINCIPIA Bookset** — the manuscript-first side of the project. Where the [[Encyclopedia|Encyclopedia-of-Observational-SUCC]] organizes the theory by *concept*, the bookset preserves the actual historical *lineage*: who wrote what, in what order, inheriting which problem from which earlier manuscript. This is the index and lineage map. The six parts themselves are separate pages, listed in reading order below; each carries **← Previous / Next →** links so the whole Principia can be read straight through.
+This is the **contents page** for the **PRINCIPIA Bookset** — the manuscript-first side of the project. Where the [[Encyclopedia|Encyclopedia-of-Observational-SUCC]] organizes the theory by *concept*, the bookset preserves the actual historical *lineage*: who wrote what, in what order, inheriting which problem from which earlier manuscript. This is the index and lineage map. The ten parts themselves are separate pages, listed in reading order below; each carries **← Previous / Next →** links so the whole Principia can be read straight through.
 
 ---
 
@@ -54,18 +54,24 @@ The bookset has a clear chronological spine. Each stage inherits a problem from 
 
 ---
 
+**The coupled observer.** A third view tests the relationship between chronological and reciprocal observations. The fellowship adds correction and intervention. The geometry volume asks how to tell a frame effect from a changed source. Two arithmetic volumes apply that distinction to Collatz and π.
+
 ## The reading path, in order
 
 Read the parts top to bottom; each page carries **← Previous / Next →** links, so you can move through the whole Principia without returning here. **▶ Begin: [[Part 1 · The Ancestral Root|Bookset-Vol-0-The-Ancestral-Root]].**
 
 | # | Part | Scope |
 |---|---|---|
-| 1 | [[The Ancestral Root|Bookset-Vol-0-The-Ancestral-Root]] | The *Principia Mathematica* connection, the ancestral-reachability criterion (#263) and its attach-the-source counterexample, and the pre-Observatoris carrier bridges. |
-| 2 | [[Principia Observatoris|Bookset-Vol-I-Principia-Observatoris]] | Leah's founding note (#618), the six Astra books (#619), Fable's Second Forge (#620), the Tenacious D synthesis (#622); the target-descent theorem. |
-| 3 | [[Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] | Genesis (#690), Intermedia (#691–692), Reflexiva + Abiogenesis (#693–694), Curvatura I–IV (#696–701), Interferentia (#702–744), the Talisman quintet (#745–749) → PROOF_SPINE, ending at the OPEN TARGET PS. |
-| 4 | [[The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]] | Operatoris, Virtualis, Sufficientia/Quanta/Selector, the six sibling-variant families, the Coniunctionis → Luminis Gamma-coupled arc, and the diagrammatic/compression strand. |
-| 5 | [[Physics-Metaphor Bodies — supplement|Bookset-Supplement-Physics-Metaphor-Bodies]] | The ~40 December-9 single-packet physical-metaphor dossiers (Casimir, holography, Noether/Ward, Lorentz, thermal/KMS), each a labelled supplement — every one a **MODEL/analogy**, not a physics result. |
-| 6 | [[Origin Crosswalk — appendix|Bookset-Origin-Crosswalk]] | The full 210-origin → part / chapter / supplement table — the coverage acceptance instrument. |
+| 1 | [The Ancestral Root](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-0-The-Ancestral-Root) | The *Principia Mathematica* connection, the ancestral-reachability criterion (#263) and its attach-the-source counterexample, and the pre-Observatoris carrier bridges. |
+| 2 | [Principia Observatoris](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-I-Principia-Observatoris) | Leah's founding note (#618), the six Astra books (#619), Fable's Second Forge (#620), the Tenacious D synthesis (#622); the target-descent theorem. |
+| 3 | [Genesis to the Proof Spine](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-II-Genesis-to-Proof-Spine) | Genesis (#690), Intermedia (#691–692), Reflexiva + Abiogenesis (#693–694), Curvatura I–IV (#696–701), Interferentia (#702–744), the Talisman quintet (#745–749) → PROOF_SPINE, ending at the OPEN TARGET PS. |
+| 4 | [The Gamma-Coupled Program](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-III-The-Gamma-Coupled-Program) | Operatoris, Virtualis, Sufficientia/Quanta/Selector, the six sibling-variant families, the Coniunctionis → Luminis Gamma-coupled arc, and the diagrammatic/compression strand. |
+| 5 | [Physics-Metaphor Bodies — supplement](https://github.com/femboy2112/SUCC/wiki/Bookset-Supplement-Physics-Metaphor-Bodies) | The ~40 December-9 single-packet physical-metaphor dossiers (Casimir, holography, Noether/Ward, Lorentz, thermal/KMS), each a labelled supplement — every one a **MODEL/analogy**, not a physics result. |
+| 6 | [CUCC and the fellowship](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-IV-CUCC-and-the-Fellowship) | Marked reciprocal construction, relative objective completion, repair and programmable arithmetic. |
+| 7 | [Geometry and observers](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-V-Geometry-and-Observers) | A static carrier, evolving frames, uncertainty, relative curvature and horizon access. |
+| 8 | [Collatz and coverage](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-VI-Collatz-and-Coverage) | Why matching every finite word leaves a height problem for each selected integer. |
+| 9 | [Whiting out and π](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-VII-Whiting-Out-and-Pi) | Fair-bit and Gaussian generation, marked BBP transport, prime projections and the remaining signed correlation. |
+| 10 | [Origin Crosswalk](https://github.com/femboy2112/SUCC/wiki/Bookset-Origin-Crosswalk) | One route for each of the 261 registry origins, with links to the manuscripts. |
 
 ---
 
@@ -75,7 +81,7 @@ Beyond the straight-through order above, three dependency-aware routes:
 
 - **Foundations first (recommended default).** [[Bookset-Vol-0-The-Ancestral-Root]] → [[Bookset-Vol-I-Principia-Observatoris]] → [[Bookset-Vol-II-Genesis-to-Proof-Spine]]. This follows the logical spine: the classical ancestral tool, then the finite-observer kernel, then the arithmetic program that builds on it. Pair it with [[Mathematical-Foundations-and-Prerequisites]].
 - **π-frontier first.** Start from the open arithmetic obligation and read backward for its machinery: [[The-Pi-Normality-Program]] and [[The-Frontier-Ladder-R0-R1-and-TARGET-PS]], then the Talisman quintet and PROOF_SPINE sections of [[Bookset-Vol-II-Genesis-to-Proof-Spine]], then the carrier bridges in [[Bookset-Vol-0-The-Ancestral-Root]]. See also [[Current-Research-Frontiers]].
-- **Physics-metaphor last.** The physically-named manuscripts in [[Bookset-Vol-III-The-Gamma-Coupled-Program]] and [[Bookset-Supplement-Physics-Metaphor-Bodies]] are the final, most analogical layer. Read them only after the finite-observer kernel, so that each "Einstein", "Casimir", or "EPR" body is read as a declared model on a fixed classical background, not as a physics claim.
+- **Physics-metaphor last.** The physically-named manuscripts in [[Bookset-Vol-III-The-Gamma-Coupled-Program]] and [[Bookset-Supplement-Physics-Metaphor-Bodies]] introduce the model-building questions of Volume V. Read them only after the finite-observer kernel, so that each "Einstein", "Casimir", or "EPR" body is read as a declared model on a fixed classical background, not as a physics claim.
 
 To locate a specific origin (donor PR) and see which volume absorbs it, use [[Bookset-Origin-Crosswalk]]. Symbols and the shared notation are defined in [[Glossary-and-Notation]].
 
@@ -87,8 +93,9 @@ The bookset develops Observational SUCC as a freestanding mathematical and physi
 
 These remain **OPEN**, with no exception anywhere in the bookset:
 
+- **Collatz convergence** — a reduction to multiples of three and finite certificates still leave universal coverage open.
 - **base-16 normality of π** — not proved in any form.
-- **TARGET PS** (a.k.a. SCE-07; the selected-sum obligation $`E_{N,M_N}\to0`$) — the selected carry inequality on every large integer shell. PROOF_SPINE Step 6 proves TARGET PS $`\iff`$ base-16 normality — a **CONDITIONAL** paper theorem that reduces normality to an unproved inequality; it does **not** establish normality. The inequality itself (Step 5) is OPEN.
+- **TARGET PS** — the selected carry inequality on every large integer shell. PROOF_SPINE Step 6 proves TARGET PS $`\iff`$ base-16 normality — a **CONDITIONAL** paper theorem that reduces normality to an unproved inequality; it does **not** establish normality. The inequality itself (Step 5) is OPEN.
 - **SP3 deficit** $`\liminf_B(15\,\lvert S_B\rvert - B^2 L_B(1)) \ge 12 - 16\log 2 \approx 0.909`$ — **PROVED-LOCAL**, sharp, but **INSUFFICIENT**: the locked seed attains equality and it gives only an order-$`B^{-2}`$ saving from the maximum. Not π progress.
 - **R0 and R1** — the weakest open rungs of the signed ladder; R1 $`\Rightarrow`$ R0; both OPEN.
 - **the Riemann Hypothesis** — a separate program; it needs a source-derived positive Weil form that has not been supplied. No arrow in the proof spine has RH as a hypothesis or conclusion.
@@ -98,7 +105,7 @@ The **log moat** that appears in the π discussion normalizes to **1**, not to 0
 
 Every manuscript with a physics name — Einstein–Rosen "bridge" (Pontis), Einstein–Hilbert / native curvature (Extrusionis), Casimir (Cavitatis), holography (Holographiae), the EPR baseline (Activationis), Noether/Ward (Noetheris) — is a physically-**MODELED analogy**, not a physics result. The Baker–Weyl "equidistribution" is equidistribution of the driven model, not of π's digits. The repository firewall is strict: a manuscript's physical or semantic covariance is never read as a source-derived positive Weil form; no claim is made that actual human brains perform these computations, or that finite observation entails a universal proof.
 
-What the bookset *does* establish is a large body of **PROVED-LOCAL** and **CLASSICAL** results — the finite-observer kernel, the target-descent theorem, the carrier and source-authentication machinery, the spectral and probe calculi — each true on its stated domain and hypotheses, each with its own controls, countermodels, and validation records. The remaining arithmetic gap is a single signed distant-pair estimate on the BBP program's actual execution, which the whole lineage sharpens but has not closed.
+What the bookset *does* establish is a large body of **PROVED-LOCAL** and **CLASSICAL** results — the finite-observer kernel, the target-descent theorem, the carrier and source-authentication machinery, the spectral and probe calculi — each true on its stated domain and hypotheses, each with its own controls, countermodels, and validation records. For π, the remaining arithmetic gap is a single signed distant-pair estimate on the BBP program's actual execution, which the whole lineage sharpens but has not closed.
 
 ---
 

@@ -1,5 +1,7 @@
 # The Oily-Macaroni Principle
 
+*Continue into Main XXIX · [[Collatz and coverage|Bookset-Vol-VI-Collatz-and-Coverage]]*
+
 *Status: the Oily-Macaroni scalar `$`\Omega = \varphi^{-1} - \gamma \approx 0.0408`$` is **PROVED-LOCAL** — a well-defined constant assembled from CLASSICAL finite ingredients in a declared Farey–Gauss carrier. Its reading as an "ideal-versus-realized defect" is a motivated but **UNVERIFIED** interpretation, and the golden reference it uses is a **CHOICE**, not forced. The principle is **not** progress on π normality or RH: both remain **OPEN**, and the claim that this triangle certifies normality is **REFUTED as an implication** (TG-10). See [[What-SUCC-Has-and-Has-Not-Proved]].*
 
 This article does one thing carefully: it keeps three layers apart — the author's motivating picture, the rigorous scalar, and the interpretation that the scalar means what the picture says it means.

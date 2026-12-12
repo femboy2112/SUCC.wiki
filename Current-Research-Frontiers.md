@@ -1,22 +1,20 @@
 # Current Research Frontiers
 
-*Status: every item on this page is an OPEN research crucible. Base-16 normality of π, the Riemann Hypothesis, a general physical ER=EPR identification, and quantum gravity are all OPEN as of the Main XXVIII integration, and nothing indexed here changes that. The honest one-line status of each frontier is quoted verbatim from the project's authoritative status table below.*
+## Which test could change the result?
 
-This is one of the wiki's main landing pages. It collects the live frontiers of Observational SUCC — the places where the theory is actively reaching toward hard problems and has not arrived. These are not finished results waiting to be written up. They are *crucibles*: proposals that have been steelmanned, attacked, and left with their surviving boundaries recorded in the open. The value of each frontier article is a sharp, honest map of exactly what has been proved, exactly what remains open, and exactly which tempting shortcuts have been closed off.
-
-Two cautions apply to the whole entrance, and they are not disclaimers tacked on at the end — they are the discipline the pages are built to protect:
-
-- **A reduction is not a resolution.** Several frontiers reduce a famous open problem to a single sharper statement. The *equivalence* can be a genuine theorem while the sharper statement itself stays unproved. Never read "reduced π normality to one inequality" as "proved π normality."
-- **Finite evidence is never a certificate.** Numerical agreement out to enormous ranges, positive covariances, and surviving every finite test are all compatible with the underlying statement being false. The counterfeit sources the program keeps on hand exist precisely to enforce this.
-
----
+- [[CUCC and the fellowship|Bookset-Vol-IV-CUCC-and-the-Fellowship]] · Find an independently calibrated probe that splits a coherent wrong-source alias before the repair deadline.
+- [[Geometry and observers|Bookset-Vol-V-Geometry-and-Observers]] · Test the same source in two frames. Compare raw and transported readings, retain the boundary defect, and derive the stress law before inferring physical curvature.
+- [[Collatz and coverage|Bookset-Vol-VI-Collatz-and-Coverage]] · Bound the ordinary size of terminating representatives that match the requested multiples of three. Test the construction on different integers with identical low digits.
+- [[Whiting out and π|Bookset-Vol-VII-Whiting-Out-and-Pi]] · Control the selected prime phase within actual complement bins. An inverse phase should defeat any test based only on separate histograms.
+- [[Riemann hypothesis|The-Riemann-Connection]] · Derive completed signed Weil positivity on the admissible domain, retaining prime powers, Gamma and pole terms. Run matched non-Euler controls.
 
 ## The authoritative status table
 
-The following statuses are the project's canonical scoreboard; every frontier article must agree with them. They are reproduced here exactly.
+See [[the full status guide|Theorem-Status-and-Open-Problems]] for hypotheses and qualifications.
 
 | Item | Status | One-line | Key ref |
 |---|---|---|---|
+| Collatz convergence | OPEN | Positive multiples of three suffice. Universal certificate coverage remains open. | CP-05, FO-01, AF-02 |
 | base-16 π normality | OPEN | not proved in any form | PI_FRONTIER_CONTRACT, CLAIM_LEDGER |
 | Weyl gate $`\sum e(hx_t)=o(N)`$ | CLASSICAL equivalence | states what must be proved | PI_FRONTIER_CONTRACT 20–28 |
 | TARGET PS | OPEN | nec.+suff. inequality (equivalence proved, inequality open) | PROOF_SPINE Step 6 |
@@ -49,7 +47,7 @@ The largest single front is the base-16 normality of π: does every finite block
 
   (a *CLASSICAL equivalence* that states what must be proved, not a cancellation result), and the best proven moat. That moat is a logarithmic modulus bound with current coefficient $`1/14`$; it is *PROVED-LOCAL*, but once normalized it tends to $`1`$, **not** to $`0`$, so it is emphatically not an $`o(N)`$ result. Six adversarial limitations are preserved in the article so no near-miss is mistaken for a result.
 
-- **[[The-Frontier-Ladder-R0-R1-and-TARGET-PS]]** — the sharpened obligations below normality. **TARGET PS** (a.k.a. SCE-07; the selected-sum obligation $`E_{N,M_N}\to0`$) is a single signed pair-count at the fixed width $`1/16`$. Proof Spine Step 6 proves it *necessary and sufficient* for base-16 normality — but that *equivalence is the theorem; the inequality itself is **OPEN***. Below it sits a strict ladder of weaker open rungs, $`R_0 \Leftarrow R_1 \Leftarrow (\mathrm{CH}) \Leftarrow \text{normality}`$, all **OPEN** for π ($`R_0`$ the weakest). The strongest proven partial is the SP3 deficit $`\liminf_B(15|S_B| - B^2 L_B(1)) \ge 12 - 16\log 2 \approx 0.909`$, which is *PROVED-LOCAL and sharp but INSUFFICIENT* — only an order $`B^{-2}`$ saving, with the hostile locked seed $`-\pi/16`$ attaining equality.
+- **[[The-Frontier-Ladder-R0-R1-and-TARGET-PS]]** — the sharpened obligations below normality. **TARGET PS** is a single signed pair-count at the fixed width $`1/16`$. Proof Spine Step 6 proves it *necessary and sufficient* for base-16 normality — but that *equivalence is the theorem; the inequality itself is **OPEN***. Below it sits a strict ladder of weaker open rungs, $`R_0 \Leftarrow R_1 \Leftarrow (\mathrm{CH}) \Leftarrow \text{normality}`$, all **OPEN** for π ($`R_0`$ the weakest). The strongest proven partial is the SP3 deficit $`\liminf_B(15|S_B| - B^2 L_B(1)) \ge 12 - 16\log 2 \approx 0.909`$, which is *PROVED-LOCAL and sharp but INSUFFICIENT* — only an order $`B^{-2}`$ saving, with the hostile locked seed $`-\pi/16`$ attaining equality.
 
 - **[[Authenticated-BBP-and-Selected-Winding]]** — the source itself and what can be read off it. The four-pole, zero-seeded recurrence $`U_0 = 0`$, $`U_n = 16 U_{n-1} + r(n)`$ is a *DEFINITION* (an established source contract, not gauge-invariant). The selected-winding entropy identities built on it are *PROVED-LOCAL*; crucially, *source-selected winding cannot be replaced by a reference or CRT ensemble*, and maximal winding entropy is compatible with a fully locked non-normal output, so the normality consequence stays **OPEN**.
 

@@ -1,5 +1,7 @@
 # The Frontier Ladder: R0, R1 and TARGET PS
 
+*Continue into Main XXIX · [[Whiting out and π|Bookset-Vol-VII-Whiting-Out-and-Pi]]*
+
 *Encyclopedia of Observational SUCC — Frontiers. This article lays out the strict ladder of signed statements below base-16 π normality, the single necessary-and-sufficient criterion TARGET PS at the top of the proven reductions, the sharp-but-insufficient SP3 deficit, the logarithmic "moat" that normalizes to one, the necessary Diophantine cost, and the moving-resolution alternate route. Every rung named here is **OPEN for π**. For the source these statements are made about, see [[Authenticated-BBP-and-Selected-Winding]]; for the full scoreboard see [[What-SUCC-Has-and-Has-Not-Proved]].*
 
 ## 1. Plain-language meaning
@@ -37,7 +39,7 @@ W_B(h)=\frac1B\sum_{n=B}^{2B-1}e(h z_n),\qquad
 
 with normality $\Rightarrow$ (CH$_k$) $\Rightarrow$ (CH) $\Rightarrow$ R1 $\Rightarrow$ R0. **For π all rungs are OPEN.**
 
-**TARGET PS** (a.k.a. SCE-07; the selected-sum obligation $E_{N,M_N}\to0$). On each integer shell start blocks at $B$ and at every $B\lt t\lt 2B$ with $2t-1$ prime, let $S_B$ be the ordered pairs more than $\lfloor B^{1/5}\rfloor$ blocks apart, and $d_{n,l}=\lVert v_l-v_n\rVert_{\mathbb{R}/\mathbb{Z}}$. The criterion is: for every $\varepsilon\gt0$ there is $B_0$ so that for **every** integer $B\ge B_0$,
+**TARGET PS**. On each integer shell start blocks at $B$ and at every $B\lt t\lt 2B$ with $2t-1$ prime, let $S_B$ be the ordered pairs more than $\lfloor B^{1/5}\rfloor$ blocks apart, and $d_{n,l}=\lVert v_l-v_n\rVert_{\mathbb{R}/\mathbb{Z}}$. The criterion is: for every $\varepsilon\gt0$ there is $B_0$ so that for **every** integer $B\ge B_0$,
 
 ```math
 \sum_{(n,l)\in S_B}(1-16\,d_{n,l})_+\ \le\ \frac{\lvert S_B\rvert}{16}+\varepsilon B^2 .

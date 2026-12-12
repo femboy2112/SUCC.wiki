@@ -1,5 +1,7 @@
 # The Pi-Normality Program
 
+*Continue into Main XXIX · [[Whiting out and π|Bookset-Vol-VII-Whiting-Out-and-Pi]]*
+
 *Status: π base-16 normality is **OPEN**. π base-3 normality is **OPEN**. RH PROVED: **NO** — RH is **OPEN** and is a separate frontier. This page explains the program and exactly where it stands; it is not a proof, and nothing on it should be read as claiming π is normal, probably normal, or nearly normal in any base.*
 
 This is the centerpiece of the Observational SUCC research program: the working moonshot that everything else is, in one way or another, instrumentation for. The question is old and famous, and it is still unanswered. What is new here is not an answer — it is a very sharp, very honest map of *what the answer would have to look like*, built by treating the digits of π as something a finite observer reads off a single concrete source, step by step.
@@ -193,9 +195,9 @@ Only the *exponent* $`15/2`$ is used. The published irrationality measure of π 
 
 ---
 
-## 9. The CRT Plancherel energy gate (unproved, strictly stronger)
+## 9. The CRT Plancherel energy gate (open sufficient test)
 
-**In plain terms.** There is a second, equivalent-or-stronger way to phrase what must be shown, and it is worth knowing because it reframes "arrows cancel" as "a certain energy drains away." Build a growing bank of observers that watch the orbit through many coprime arithmetic windows at once (powers of 16 and powers of 3). There is an *exact* accounting identity — a conservation law — that ties the total Fourier energy across all these windows to the very Weyl sums we care about. If that energy decays fast enough along an allowed schedule of window sizes, the gate closes. The honest catch: this phrasing asks for *more* than normality, not less.
+**In plain terms.** There is a second, equivalent-or-stronger way to phrase what must be shown, and it is worth knowing because it reframes "arrows cancel" as "a certain energy drains away." Build a growing bank of observers that watch the orbit through many coprime arithmetic windows at once (powers of 16 and powers of 3). There is an *exact* accounting identity — a conservation law — that ties the total Fourier energy across all these windows to the very Weyl sums we care about. If that energy decays fast enough along an allowed schedule of window sizes, the gate closes. The order of choices matters. A fixed modulus and a prescribed growing sequence can have different answers.
 
 **The bridge.** Collect phases into an observer matrix and form the time-averaged Gram matrix $`A_N`$. The exact spectral identity is
 
@@ -205,11 +207,11 @@ Only the *exponent* $`15/2`$ is used. The published irrationality measure of π 
 
 which makes Fourier cancellation an *internal-matrix* question: the left side is a measurable "purity excess," the right side is built from exactly the sums in the gate. In the CRT (Chinese Remainder Theorem) form, one asks for decay of a cross-window energy $`E_{N,M}(h)`$ along admissible moduli $`M = 16^{k}3^{L}`$.
 
-**The precise statement.** The trace/Plancherel identity is EXACT (PROVED (LOCAL); [`docs/PI_FRONTIER_CONTRACT.md`](https://github.com/femboy2112/SUCC/blob/main/docs/PI_FRONTIER_CONTRACT.md), "matrix-valued proof gate"; MM-T-033/MM-O-022 in the Topic Atlas). The *estimate* — that $`E_{N,M}`$ decays along an admissible $`M=16^{k}3^{L}=o(N)`$ — is **OPEN**, and it is **strictly stronger than normality**: proving it would give normality, but normality does not obviously give it. It is **not** implied by Gram positivity or circle symmetry. (This is also the first place to meet a recurring firewall point: a *positive* Gram matrix is cheap and does not certify the saving — see §11 and the RH page.)
+**Which schedule?** Fix a modulus. CRT energy decay at every fixed nonzero frequency is equivalent to base-16 normality. Existence of a single sufficiently slowly growing schedule $`M_N=3\cdot16^{j(N)}=o(N)`$ working for all of them is also equivalent. **Prescribing** a divergent schedule in advance asks for extra uniformity. A normal tape can fail that test. See [E2–E5](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-27/PI_CRT_ENERGY_REFINEMENT_OBSTRUCTION.md). The selected decay for π remains open.
 
 ---
 
-## 10. The smallest open obligation
+## 10. The existential energy criterion
 
 **In plain terms.** Given all of the above, what is the *least* you could prove that would still crack the whole thing open? The program has distilled it to a single, concrete demand. You do not have to handle all window sizes, or all the machinery at once. You need to show that for *one* well-chosen, slowly growing window schedule, the cross-window energy drops to zero for every fixed tone. That one statement, by the equivalences above, delivers π's base-16 normality.
 
@@ -221,7 +223,7 @@ E_{N, M_N}(h) \longrightarrow 0 \qquad\text{for every fixed } h\neq 0,
 
 which is equivalent (via §5 and §9) to the selected real Weyl statement $`\widehat S_N(h)=o(N)`$.
 
-**The precise statement.** Prove $`E_{N,M_N}(h)\to 0`$ for **one** admissible $`M_N=16^{k}3^{L}=o(N)`$ and every fixed $`h\neq 0`$ — equivalently the selected real Weyl $`o(N)`$ ([`docs/math_memory/TOPIC_ATLAS.md`](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/TOPIC_ATLAS.md), "Current frontier"). **Status: OPEN.** "Everything above either reduces to this, bounds it from above at $`N-O(\log N)`$, restates it as an equivalence, or refutes a shortcut past it." That sentence is the most honest one-line summary of the entire program's position.
+**The precise statement.** Prove $`E_{N,M_N}(h)\to 0`$ for **one** admissible $`M_N=16^{k}3^{L}=o(N)`$ and every fixed $`h\neq 0`$. This sufficient route remains **open**. The current fixed-width equivalence is [[TARGET PS|The-Frontier-Ladder-R0-R1-and-TARGET-PS]].
 
 ---
 

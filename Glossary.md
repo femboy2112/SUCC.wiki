@@ -1,5 +1,7 @@
 # Glossary
 
+*[[Glossary and notation|Glossary-and-Notation]] is the current terminology guide. This earlier alphabetical edition remains available for historical links.*
+
 *Status: π base-16 normality is OPEN, π base-3 normality is OPEN, and RH is OPEN (RH PROVED: NO). This page defines the vocabulary; it proves nothing and promotes no status.*
 
 This is the quick-reference companion to the narrative wiki pages. It collects the words you keep meeting across the project and pins each one down honestly.
@@ -80,7 +82,7 @@ Each arrow adds one realized fact. $`O_\omega`$ glues all compatible records. Th
 
 **The bridge.** With modulus schedule $`M=16^k 3^L`$, the exact CRT Plancherel identity relates $`E_{N,M}`$ to the Weyl statistic; the target is decay of $`E_{N,M_N}`$ along admissible $`M_N=o(N)`$ for every fixed $`h\ne 0`$.
 
-**The precise statement.** Proving $`E_{N,M_N}(h)\to 0`$ for one admissible $`M_N=16^k3^L=o(N)`$ and every fixed $`h\ne 0`$ would close the gate. **Status: OPEN**, and noted as *strictly stronger* than normality. Boundary: the identity is exact and classical; the decay is unproved. See [TOPIC_ATLAS.md](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/TOPIC_ATLAS.md).
+**Which schedule?** Fix a modulus. CRT energy decay at every fixed nonzero frequency is equivalent to base-16 normality. Existence of a single sufficiently slowly growing schedule $`M_N=3\cdot16^{j(N)}=o(N)`$ working for all of them is also equivalent. **Prescribing** a divergent schedule in advance asks for extra uniformity. A normal tape can fail that test. See [E2–E5](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-27/PI_CRT_ENERGY_REFINEMENT_OBSTRUCTION.md). The selected decay for π remains open.
 
 ### Data-processing inequality
 

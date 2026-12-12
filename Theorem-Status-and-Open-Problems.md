@@ -1,14 +1,23 @@
 # Theorem Status and Open Problems
 
-This page is the per-item status register for Observational SUCC. Every load-bearing claim
-appears once, with its **exact** status label, a one-line statement of what it does and does
-*not* establish, and a primary repository reference. The labels are inherited verbatim from the
-corpus and are never strengthened by exposition.
+This guide groups results by proof status. For claim-level statements and variants follow the [source registry](https://github.com/femboy2112/SUCC/blob/main/docs/principia/REGISTRY.md).
 
 For the readable scoreboard in prose, see [[What-SUCC-Has-and-Has-Not-Proved]].
 If this page ever disagrees with the
 [repository claim ledger](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_LEDGER.md),
 the repository wins.
+
+## Main XXIX
+
+| Result | Status and boundary | Proof or counterexample |
+|---|---|---|
+| Marked converse and finite compatibility | PROVED-LOCAL for the declared relation. Reconstruction of a forgotten report can fail. | [CNJ-01](https://github.com/femboy2112/SUCC/blob/80c48200e527b3712a2237423114d060bee626a1/research/2026-12-11/principia_coniunctionis/README.md), [CP-01](https://github.com/femboy2112/SUCC/blob/7ac424c52d7d6e0c9c725d64b48117efa6541f06/research/2026-12-12/principia_completionis/README.md) |
+| Objective CUCC | DEFINITION relative to the lawful observation family. Some consistent inverse-limit points have no source. | [CP-03](https://github.com/femboy2112/SUCC/blob/7ac424c52d7d6e0c9c725d64b48117efa6541f06/research/2026-12-12/principia_completionis/README.md) |
+| Residue repair | PROVED-LOCAL with interval, coprime banks and error bounds. Identical aliases can pass every guard. | [FD-01](https://github.com/femboy2112/SUCC/blob/83b0656bae5f7a9359c884f1961b6e3fc34cbd5d/research/2026-12-11/principia_fidelitatis/README.md) |
+| Affine uncertainty and relative curvature | PROVED-LOCAL on specified domains and preparations. Physical calibration OPEN. | [IN-01](https://github.com/femboy2112/SUCC/blob/717610682d2aab1f63a4b139eddc6d8ef7b02186/research/2026-12-11/principia_incertitudinis/README.md), [CV-02](https://github.com/femboy2112/SUCC/blob/ece554edb9102be76a539e2c1cdfd44ca6de1734/research/2026-12-11/principia_curvaturae/README.md) |
+| Multiples of three suffice | PROVED-LOCAL for ordinary positive Collatz. Coverage OPEN. | [CP-05](https://github.com/femboy2112/SUCC/blob/7ac424c52d7d6e0c9c725d64b48117efa6541f06/research/2026-12-12/principia_completionis/README.md), [AF-02](https://github.com/femboy2112/SUCC/blob/9fa969be2145c3eb1f7350403654d9f68ca9686e/research/2026-12-12/principia_activationis_foliorum/README.md) |
+| Lottery for π/16 | PROVED-LOCAL under fair input bits. Frequency law of the deterministic digits OPEN. | [V-01](https://github.com/femboy2112/SUCC/blob/f6cc4a2ed7eede857131338a15d3e6c5e1655678/research/2026-12-11/principia_sortitionis/README.md) |
+| Slow complement on every shell | REFUTED in the good-prime setting by overlapping shells. Signed cancellation OPEN. | [π frontier](https://github.com/femboy2112/SUCC/blob/main/docs/PI_NORMALITY_FRONTIER.md) |
 
 ## How to read a status label
 
@@ -124,7 +133,7 @@ quantum gravity.
 | Item | Status | What it does / does NOT establish | Primary ref |
 |---|---|---|---|
 | base-16 (and base-3) normality of $`\pi`$ | OPEN | Not proved in any form. Finite numerical agreement is **not** a certificate; a conditional criterion is **not** its hypothesis. Does not establish decimal/absolute normality or logical independence. | docs/CLAIM_LEDGER.md 6–13 |
-| TARGET PS (a.k.a. SCE-07; $`E_{N,M_N}\to0`$) | OPEN | The fixed-$`1/16`$-width signed inequality $`\sum_{(n,l)\in S_B}(1-16\,d_{n,l})_+ \le \lvert S_B\rvert/16 + \varepsilon B^2`$ for the original zero seed. Proved **equivalent** to normality; the inequality itself is **OPEN**. A finite sweep certifies only individual shells. | docs/principia/PROOF_SPINE.md 94–96 |
+| TARGET PS | OPEN | The fixed-$`1/16`$-width signed inequality $`\sum_{(n,l)\in S_B}(1-16\,d_{n,l})_+ \le \lvert S_B\rvert/16 + \varepsilon B^2`$ for the original zero seed. Proved **equivalent** to normality; the inequality itself is **OPEN**. A finite sweep certifies only individual shells. | docs/principia/PROOF_SPINE.md 94–96 |
 | R1 (ladder rung) | OPEN | $`\limsup_B \lvert W_B(1)\rvert \lt 1`$; strictly between (CH) and R0; implies R0. The NIBBLE premise (#745) that would prove it is OPEN, and a periodic $`1/7`$ control passes the nibble gate. | docs/PI_NORMALITY_FRONTIER.md 396–405 |
 | R0 (binary digit-change density) | OPEN | $`\limsup_B \mathrm{Re}\,W_B(1) \lt 1`$ — binary digit changes of $`\pi`$ have positive lower shell density; the **smallest** open rung, implied by R1. Its necessary restricted Diophantine exponent $`\lt 1`$ is itself open. | docs/PI_NORMALITY_FRONTIER.md 84–89, 396–405 |
 | (CH) / (CH$`_k`$) ladder steps | OPEN | Intermediate rungs in $`\text{normality}\Rightarrow(\mathrm{CH}_k)\Rightarrow(\mathrm{CH})\Rightarrow R_1\Rightarrow R_0`$, every implication strict. All OPEN for $`\pi`$. | docs/PI_NORMALITY_FRONTIER.md 396–405 |

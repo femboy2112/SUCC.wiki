@@ -1,6 +1,6 @@
 # Bookset Supplement — The Physics-Metaphor Bodies
 
-*PRINCIPIA reading path — Part 5 of 6. ← Previous: [[Part 4 · The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Appendix · Origin Crosswalk|Bookset-Origin-Crosswalk]] →*
+*PRINCIPIA reading path — Part 5 of 10. ← Previous: [[Part 4 · The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[CUCC and the fellowship|Bookset-Vol-IV-CUCC-and-the-Fellowship]] →*
 
 ---
 
@@ -13,7 +13,7 @@ Every one of these manuscripts borrows the *vocabulary* of a physical theory —
 Four boundaries are absolute and are repeated here because this block is exactly where a reader is most likely to over-read:
 
 - **Baker–Weyl equidistribution** (`#834`) is equidistribution of the *driven adelic baker model*, **not** equidistribution of the digits of $`\pi`$. It is not progress on base-16 π normality.
-- **Any body whose title says "normality criterion / instrument / profile / gate"** (Disclosionis `#805`, Coni `#814`, and the Trinitatis/Differentialis instruments catalogued in [[Volume III|Bookset-Vol-III-The-Gamma-Coupled-Program]]) states an *equivalent criterion*, not an achievement. The open obligation remains **TARGET PS** (a.k.a. SCE-07; the selected-sum obligation $`E_{N,M_N}\to0`$), which is OPEN — see [[The Frontier Ladder|The-Frontier-Ladder-R0-R1-and-TARGET-PS]].
+- **Any body whose title says "normality criterion / instrument / profile / gate"** (Disclosionis `#805`, Coni `#814`, and the Trinitatis/Differentialis instruments catalogued in [[Volume III|Bookset-Vol-III-The-Gamma-Coupled-Program]]) states an *equivalent criterion*, not an achievement. The open obligation remains **TARGET PS**, which is OPEN — see [[The Frontier Ladder|The-Frontier-Ladder-R0-R1-and-TARGET-PS]].
 - **General physical ER=EPR and quantum gravity remain OPEN.** The "native Einstein–Rosen bridge" (Pontis `#838`) and the "three-sector Einstein matter" (Trinitatis `#789`) are model-level analogies on a fixed classical background; multipartite pairwise ER=EPR was REFUTED (PO-09). See [[The-Gamma-Operator-and-ER-EPR]].
 - **No body in this block proves base-16 π normality or RH.** Both stay OPEN. See [[What-SUCC-Has-and-Has-Not-Proved]].
 
@@ -25,7 +25,7 @@ Attribution and the independence of the two Observatoris forges are preserved th
 - **PROVED-LOCAL** — a finite or source-relative mathematical result proved on its stated domain; it is *not* a normality or physics result.
 - **OPEN** — unproven; named where a body reaches toward an open obligation.
 
-All paths below are relative to the repository root (`/home/leah/SUCC`). The master index is `docs/principia/PACKETS.md` lines 134–215 and `docs/principia/SOURCES.tsv` lines 129–210; each origin has one research directory under `research/2026-12-09/` (a few under `research/2026-12-10/`).
+All paths below are relative to the repository root. The master index is `docs/principia/PACKETS.md` lines 134–215 and `docs/principia/SOURCES.tsv` lines 129–210; each origin has one research directory under `research/2026-12-09/` (a few under `research/2026-12-10/`).
 
 ---
 
@@ -105,7 +105,7 @@ One body in this block names a "normality criterion" directly and must be read w
 |---|---|---|---|
 | Principia Disclosionis | `#805` | Target-relative echo fibers, causal gluing and a "first-plane normality criterion" — an *equivalent* criterion for base-16 behavior on the first plane, NOT a proof of normality. | PROVED-LOCAL · criterion only |
 
-A criterion of this kind restates *what would have to be shown*; it does not show it. The still-open obligation it reduces to is **TARGET PS** (a.k.a. SCE-07; the selected-sum obligation $`E_{N,M_N}\to0`$), which is OPEN, together with its weaker rungs **R0** and **R1**, also OPEN. The sharp-but-insufficient deficit **SP3** ($`\liminf_B(15|S_B|-B^2 L_B(1))\ge 12-16\log 2`$) gives only an order-$`B^{-2}`$ saving and does not close the gate. See [[The Frontier Ladder|The-Frontier-Ladder-R0-R1-and-TARGET-PS]] and [[The-Pi-Normality-Program]].
+A criterion of this kind restates *what would have to be shown*; it does not show it. The still-open obligation it reduces to is **TARGET PS**, which is OPEN, together with its weaker rungs **R0** and **R1**, also OPEN. The sharp-but-insufficient deficit **SP3** ($`\liminf_B(15|S_B|-B^2 L_B(1))\ge 12-16\log 2`$) gives only an order-$`B^{-2}`$ saving and does not close the gate. See [[The Frontier Ladder|The-Frontier-Ladder-R0-R1-and-TARGET-PS]] and [[The-Pi-Normality-Program]].
 
 ---
 
@@ -133,7 +133,7 @@ A criterion of this kind restates *what would have to be shown*; it does not sho
 ## Related PRINCIPIA chapters
 
 - [[Volume III — The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]] (previous) — the Coniunctionis→Luminis sequence and the sibling-variant physics-named families.
-- [[Origin → Chapter Crosswalk|Bookset-Origin-Crosswalk]] (next) — the full 210-origin coverage table.
+- [[Origin → Chapter Crosswalk|Bookset-Origin-Crosswalk]] — the full coverage table.
 - [[The-Complete-PRINCIPIA-Bookset]] — the volume table of contents and reading paths.
 
 ## Repository references
@@ -147,4 +147,4 @@ A criterion of this kind restates *what would have to be shown*; it does not sho
 
 ---
 
-*PRINCIPIA reading path — Part 5 of 6. ← Previous: [[Part 4 · The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Appendix · Origin Crosswalk|Bookset-Origin-Crosswalk]] →*
+*PRINCIPIA reading path — Part 5 of 10. ← Previous: [[Part 4 · The Gamma-Coupled Program|Bookset-Vol-III-The-Gamma-Coupled-Program]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[CUCC and the fellowship|Bookset-Vol-IV-CUCC-and-the-Fellowship]] →*

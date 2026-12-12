@@ -78,9 +78,11 @@ The development method that turns a proposal into a labeled claim — steelman, 
 
 ---
 
-## 4. Provenance of the current state — Main XXVIII
+## 4. Main XXIX and the earlier editions
 
-The wiki and the canonical record described here reflect the repository at the **Main XXVIII** integration.
+The [[origin crosswalk|Bookset-Origin-Crosswalk]] links the texts used for this edition. Each source link includes its full commit. The [integration dossier](https://github.com/femboy2112/SUCC/tree/main/docs/integration/main_xxix) distinguishes preservation, review and validation. Earlier page versions remain in the wiki history. The [[former scoreboard address|What-We-Have-and-Have-Not-Proved]] redirects readers to the current guide.
+
+### Previous edition · Main XXVIII
 
 - **Main branch head:** `40a20286`.
 - **Integration pull request:** [#855](https://github.com/femboy2112/SUCC/pull/855).

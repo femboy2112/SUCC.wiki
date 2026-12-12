@@ -30,6 +30,10 @@ The theory's organizing move is to separate reality into distinct typed levels �
 
 ---
 
+## Try an example
+
+What could go wrong if two accurate readings came from different integers? Work through [[the seventh tick and the missing remainder|Bookset-Vol-IV-CUCC-and-the-Fellowship]]. It introduces SUCC, FUCC and CUCC with one division and shows when a third observer can help.
+
 ## The single clearest path in
 
 If you read only one further page, read **[[What-Is-SUCC]]** — the 10,000-foot orientation that walks the whole framework once, in plain language first and precise mathematics second, with an honest status label on every claim.
@@ -56,7 +60,7 @@ After the Journey, **[[Navigating-the-Research]]** teaches you how to find and c
 
 The main starting points, besides this one — the PRINCIPIA first:
 
-- **[[The-Complete-PRINCIPIA-Bookset]]** — the manuscript-first PRINCIPIA, as one reading path: a contents page and six parts (Ancestral Root → Observatoris → Genesis-to-Proof-Spine → Gamma-Coupled Program → Physics-Metaphor supplement → Origin crosswalk), each with previous/next links.
+- **[[The-Complete-PRINCIPIA-Bookset]]** — the complete reading sequence, from the ancestral criterion to CUCC and the arithmetic applications.
 - **[[Encyclopedia-of-Observational-SUCC]]** — concept-first articles, organized by the theory's own ontology, each readable on its own, with an A–Z index.
 - **[[Mathematical-Foundations-and-Prerequisites]]** — the finite observer, carriers, proof-access, and the Genesis picture, gathered as a foundations index.
 - **[[Current-Research-Frontiers]]** — the active, open edge: the π-normality program, the firewalled Riemann connection, and the open ladder of rungs.

@@ -1,5 +1,7 @@
 # The Talisman and the Epistemic Loop
 
+*Continue into Main XXIX · [[CUCC and the fellowship|Bookset-Vol-IV-CUCC-and-the-Fellowship]]*
+
 > **Status.** Everything on this page is **PROVED-LOCAL**, a **CONDITIONAL** implication, an **equivalence (criterion)**, or an explicit **`o(N)` target**. **Nothing here proves π normal.** Base-16 normality of π is **OPEN**, and so are the arithmetic premises these arguments rest on. The page preserves the author's mechanical intuition while keeping the seam between picture, earned theorem, and open obligation visible.
 
 ---

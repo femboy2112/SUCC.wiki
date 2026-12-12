@@ -1,5 +1,7 @@
 # Observational General Relativity
 
+*Continue into Main XXIX · [[Geometry and observers|Bookset-Vol-V-Geometry-and-Observers]]*
+
 > *Status line: everything on this page is **CLASSICAL** geometry or **PROVED-LOCAL** within stated hypotheses. The matter in every exact solution is **inverse-designed**, not derived from the arithmetic source. The raw gravitational contrast is **numerically UNRESOLVED**. There is **no quantized metric and no quantum gravity** here; see the closing section. π base-16 normality and the Riemann Hypothesis are untouched and remain **OPEN**.*
 
 Observational General Relativity (OGR) is the strand of Observational SUCC that asks a disciplined question: **when a theory of finite observers reaches for the language of spacetime geometry, exactly how much of general relativity does it actually earn, and at which step must each piece be declared by hand?** The honest headline of the program is a negative one — *agreement between observers is not curvature* — and everything positive is a classical reconstruction lemma stacked on top of explicit extra declarations.

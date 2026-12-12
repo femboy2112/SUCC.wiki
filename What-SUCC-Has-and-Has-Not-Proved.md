@@ -10,14 +10,11 @@
 
 ---
 
-## The one-sentence version
+## What changed with CUCC?
 
-Observational SUCC is a **large, internally rigorous body of finite and classical mathematics**
-about how a bounded observer builds knowledge — and it is **honest that its two headline targets
-are still unsolved.** Base-16 (and base-3) normality of $`\pi`$ is **open**. The Riemann
-Hypothesis is **open** — and let us be blunt: **RH is not proved here, and nothing in this
-project proves it.** A general physical **ER=EPR** identification and **quantum gravity** are
-**not** claimed either.
+The observer can check whether different reports could arise from one source. [[Volume IV|Bookset-Vol-IV-CUCC-and-the-Fellowship]] gives the finite compatibility theorem and the definition of an objective observer relative to a complete family of observations. A particular implementation can still lack a separating instrument.
+
+[[Volume V|Bookset-Vol-V-Geometry-and-Observers]] derives results in declared frames and model actions. Identifying those models with physical gravity remains open. [[Volume VI|Bookset-Vol-VI-Collatz-and-Coverage]] proves that positive multiples of three suffice for Collatz. Universal coverage is open. [[Volume VII|Bookset-Vol-VII-Whiting-Out-and-Pi]] separates generating π from proving its digit frequencies. The Riemann hypothesis remains independently open.
 
 ---
 
@@ -107,11 +104,11 @@ exactly as the corpus fences it:
 
 ## What SUCC does not have (open — do not believe otherwise)
 
-**In plain terms.** The two mountains, and the bridges to physics, are still unclimbed.
+**In plain terms.** Collatz, π normality, RH and the proposed physical identifications remain open.
 
-- **Base-16 (and base-3) normality of $`\pi`$ — OPEN.** The project has reduced it to one sharp,
-  necessary-and-sufficient obligation, **TARGET PS (a.k.a. SCE-07; the selected-sum obligation
-  $`E_{N,M_N}\to0`$)**, an inequality on distant-block pairs of the BBP history. That reduction
+- **Collatz — OPEN.** Terminating seeds at every finite mixed aperture need not equal the prescribed integer.
+- **Base-16 (and base-3) normality of $`\pi`$ — OPEN.** For base 16 the project gives one sharp,
+  necessary-and-sufficient obligation, **TARGET PS**, an inequality on distant-block pairs of the BBP history. That reduction
   is a **paper theorem**; the inequality itself is **unproven**, and its weaker rungs R0/R1 are
   open too. The sharp sub-result SP3 is **sharp but insufficient** — a changed seed attains it.
 - **The Riemann Hypothesis — OPEN. Proved: NO.** The project describes the zeros and builds
@@ -136,6 +133,7 @@ exactly as the corpus fences it:
 
 | SUCC **has** proved (or imported as classical) | SUCC has **not** proved |
 |---|---|
+| Reduction to odd multiples of three and the progression 12j + 3 | Universal Collatz convergence (**OPEN**) |
 | Finite-observer calculus, carrier transport, Yoneda language (PROVED-LOCAL / CLASSICAL) | base-16 (and base-3) normality of $`\pi`$ (**OPEN**) |
 | Thousands of exact BBP-source identities; carry decoders; winding/entropy identities (PROVED-LOCAL) | **TARGET PS** inequality for the zero seed (**OPEN**; only the equivalence is proved) |
 | The Gamma operator algebra $`S,V_p,G`$ with braid $`V_pS=S^pV_p`$ (PROVED-LOCAL) | R0 / R1 and the (CH) ladder rungs (**OPEN** for $`\pi`$) |

@@ -1,43 +1,34 @@
 # Observational SUCC
 
-> *Status, kept honest on every page: **π base-16 (and base-3) normality is OPEN**; the central cancellation gate $`\sum_n e(h\,U_n)=o(N)`$ is **UNPROVEN**; the **Riemann Hypothesis is OPEN — RH proved: NO.** General physical **ER=EPR** and **quantum gravity** are **not claimed**. Nothing on this wiki promotes any result the repository has not earned.*
+How does a finite observer come to know something about a source? Imagine two reports of the same integer. One says “seventh step after zero.” The other says “two groups of three, remainder one.” You can check that they agree. If the second report drops the remainder, it also fits 6 and 8. **What can the observer still certify?**
+
+That's the question behind **SUCC × FUCC ∼ CUCC**. SUCC follows what happened, FUCC reconstructs through a declared reciprocal rule, and CUCC asks which reports and transitions the same source can actually support. With every lawful observation in scope, the objective observer distinguishes exactly what that family can distinguish. A working observer has a smaller view.
+
+## Choose a starting point
+
+- **[[First visit|Start-Here-What-Is-Observational-SUCC]]** · Meet the finite observer and follow the original research journey.
+- **[[The PRINCIPIA bookset|The-Complete-PRINCIPIA-Bookset]]** · Read the books in sequence or [[find a manuscript by origin|Bookset-Origin-Crosswalk]].
+- **[[Encyclopedia|Encyclopedia-of-Observational-SUCC]]** · Browse by concept or look up [[terms and symbols|Glossary-and-Notation]].
+- **[[What has been proved?|What-SUCC-Has-and-Has-Not-Proved]]** · Check the boundary between definitions, proofs, computations and open questions.
+
+## Four ways into the current research
+
+### [[When can the fellowship repair a wrong answer?|Bookset-Vol-IV-CUCC-and-the-Fellowship]]
+
+A corrupted remainder, a missing remainder and a perfect reading of the wrong source demand different responses. Try the three-bank example, then see why a machine that can run arbitrary arithmetic still needs an independent source check.
+
+### [[What moves on a static carrier?|Bookset-Vol-V-Geometry-and-Observers]]
+
+A rotating detector can make a moving signal look stationary. Follow the distinction through uncertainty, curvature, horizon access and the cost of keeping a record. The physics models have explicit assumptions. Physical ER=EPR and quantum gravity remain open.
+
+### [[Why would multiples of three suffice?|Bookset-Vol-VI-Collatz-and-Coverage]]
+
+One modular calculation reduces Collatz to a question about positive multiples of three. Another construction finds terminating numbers matching any finite list of binary and ternary digits. Universal coverage of the exact integers remains **open**.
+
+### [[Can fair coins reveal the digits of π?|Bookset-Vol-VII-Whiting-Out-and-Pi]]
+
+An exact lottery yields π/16. A second experiment shows how random-looking readings can hide a locked signal. Base-16 and base-3 normality of π remain **open**. The [[Riemann hypothesis|The-Riemann-Connection]] is a separate open problem.
 
 ---
 
-## What this is, in one breath
-
-**Observational SUCC** is a freestanding mathematical theory of **how a finite, embodied observer builds and justifies mathematical knowledge from lawful interactions with a *source*.** It is developed as mathematics in its own right. Two famous problems — **base-16 normality of $`\pi`$** (the working moonshot) and the **Riemann Hypothesis** — appear only as **downstream applications**, walled off from the core, and both remain open.
-
-Every idea on this wiki is presented in three layers kept strictly apart: the **plain-language picture**, the **bridge** to the actual mathematics, and the **precise statement** with an **honest status label** (CLASSICAL · PROVED-LOCAL · CONDITIONAL · TESTED · CONJECTURED · OPEN · REFUTED) and its boundary — what it does *not* establish. No amount of exposition strengthens a theorem beyond its proof.
-
-This hub reflects the repository state **Main XXVIII (main `40a20286`)**.
-
----
-
-## Start here
-
-A few doors in — the **PRINCIPIA first**, because it is the main body of the work:
-
-- **▶ [[The PRINCIPIA — read it in order|The-Complete-PRINCIPIA-Bookset]]** — the manuscript as one reading path: a contents page and six parts (Ancestral Root → Principia Observatoris → Genesis-to-Proof-Spine → the Gamma-Coupled Program → the Physics-Metaphor supplement → the Origin crosswalk), each with previous/next links.
-- **⭐ [[What SUCC Has and Has Not Proved|What-SUCC-Has-and-Has-Not-Proved]]** — the scoreboard. Read it before trusting any claim; every page defers to it.
-- **[[New here? The one-breath orientation|Start-Here-What-Is-Observational-SUCC]]** — the plain-language entry and the author's own Journey.
-- **[[Encyclopedia of Observational SUCC|Encyclopedia-of-Observational-SUCC]]** — the same theory organized concept-first, with an A–Z and by-domain index.
-- **[[Glossary and Notation|Glossary-and-Notation]]** — every load-bearing term and symbol, in three layers.
-
-The study and reference pages — [[Mathematical Foundations|Mathematical-Foundations-and-Prerequisites]], [[Current Research Frontiers|Current-Research-Frontiers]], [[Theorem Status and Open Problems|Theorem-Status-and-Open-Problems]], and [[Historical and Technical References|Historical-and-Technical-References]] — are in the sidebar.
-
----
-
-## The scoreboard (read this before trusting any claim)
-
-**[[What-SUCC-Has-and-Has-Not-Proved]]** ⭐ is the canonical status instrument for the whole project: what is proved, what is only tested, and what remains an open mountain. Every article's status labels are required to agree with it. If an article ever appears to say more, the scoreboard — and behind it the repository — wins.
-
----
-
-## The canonical record (the source of truth)
-
-This wiki is an explanatory *layer*. The authoritative record lives in the repository, and **if anything here ever disagrees with it, the repository wins:**
-
-- [README](https://github.com/femboy2112/SUCC/blob/main/README.md) · [Foundations](https://github.com/femboy2112/SUCC/blob/main/docs/FOUNDATIONS.md) · [Method](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md) · [Architecture](https://github.com/femboy2112/SUCC/blob/main/docs/ARCHITECTURE.md)
-- [Claim ledger](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_LEDGER.md) · [Claim index](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_INDEX.md)
-- [The single open $`\pi`$ gate, stated exactly](https://github.com/femboy2112/SUCC/blob/main/docs/PI_SELECTED_CATEGORICAL_FRONTIER.md) · [RH handoff protocol](https://github.com/femboy2112/SUCC/blob/main/docs/RH_HANDOFF.md)
+This is the reader's guide to **Main XXIX**. Follow [[Current research frontiers|Current-Research-Frontiers]] for the next tests. For authoritative statements use the [claim ledger](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_LEDGER.md), [source registry](https://github.com/femboy2112/SUCC/blob/main/docs/principia/REGISTRY.md), [method](https://github.com/femboy2112/SUCC/blob/main/docs/METHOD.md) and [integration dossier](https://github.com/femboy2112/SUCC/tree/main/docs/integration/main_xxix).

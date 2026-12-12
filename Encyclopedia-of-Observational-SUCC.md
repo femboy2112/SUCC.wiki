@@ -10,6 +10,13 @@ For the narrative *story* behind the theory rather than its concepts, start inst
 
 ---
 
+## Questions across domains
+
+- [[CUCC and the fellowship|Bookset-Vol-IV-CUCC-and-the-Fellowship]] · How can two imperfect records distinguish one source?
+- [[Geometry and observers|Bookset-Vol-V-Geometry-and-Observers]] · Can curvature change while arithmetic stays fixed?
+- [[Collatz and coverage|Bookset-Vol-VI-Collatz-and-Coverage]] · When does a matching word identify its starting integer?
+- [[Whiting out and π|Bookset-Vol-VII-Whiting-Out-and-Pi]] · Why can every separate detector miss a joint bias?
+
 ## By domain
 
 ### 1. Reality and ontology — what the theory says there *is*
@@ -63,7 +70,7 @@ For the narrative *story* behind the theory rather than its concepts, start inst
 
 - **[[The-Riemann-Connection]]** — the firewalled RH application: the screw kernel, the RH-equivalent positivity, the curvature-is-not-correlation firewall, and both open gates.
 - **[[The-Brick-Graph]]** — the concrete atoms and gluing edges, with the predicted wall edge where the irreducible cancellation must be carried.
-- **[[The-Frontier-Ladder-R0-R1-and-TARGET-PS]]** — the open ladder of signed rungs, where TARGET PS (a.k.a. SCE-07; the selected-sum obligation $`E_{N,M_N}\to0`$) is the necessary-and-sufficient criterion whose inequality is unproved.
+- **[[The-Frontier-Ladder-R0-R1-and-TARGET-PS]]** — the open ladder of signed rungs, where TARGET PS is the necessary-and-sufficient criterion whose inequality is unproved.
 
 ---
 

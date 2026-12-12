@@ -1,6 +1,6 @@
 # Bookset Volume III — The Gamma-Coupled Program
 
-*PRINCIPIA reading path — Part 4 of 6. ← Previous: [[Part 3 · Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 5 · Physics-Metaphor Bodies|Bookset-Supplement-Physics-Metaphor-Bodies]] →*
+*PRINCIPIA reading path — Part 4 of 10. ← Previous: [[Part 3 · Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 5 · Physics-Metaphor Bodies|Bookset-Supplement-Physics-Metaphor-Bodies]] →*
 
 > *Status banner.* Everything in this volume is **research-dossier work** (additive children of draft pull requests, committed to `main` as research notes, none promoted to the canonical claim ledger). The operator algebra, the finite spectral and sieve estimates, the entanglement-geometry constructions and the classical Einstein–matter solutions are **real mathematics with explicit status labels**; the arithmetic payoff is not. **TARGET PS, base-16 π normality, RH, general physical ER=EPR, and quantum gravity remain OPEN.** The Demonis focusing argument is **CONDITIONAL** on four unproven hypotheses. Every physics-named manuscript here is a physically-**motivated MODEL**, never a physics result. The authoritative scoreboard is [[What-SUCC-Has-and-Has-Not-Proved]].
 
@@ -8,7 +8,7 @@
 
 ## 1. The problem inherited from Volume II
 
-Volume II closed with the **proof spine** (`docs/principia/PROOF_SPINE.md`): a seven-step reduction of base-16 π normality to a single one-sided inequality, **TARGET PS** (a.k.a. SCE-07; the selected-sum obligation $`E_{N,M_N}\to 0`$). Step 6 of that spine is a *conditional paper theorem* — TARGET PS holds **if and only if** π is base-16 normal — but Step 5, the inequality itself, is OPEN, and the sharp SP3 deficit $`\liminf_B(15|S_B|-B^2L_B(1))\ge 12-16\log 2`$ is **sharp but insufficient**. The Talisman quintet had built a finite probe grammar on one selected history; what it could not build was an *asymptotic* bound on the selected signed sum.
+Volume II closed with the **proof spine** (`docs/principia/PROOF_SPINE.md`): a seven-step reduction of base-16 π normality to a single one-sided inequality, **TARGET PS**. Step 6 of that spine is a *conditional paper theorem* — TARGET PS holds **if and only if** π is base-16 normal — but Step 5, the inequality itself, is OPEN, and the sharp SP3 deficit $`\liminf_B(15|S_B|-B^2L_B(1))\ge 12-16\log 2`$ is **sharp but insufficient**. The Talisman quintet had built a finite probe grammar on one selected history; what it could not build was an *asymptotic* bound on the selected signed sum.
 
 Volume III is the record of what happened next: the December 2026 "megaswarm" (origins #751–#854, roughly one hundred research packets) that attacked the open inequality from a new direction. Instead of refining the carry combinatorics, these manuscripts ask what *structure* the SUCC carrier already carries once one adds the **Gamma lift** — the factorial diagonal $`G=\mathrm{diag}(n!)`$ — and its **mirror**, and then reads the open gate through the lenses of spectral theory, virtual fields, entanglement geometry, and a classical observational general relativity. The unifying bet is the SUCC/FUCC duality of [[SUCC-FUCC-Duality-and-the-Gamma-Seed]]: a SUCC observer that learns to *multiply* and to *carry factorial weights* sees the same arithmetic obstruction reflected into a second, dual description. None of this closed the gate. All of it sharpened exactly *where* a new theorem must enter.
 
@@ -274,4 +274,4 @@ Volume III converts a vague "prove the inequality" into a specific menu of *sour
 
 ### Navigation
 
-*PRINCIPIA reading path — Part 4 of 6. ← Previous: [[Part 3 · Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 5 · Physics-Metaphor Bodies|Bookset-Supplement-Physics-Metaphor-Bodies]] → · Crosswalk: [[Bookset-Origin-Crosswalk]] · Scoreboard: [[What-SUCC-Has-and-Has-Not-Proved]]*
+*PRINCIPIA reading path — Part 4 of 10. ← Previous: [[Part 3 · Genesis to the Proof Spine|Bookset-Vol-II-Genesis-to-Proof-Spine]] · Contents: [[The-Complete-PRINCIPIA-Bookset]] · Next: [[Part 5 · Physics-Metaphor Bodies|Bookset-Supplement-Physics-Metaphor-Bodies]] → · Crosswalk: [[Bookset-Origin-Crosswalk]] · Scoreboard: [[What-SUCC-Has-and-Has-Not-Proved]]*

@@ -1,5 +1,7 @@
 # SUCC–FUCC Duality and the Gamma Seed
 
+*Continue into Main XXIX · [[CUCC and the fellowship|Bookset-Vol-IV-CUCC-and-the-Fellowship]]*
+
 *Encyclopedia of Observational SUCC — Arithmetic. This article explains the two primitive arithmetic moves of the theory (additive succession and multiplicative prime dilation), the exact algebraic law that binds them, and the finite "Gamma seed" correction that mediates between additive and logarithmic succession. For the downstream use of these objects in the π program see [[The-Pi-Normality-Program]] and [[Authenticated-BBP-and-Selected-Winding]].*
 
 ## 1. Plain-language meaning

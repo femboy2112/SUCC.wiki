@@ -6,13 +6,25 @@ This is the combined quick-reference entrance to the project. It has three parts
 
 1. **[Part 1 — Term glossary](#part-1--term-glossary)** collects the words you keep meeting across the wiki and pins each one down honestly, in plain terms, then math, then its exact status.
 2. **[Part 2 — Symbol and notation table](#part-2--symbol-and-notation-table)** is a dedicated two-column reference for every symbol used in the technical pages, each with its status.
-3. **[Part 3 — Canonical name box: TARGET PS](#part-3--canonical-name-box-target-ps)** reconciles the three names the corpus uses for the single smallest open π obligation.
+3. **[Part 3 — Canonical name box: TARGET PS](#part-3--canonical-name-box-target-ps)** separates the signed pair bound from two differently defined open estimates.
 
 See also: [[Theorem-Status-and-Open-Problems]] (the per-claim scoreboard) · [[Historical-and-Technical-References]] (provenance and primary sources). The authoritative scoreboard for every status claim on this page is [[What-SUCC-Has-and-Has-Not-Proved]].
 
 ---
 
 ## Part 1 — Term glossary
+
+### Coupled observer vocabulary
+
+- **SUCC** tracks chronological realization. A lawful transition is possible. A recorded transition has a witness.
+- **FUCC** is a specified reciprocal presentation. Reversing a relation, taking an adjoint and computing an inverse can yield different objects.
+- **CUCC** is the realized compatibility relation. A marginal-null difference changes a joint report while keeping each separate report unchanged.
+- **Objective observer** denotes the quotient by agreement on all lawful reports in a declared family.
+- **Wavefront** means the events or distinctions first available at a given clock or depth. See [[the three-clock example|Bookset-Vol-IV-CUCC-and-the-Fellowship]].
+- **Fellowship** assigns forward execution, memory, reciprocal search, compatibility checks and timely intervention to distinct roles. A **Ring** can be a coherent wrong-source lock.
+- **Whiting out** means convergence toward a stated reference law for a stated observation. See [[the uniform offset example|Bookset-Vol-VII-Whiting-Out-and-Pi]].
+- **Collatz certificate** records a finite legal positive path from the exact requested seed to 1. See [[the address test|Bookset-Vol-VI-Collatz-and-Coverage]].
+
 
 **How to read an entry.** The load-bearing terms get three connected layers, in order:
 
@@ -90,7 +102,7 @@ Each arrow adds one realized fact. $`O_\omega`$ glues all compatible records. Th
 
 **The bridge.** With modulus schedule $`M=16^k 3^L`$, the exact CRT Plancherel identity relates $`E_{N,M}`$ to the Weyl statistic; the target is decay of $`E_{N,M_N}`$ along admissible $`M_N=o(N)`$ for every fixed $`h\ne 0`$.
 
-**The precise statement.** Proving $`E_{N,M_N}(h)\to 0`$ for one admissible $`M_N=16^k3^L=o(N)`$ and every fixed $`h\ne 0`$ would close the gate. **Status: OPEN**, and noted as *strictly stronger* than normality. This is the reference-page name $`E_{N,M_N}\to0`$ for the obligation canonically called **TARGET PS** (see [Part 3](#part-3--canonical-name-box-target-ps)). Boundary: the identity is exact and classical; the decay is unproved. See [TOPIC_ATLAS.md](https://github.com/femboy2112/SUCC/blob/main/docs/math_memory/TOPIC_ATLAS.md).
+**Which schedule?** Fix a modulus. CRT energy decay at every fixed nonzero frequency is equivalent to base-16 normality. Existence of a single sufficiently slowly growing schedule $`M_N=3\cdot16^{j(N)}=o(N)`$ working for all of them is also equivalent. **Prescribing** a divergent schedule in advance asks for extra uniformity. A normal tape can fail that test. See [E2–E5](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-27/PI_CRT_ENERGY_REFINEMENT_OBSTRUCTION.md). The selected decay for π remains open.
 
 ### Data-processing inequality
 
@@ -403,7 +415,7 @@ This table pins every symbol used across the technical pages, in the exact form 
 | $`R_0`$ | $`\lbrace\limsup_B \mathrm{Re}\,W_B(1)<1\rbrace`$ — the weakest rung. **OPEN.** |
 | $`R_1`$ | Next rung up the ladder; $`R_1\Rightarrow R_0`$. **OPEN.** |
 | $`R_0 \Leftarrow R_1 \Leftarrow (\mathrm{CH}) \Leftarrow (\mathrm{CH}_k) \Leftarrow`$ normality | The signed ladder — every implication left-to-right is weaker; all rungs are **OPEN** for π. |
-| $`E_{N,M_N}\to0`$ | CRT Plancherel reference-page name for the TARGET PS obligation (admissible $`M_N=16^k3^L=o(N)`$). **OPEN**, strictly stronger than normality. |
+| $`E_{N,M_N}\to0`$ | CRT Plancherel decay on an admissible schedule. **OPEN**. |
 
 ### Genesis and carrier-defect constants
 
@@ -418,20 +430,11 @@ This table pins every symbol used across the technical pages, in the exact form 
 
 ## Part 3 — Canonical name box: TARGET PS
 
-> **Canonical name: TARGET PS**
-> *(a.k.a. SCE-07; the selected-sum obligation $`E_{N,M_N}\to0`$)*
->
-> | | |
-> |---|---|
-> | **Names in the corpus** | **TARGET PS** (proof spine / scoreboard) · **SCE-07** (claim id) · $`E_{N,M_N}\to0`$ (reference pages / CRT Plancherel) |
-> | **Canonical name** | **TARGET PS** — always gloss on first use: "TARGET PS (a.k.a. SCE-07; the selected-sum obligation $`E_{N,M_N}\to0`$)". |
-> | **What it says** | For all $`\varepsilon>0`$ and large shells $`B`$: $`\sum_{(n,l)\in S_B}(1-16\,d_{n,l})_+ \le \lvert S_B\rvert/16 + \varepsilon B^2`$. |
-> | **What is proved** | PROOF_SPINE Step 6 proves **TARGET PS $`\iff`$ base-16 π normality** — this *equivalence* is a **CONDITIONAL** theorem. |
-> | **What is OPEN** | The inequality itself is **unproved**. TARGET PS is therefore **OPEN**. |
-> | **Never say** | Never present TARGET PS as proved, likely, or nearly proved. Proving it would prove base-16 π normality, which is **OPEN**. |
-> | **Key ref** | PROOF_SPINE Step 6; see [[The-Frontier-Ladder-R0-R1-and-TARGET-PS]] and [[Theorem-Status-and-Open-Problems]]. |
+Three different estimates occur in this literature. All remain **open**.
 
----
+- **TARGET PS** is the distant-pair inequality at fixed width $`1/16`$. [Proof spine, steps 5 and 6](https://github.com/femboy2112/SUCC/blob/main/docs/principia/PROOF_SPINE.md) gives the equivalence to base-16 normality.
+- **SCE-07** in [Route B of the earlier contract](https://github.com/femboy2112/SUCC/blob/main/docs/PI_FRONTIER_CONTRACT.md) asks for the prescribed real-cell collision estimate $`K_p(1)=p^{o(1)}`$ at scale $`c=2/5`$ on the stipulated good primes. [SCE-03 and SCE-07](https://github.com/femboy2112/SUCC/blob/main/research/2026-10-24/PI_SOURCE_COLLISION_ENTROPY.md) distinguish the sufficient implication from its converse by a normal sequence that fails the analogous scale condition.
+- **CRT Plancherel energy** is indexed by a modulus schedule and a frequency. A sufficient decay statement and the distant-pair inequality have different hypotheses and observables.
 
 ## Where to go next
 
