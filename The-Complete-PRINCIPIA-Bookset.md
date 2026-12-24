@@ -80,7 +80,7 @@ Read the parts top to bottom; each page carries **← Previous / Next →** link
 | 7 | [Geometry and observers](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-V-Geometry-and-Observers) | A static carrier, evolving frames, uncertainty, relative curvature, hidden feedback and horizon access. Main XXX: retrieval cost, the EHHS chain and the flywheel verdict. |
 | 8 | [Collatz and coverage](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-VI-Collatz-and-Coverage) | Directed paths, fixed clocks, return denominators and the missing height bound for a selected integer. Main XXX: winding, minimal sources and rational anchors. |
 | 9 | [Whiting out and π](https://github.com/femboy2112/SUCC/wiki/Bookset-Vol-VII-Whiting-Out-and-Pi) | Fair-bit and Gaussian generation, marked BBP transport, prime projections and the remaining signed correlation. Main XXX: seed-blindness, anti-locking and the density wall. |
-| 10 | [Origin Crosswalk](https://github.com/femboy2112/SUCC/wiki/Bookset-Origin-Crosswalk) | One route for each of the 284 registry origins, with links to the manuscripts. |
+| 10 | [Origin Crosswalk](https://github.com/femboy2112/SUCC/wiki/Bookset-Origin-Crosswalk) | One route for each of the 363 registry origins (Main XXXII added 79 across waves 1 and 2), with links to the manuscripts. |
 
 ---
 
@@ -109,6 +109,8 @@ These remain **OPEN**, with no exception anywhere in the bookset:
 - **R0 and R1** — the weakest open rungs of the signed ladder; R1 $`\Rightarrow`$ R0; both OPEN.
 - **a SUCC proof of the Riemann Hypothesis** — a separate program; the SUCC route needs a source-derived positive Weil form that has not been supplied, and `RH_PROVED` stays NO. No arrow in the proof spine has RH as a hypothesis or conclusion. Externally, Alpöge's Lean proof (2026-11-20) is certified by the Lean FRO and the Mathlib Initiative. It has not been refereed in human form, and SUCC did not replay it ([status](https://github.com/femboy2112/SUCC/blob/main/docs/RH_HANDOFF.md#external-rh-status-checked-2026-12-14)).
 - **general physical ER=EPR** and **quantum gravity / backreaction** — model-level only; every "quantum" piece sits on a fixed classical background. Main XXX adds a **self-consistent semiclassical solution**, a mass calibration and traversability to the list of things not claimed. UNITATIS RE is matter-mode state tomography, not ER=EPR.
+
+**Main XXXII does not change this list.** The Bibliotheca Alexandrina accession of 79 draft donor PRs across waves 1 and 2 is byte-frozen, audited (five deep auditors on wave-2 highlights plus 40 compliance auditors and a 40-packet classifier-safe deep audit covering the rest, 349 labeled claims extracted, **zero flagship overclaims**), and promotes nothing: Collatz, π normality, RH and physical ER=EPR remain OPEN; `RH_PROVED` stays NO.
 
 The **log moat** that appears in the π discussion normalizes to **1**, not to 0 — it is not an $`o(N)`$ result. See [[The-Pi-Normality-Program]].
 

@@ -7,6 +7,21 @@ If this page ever disagrees with the
 [repository claim ledger](https://github.com/femboy2112/SUCC/blob/main/docs/CLAIM_LEDGER.md),
 the repository wins.
 
+## Main XXXII (2026-12-24)
+
+Main XXXII absorbed 79 draft donor PRs — wave 1 #933–#973 (41 PRs, 59 packets) and wave 2 #976–#1013 (38 PRs, 45 packets) — onto Main XXXI's base. Donor files are byte-frozen and donor results are read through the [Main XXXII claim audit](https://github.com/femboy2112/SUCC/blob/main/docs/integration/main_xxxii/CLAIM_AUDIT.md) and the [wave-2 extension note](https://github.com/femboy2112/SUCC/blob/main/docs/integration/main_xxxii/WAVE_2_EXTENSION.md). Wave 2 ran three audit rounds (five structural auditors with real findings, 40 compliance one-packet reviewers, and a classifier-safe deep audit of the same 40 packets by a different model). Combined coverage: 45/45 wave-2 packets, 349 labeled claims extracted, **zero flagship overclaims, zero nontrivial zero-position inputs, zero bare `PROVED`-without-pointer, zero abstract/body contradictions, zero refutations of a prior Main XXXI–or–earlier status**. Wave 1 was covered by the earlier Bibliotheca audit under the same rules. The flagship ledger is unchanged.
+
+| Result | Status and boundary | Proof or counterexample |
+|---|---|---|
+| Collatz convergence | OPEN. Main XXXII does not promote. The sharpest local certificate remains SYNTHESIS XXXI's SX-01 exact-transport gate on top of RN-71 | [Main XXXI dossier](https://github.com/femboy2112/SUCC/blob/main/docs/integration/main_xxxi/FRONTIER.md), [Main XXXII dossier](https://github.com/femboy2112/SUCC/tree/main/docs/integration/main_xxxii) |
+| π base-16 normality; TARGET PS; R0, R1, (CH) | OPEN. Main XXXII does not promote | [Main XXXI dossier](https://github.com/femboy2112/SUCC/blob/main/docs/integration/main_xxxi/FRONTIER.md), [Main XXXII deep audit](https://github.com/femboy2112/SUCC/blob/main/docs/integration/main_xxxii/investigators/wave2/deep_audit.md) |
+| Riemann hypothesis via SUCC | SUCC `RH_PROVED` = NO, re-affirmed. The external Lean proof is unchanged and was not replayed by SUCC. No completed-Weil positivity is inferred from a positive exterior form; **no nontrivial zero positions enter any wave-1 or wave-2 construction** (verified by all three audit rounds) | [RH handoff](https://github.com/femboy2112/SUCC/blob/main/docs/RH_HANDOFF.md) |
+| Physical ER=EPR, quantum gravity, self-consistent semiclassical solution, mass calibration, traversability | NOT CLAIMED, unchanged | [Main XXX frontier §8](https://github.com/femboy2112/SUCC/blob/main/docs/EHHS_PONTIS_FRONTIER.md) |
+| Wave-2 three-round audit on 40 compliance-only-covered packets | 0 flagship-proved labels; 0 bare `PROVED`-without-pointer; 0 abstract/body contradictions; 349 labeled claims extracted; 72 `PROVED LOCAL`, 55 `PROVED` (all with proof pointer), 28 `Refuted/REFUTED`, 21 `OPEN` | [wave-2 extension](https://github.com/femboy2112/SUCC/blob/main/docs/integration/main_xxxii/WAVE_2_EXTENSION.md), [deep audit JSON](https://github.com/femboy2112/SUCC/blob/main/docs/integration/main_xxxii/investigators/wave2/deep_audit.json) |
+
+Still OPEN after Main XXXII: every open item from Main XXXI. Nothing is promoted.
+The three-round audit is a strong structural guarantee against the four flagship over-promotion modes, not a substitute for independent peer review.
+
 ## Main XXXI (2026-12-15)
 
 Main XXXI integrated three donor PRs — #928 NUMMI, #929 PONTIS EX CUCC and #930 RENORMALIZATIONIS — and the new packet [PRINCIPIA SYNTHESIS XXXI](https://github.com/femboy2112/SUCC/blob/af1b2e90a3dfc84248dcc9fdcb0da464e1714eb8/research/2026-12-14/principia_synthesis_xxxi/README.md) (prefix SX) on top of Main XXX. Donor results are read through the [Main XXXI claim audit](https://github.com/femboy2112/SUCC/blob/main/docs/integration/main_xxxi/CLAIM_AUDIT.md), which is authoritative. A per-packet adversarial audit (one reviewer per packet) returned zero overclaim or caution flags. Sixteen reused prefixes are cited by packet path, for example `principia_gammae OR-01`, and never renumbered.
